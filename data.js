@@ -1,44 +1,44 @@
 window.NEWS_DATA = {
-  "generatedAt": "2026-12-06 17:58:47",
+  "generatedAt": "2026-12-07 19:04:59",
   "window": {
-    "start": "2026-12-05 10:00",
-    "end": "2026-12-06 10:00",
+    "start": "2026-12-06 10:00",
+    "end": "2026-12-07 10:00",
     "timezone": "Asia/Shanghai"
   },
   "stats": {
-    "fetched": 1061,
-    "valid": 546,
+    "fetched": 1218,
+    "valid": 470,
     "leads": 48,
     "sources": 15,
     "byCategory": {
-      "economy": 52,
-      "politics_cn": 63,
-      "finance": 51,
-      "military": 86,
-      "politics_eu": 79,
-      "politics_us": 47,
-      "tech_ai": 85,
-      "tech_ev": 83
+      "economy": 36,
+      "finance": 73,
+      "military": 97,
+      "politics_cn": 32,
+      "politics_eu": 46,
+      "politics_us": 65,
+      "tech_ai": 56,
+      "tech_ev": 65
     },
     "bySource": {
-      "新浪网": 29,
-      "Motor1.com": 23,
-      "The Defense Post": 17,
-      "央视网": 17,
-      "Sohu": 14,
-      "财联社": 12,
-      "CryptoRank": 8,
-      "EnergyNow.com": 7,
-      "新浪财经": 7,
-      "스타뉴스": 7,
-      "汽车之家": 7,
-      "Wisevoter": 6,
-      "联合早报": 6,
-      "news.lavx.hu": 6,
-      "Bota Sot": 5
+      "新浪网": 19,
+      "财联社": 16,
+      "Motor1.com": 16,
+      "网易新闻客户端": 15,
+      "InsideEVs": 14,
+      "央视网": 13,
+      "Sohu": 11,
+      "证券之星": 9,
+      "The Defense Post": 8,
+      "36Kr": 6,
+      "Moomoo": 6,
+      "凤凰网": 6,
+      "汽车之家": 6,
+      "Yahoo Finance": 5,
+      "The Hill": 5
     }
   },
-  "brief": "本窗口共采集 546 条报道，覆盖 8 个主题。当前为规则式降级输出，配置 GEMINI_API_KEY 后可生成完整研判。",
+  "brief": "本窗口共采集 470 条报道，覆盖 8 个主题。当前为规则式降级输出，配置 GEMINI_API_KEY 后可生成完整研判。",
   "crossDomain": [
     "配置 GEMINI_API_KEY 后可获得跨领域关联分析"
   ],
@@ -80,13 +80,13 @@ window.NEWS_DATA = {
     {
       "id": "economy-001",
       "category": "economy",
-      "title": "Oligarchovia bohatli aj počas ",
-      "summary": "Oligarchovia bohatli aj počas vojny , teraz sa karta obracia . Ruská ekonomika začína narážať na svoje limity - Ekonomika - Správy",
+      "title": "AI, services consumption to su",
+      "summary": "AI, services consumption to support China's growth in 2027 chinadailyhk",
       "key_facts": [
-        "pravda.sk 于 12-05 21:30 报道：Oligarchovia bohatli aj počas vojny , teraz sa karta obracia . Ruská e"
+        "chinadailyhk 于 12-06 14:29 报道：AI, services consumption to support China's growth in 2027 - chinadail"
       ],
       "entities": [
-        "pravda.sk"
+        "chinadailyhk"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -96,10 +96,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Oligarchovia bohatli aj počas vojny , teraz sa karta obracia . Ruská ekonomika začína narážať na svoje limity - Ekonomika - Správy",
-          "url": "https://www.pravda.sk/spravy/ekonomika/clanok/2091637-oligarchovia-bohatli-aj-pocas-vojny-teraz-sa-karta-obracia-ruska-ekonomika-zacina-narazat-na-svoje-limity",
-          "publisher": "pravda.sk",
-          "published_at": "2026-12-05 21:30"
+          "title": "AI, services consumption to support China's growth in 2027 - chinadailyhk",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12Z0k2V0FWS0dOSmhRNnRTSmlFNFBLZTA4MXdoSHM5RVZNbi1YU3E0Vi0wMDBrWW9jTUVTTWt4ZkNFbnZQMUFfYWNxc0NzVW9PYWV6NHdiaEIxdw?oc=5",
+          "publisher": "chinadailyhk",
+          "published_at": "2026-12-06 14:29"
         }
       ],
       "related": [],
@@ -108,13 +108,13 @@ window.NEWS_DATA = {
     {
       "id": "economy-002",
       "category": "economy",
-      "title": "Bangladesh Heritage and GI Bat",
-      "summary": "Bangladesh Heritage and GI Battles |Heritage , intellectual property and GI battles : Who really owns Bangladesh creative economy ?",
+      "title": "China's Economic Naysayers Wil",
+      "summary": "China's Economic Naysayers Will Ultimately Be Proven Wrong Alwihda Info",
       "key_facts": [
-        "thedailystar.net 于 12-05 21:30 报道：Bangladesh Heritage and GI Battles |Heritage , intellectual property a"
+        "Alwihda Info 于 12-06 23:40 报道：China's Economic Naysayers Will Ultimately Be Proven Wrong - Alwihda I"
       ],
       "entities": [
-        "thedailystar.net"
+        "Alwihda Info"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -124,10 +124,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Bangladesh Heritage and GI Battles |Heritage , intellectual property and GI battles : Who really owns Bangladesh creative economy ?",
-          "url": "https://www.thedailystar.net/slow-reads/wisdom/news/heritage-intellectual-property-and-gi-battles-who-really-owns-bangladeshs-creative-economy-4353546",
-          "publisher": "thedailystar.net",
-          "published_at": "2026-12-05 21:30"
+          "title": "China's Economic Naysayers Will Ultimately Be Proven Wrong - Alwihda Info",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR19mODdxdno3R0hTUDl0bkZxYmo3S1NpZnVrVFRtUWt5U0V3TXlBb0RubUpvcmVzQk9fQ2VmRk1RV3ZKZU1qNWdmekV6RGVWekNid3ZxRGplYkh0Y3VWRzREXzhJWFZiUDN6alV2N0wxUC1EYWJXalhVTEI4WldRTmVZU2w3OURGb1FWb2JpNA?oc=5",
+          "publisher": "Alwihda Info",
+          "published_at": "2026-12-06 23:40"
         }
       ],
       "related": [],
@@ -136,13 +136,13 @@ window.NEWS_DATA = {
     {
       "id": "economy-003",
       "category": "economy",
-      "title": "Comunicat de presă - Alianța p",
-      "summary": "Comunicat de presă - Alianța pentru Unirea Românilor",
+      "title": "Fitch: Neutral Outlook for Glo",
+      "summary": "Fitch: Neutral Outlook for Global Sports Sector as Revenues Remain Resilient صحيفة مال",
       "key_facts": [
-        "agerpres.ro 于 12-05 12:30 报道：Comunicat de presă - Alianța pentru Unirea Românilor"
+        "صحيفة مال 于 12-06 14:17 报道：Fitch: Neutral Outlook for Global Sports Sector as Revenues Remain Res"
       ],
       "entities": [
-        "agerpres.ro"
+        "صحيفة مال"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -152,10 +152,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Comunicat de presă - Alianța pentru Unirea Românilor",
-          "url": "https://agerpres.ro/comunicate/2026/12/05/comunicat-de-presa---alianta-pentru-unirea-romanilor--1619492",
-          "publisher": "agerpres.ro",
-          "published_at": "2026-12-05 12:30"
+          "title": "Fitch: Neutral Outlook for Global Sports Sector as Revenues Remain Resilient - صحيفة مال",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkxuR0ZTcEVJQnYxNmdGVjFWZ1l2Q0VSZE03MExBNXNvZEF4YlR1dTFuYWNCR3JLbDZoM0NBSGxYNU0yQ0lQYWR1Y3h4NEJZT1dmNFNFY3VrRXE1OUJtUXhVbEdhV2ZrY1RfT2VNMkNBWkZua2JINkpTaVdFYmZxblBwdkQwZ2FIQWc3bXlqZ1F6eUdqVFhaaw?oc=5",
+          "publisher": "صحيفة مال",
+          "published_at": "2026-12-06 14:17"
         }
       ],
       "related": [],
@@ -164,13 +164,13 @@ window.NEWS_DATA = {
     {
       "id": "economy-004",
       "category": "economy",
-      "title": "Corriere del Sud - Unindustria",
-      "summary": "Corriere del Sud - Unindustria Calabria a Crotone , Ferrara : « Crescita trainata dagli investimenti , ora va consolidata »",
+      "title": "Four International Institution",
+      "summary": "Four International Institutions Align on Global Economic Growth Forecasts صحيفة مال",
       "key_facts": [
-        "corrieredelsud.it 于 12-05 21:30 报道：Corriere del Sud - Unindustria Calabria a Crotone , Ferrara : « Cresci"
+        "صحيفة مال 于 12-06 13:46 报道：Four International Institutions Align on Global Economic Growth Foreca"
       ],
       "entities": [
-        "corrieredelsud.it"
+        "صحيفة مال"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -180,10 +180,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Corriere del Sud - Unindustria Calabria a Crotone , Ferrara : « Crescita trainata dagli investimenti , ora va consolidata »",
-          "url": "https://www.corrieredelsud.it/nsite/2016-07-15-06-15-37/calabria/crotone/35025-unindustria-calabria-a-crotone-ferrara-crescita-trainata-dagli-investimenti-ora-va-consolidata.html",
-          "publisher": "corrieredelsud.it",
-          "published_at": "2026-12-05 21:30"
+          "title": "Four International Institutions Align on Global Economic Growth Forecasts - صحيفة مال",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcU54dGphUGFtNUxMdy1pMl9saXpPVUJPUHVvbEZwcnl6QUlsWkt5Q3M2MzVHQmdfSTJ2dEUxRzhfdnJPSVJjSURfYWZud3p0eEZBUXBTOENXR1BmVE5fRmhjMW1sV1J4YVFYQXNCY18wUmdsSG94R3pxMEVWUGY2NVV2dDk4LWRWZzhNaG8zbVprQzJnZXc?oc=5",
+          "publisher": "صحيفة مال",
+          "published_at": "2026-12-06 13:46"
         }
       ],
       "related": [],
@@ -192,13 +192,13 @@ window.NEWS_DATA = {
     {
       "id": "economy-005",
       "category": "economy",
-      "title": "India hikes rates sharply as i",
-      "summary": "India hikes rates sharply as inflation risks mount",
+      "title": "Global Ad Outlook Improves On ",
+      "summary": "Global Ad Outlook Improves On Year-End Revisions Yahoo Finance",
       "key_facts": [
-        "thedailystar.net 于 12-05 21:30 报道：India hikes rates sharply as inflation risks mount"
+        "Yahoo Finance 于 12-07 01:01 报道：Global Ad Outlook Improves On Year-End Revisions - Yahoo Finance"
       ],
       "entities": [
-        "thedailystar.net"
+        "Yahoo Finance"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -208,10 +208,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "India hikes rates sharply as inflation risks mount",
-          "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
-          "publisher": "thedailystar.net",
-          "published_at": "2026-12-05 21:30"
+          "title": "Global Ad Outlook Improves On Year-End Revisions - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNFIwdTF5Zl9ha2VSZWFENjRMQjlBMGd1enBtN05ZdFg3UUdxWVpNM2NTdFRtdk00UXVsMXNOeDVPVFdzZjZBQnFmNUtlbFl6ZHBKeHhrdEs4aElmY1JpMXBKblVSeHRkZ3JQMFc0RjJJQmxqRjA1NWd5eTMxWFVNZVJhQk9QXzRfaXpPSWhia3ZoZlNuS0kxXzR2SzNmVjA?oc=5",
+          "publisher": "Yahoo Finance",
+          "published_at": "2026-12-07 01:01"
         }
       ],
       "related": [],
@@ -220,13 +220,13 @@ window.NEWS_DATA = {
     {
       "id": "economy-006",
       "category": "economy",
-      "title": "Stabilra javította a magyar ad",
-      "summary": "Stabilra javította a magyar adósosztályzat kilátását a Fitch",
+      "title": "Global IB forecasts for S. Kor",
+      "summary": "Global IB forecasts for S. Korea’s 2027 growth range from 2.9-4.2 pc Social News XYZ",
       "key_facts": [
-        "vajma.info 于 12-05 12:30 报道：Stabilra javította a magyar adósosztályzat kilátását a Fitch"
+        "Social News XYZ 于 12-06 15:33 报道：Global IB forecasts for S. Korea’s 2027 growth range from 2.9-4.2 pc -"
       ],
       "entities": [
-        "vajma.info"
+        "Social News XYZ"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -236,178 +236,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Stabilra javította a magyar adósosztályzat kilátását a Fitch",
-          "url": "https://www.vajma.info/cikk/magyarorszag/28406/Stabilra-javitotta-a-magyar-adososztalyzat-kilatasat-a-Fitch.html",
-          "publisher": "vajma.info",
-          "published_at": "2026-12-05 12:30"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_cn-001",
-      "category": "politics_cn",
-      "title": "川普索要1 . 5万亿国防预算 称中国扩军 国会难批",
-      "summary": "川普索要1 . 5万亿国防预算 称中国扩军 国会难批",
-      "key_facts": [
-        "wenxuecity.com 于 12-05 12:30 报道：川普索要1 . 5万亿国防预算 称中国扩军 国会难批"
-      ],
-      "entities": [
-        "wenxuecity.com"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "川普索要1 . 5万亿国防预算 称中国扩军 国会难批",
-          "url": "https://www.wenxuecity.com/news/2026/12/05/126855979.html",
-          "publisher": "wenxuecity.com",
-          "published_at": "2026-12-05 12:30"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_cn-002",
-      "category": "politics_cn",
-      "title": "122 пъти не помня , 138 пъти н",
-      "summary": "122 пъти не помня , 138 пъти не знам . Социалните мрежи подхванаха шефа на Nvidia",
-      "key_facts": [
-        "standartnews.com 于 12-05 21:30 报道：122 пъти не помня , 138 пъти не знам . Социалните мрежи подхванаха шеф"
-      ],
-      "entities": [
-        "standartnews.com"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "122 пъти не помня , 138 пъти не знам . Социалните мрежи подхванаха шефа на Nvidia",
-          "url": "https://www.standartnews.com/svyat/122-pati-ne-pomnya-138-pati-ne-znam-socialnite-mrezhi-podhvanaha-shefa-na-nvidia-655468.html",
-          "publisher": "standartnews.com",
-          "published_at": "2026-12-05 21:30"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_cn-003",
-      "category": "politics_cn",
-      "title": "8 killed , including foreign w",
-      "summary": "8 killed , including foreign workers , after militants seize hostages at Canadian - run mine in Pakistan",
-      "key_facts": [
-        "krdo.com 于 12-05 21:30 报道：8 killed , including foreign workers , after militants seize hostages "
-      ],
-      "entities": [
-        "krdo.com"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "8 killed , including foreign workers , after militants seize hostages at Canadian - run mine in Pakistan",
-          "url": "https://krdo.com/news/national-world/cnn-world/2026/12/05/hostages-including-foreign-nationals-taken-in-pakistan-says-provincial-official/",
-          "publisher": "krdo.com",
-          "published_at": "2026-12-05 21:30"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_cn-004",
-      "category": "politics_cn",
-      "title": "Apparel buyers want wages to r",
-      "summary": "Apparel buyers want wages to rise annually with inflation",
-      "key_facts": [
-        "thedailystar.net 于 12-05 21:30 报道：Apparel buyers want wages to rise annually with inflation"
-      ],
-      "entities": [
-        "thedailystar.net"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "Apparel buyers want wages to rise annually with inflation",
-          "url": "https://www.thedailystar.net/business/economy/news/apparel-buyers-want-wages-rise-annually-inflation-4353606",
-          "publisher": "thedailystar.net",
-          "published_at": "2026-12-05 21:30"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_cn-005",
-      "category": "politics_cn",
-      "title": "Noblista Jean Tirole : Potrzeb",
-      "summary": "Noblista Jean Tirole : Potrzebujemy regulacji , a nie biurokracji",
-      "key_facts": [
-        "parkiet.com 于 12-05 21:30 报道：Noblista Jean Tirole : Potrzebujemy regulacji , a nie biurokracji"
-      ],
-      "entities": [
-        "parkiet.com"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "Noblista Jean Tirole : Potrzebujemy regulacji , a nie biurokracji",
-          "url": "https://www.parkiet.com/gospodarka-swiatowa/art45588851-noblista-jean-tirole-potrzebujemy-regulacji-a-nie-biurokracji",
-          "publisher": "parkiet.com",
-          "published_at": "2026-12-05 21:30"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_cn-006",
-      "category": "politics_cn",
-      "title": "Trump and his team have sided ",
-      "summary": "Trump and his team have sided with the enemy - Las Vegas Sun News",
-      "key_facts": [
-        "lasvegassun.com 于 12-05 12:30 报道：Trump and his team have sided with the enemy - Las Vegas Sun News"
-      ],
-      "entities": [
-        "lasvegassun.com"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "Trump and his team have sided with the enemy - Las Vegas Sun News",
-          "url": "https://lasvegassun.com/news/2026/dec/05/trump-and-his-team-have-sided-with-the-enemy/",
-          "publisher": "lasvegassun.com",
-          "published_at": "2026-12-05 12:30"
+          "title": "Global IB forecasts for S. Korea’s 2027 growth range from 2.9-4.2 pc - Social News XYZ",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM3kzQmx6dWh0aFRoOHFicFJvcDNoMmxQem52N0dEY3lIcFdocFU1cTlrREVOUzdyOUp2RFZLTnJkYTBISzFzdFhxdy1uRHdZaFZGNlV1UG1oeWFnb0hVNUcwREhKeTZ0N1UwNEVsU1BkRkZxOGhETWlMNHdvV2NmVEtHYV9EcTEwYnlSN0NXRkJBckcyeGNGTWhqbmJGNDBMUkR5QlZCSXfSAagBQVVfeXFMTzN5M0JsenVodGhUaDhxYnBSb3AzaDJsUHpudjdHRGN5SHBXaHBVNXE5a0RFTlM3cjlKdkRWS05yZGEwSEsxc3RYcXctbkR3WWhWRjZVdVBtaHlhZ29IVTVHMERISnk2dDdVMDRFbFNQZEZGcThoRE1pTDR3b1djZlRLR2FfRHExMGJ5UjdDV0ZCQXJHMnhjRk1oam5iRjQwTFJEeUJWQkl3?oc=5",
+          "publisher": "Social News XYZ",
+          "published_at": "2026-12-06 15:33"
         }
       ],
       "related": [],
@@ -416,13 +248,13 @@ window.NEWS_DATA = {
     {
       "id": "finance-001",
       "category": "finance",
-      "title": "Democratic control may influen",
-      "summary": "Democratic control may influence Fed’s January 2027 rate decision: Reuters NEXT Crypto Briefing",
+      "title": "12月美联储加息板上钉钉，债市却抢跑2027降息：“全球资产",
+      "summary": "12月美联储加息板上钉钉，债市却抢跑2027降息：“全球资产定价之锚”开始松动_滚动新闻 证券之星",
       "key_facts": [
-        "Crypto Briefing 于 12-05 18:24 报道：Democratic control may influence Fed’s January 2027 rate decision: Reu"
+        "证券之星 于 12-06 23:38 报道：12月美联储加息板上钉钉，债市却抢跑2027降息：“全球资产定价之锚”开始松动_滚动新闻 - 证券之星"
       ],
       "entities": [
-        "Crypto Briefing"
+        "证券之星"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -432,10 +264,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Democratic control may influence Fed’s January 2027 rate decision: Reuters NEXT - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX1FfbHRpcldUWnU4cGdoMkRmMENEWllRMnJhUGNYSzR5VG5fQ3VBSk92eGdhVi1qSkp0MHRSTjVaZGV6Zks2emZwZ3RNaUpxbXhmcXJYaC1DR0psSURVVHR5OVk1d2tBbWpqakhpcm1XSkFnYnF1Y2VqczNDZFhGSWtibDNXZVhqYXFyNFhPbTRsdjhUbEhsTHBDUWU1Ty1oUFBORlFjcm4?oc=5",
-          "publisher": "Crypto Briefing",
-          "published_at": "2026-12-05 18:24"
+          "title": "12月美联储加息板上钉钉，债市却抢跑2027降息：“全球资产定价之锚”开始松动_滚动新闻 - 证券之星",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04SzRjZ203cm50NWU4V0tVRXZobG9BWHB2bzFBbkt4YjE3YjhSTDdhSFpCVzJWLThMUWZNNUxPV056TlRBODRBOEE2ZGEwdE14X2ZkcGx5djFNZkdaTlpWaXhCc3c?oc=5",
+          "publisher": "证券之星",
+          "published_at": "2026-12-06 23:38"
         }
       ],
       "related": [],
@@ -444,13 +276,13 @@ window.NEWS_DATA = {
     {
       "id": "finance-002",
       "category": "finance",
-      "title": "Fed Interest Rate Decision Dec",
-      "summary": "Fed Interest Rate Decision December 2026: When Is the Next FOMC Meeting and Will Rates Rise Again? Aktualita.co",
+      "title": "A December rate hike by the Fe",
+      "summary": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. Moomoo",
       "key_facts": [
-        "Aktualita.co 于 12-05 18:49 报道：Fed Interest Rate Decision December 2026: When Is the Next FOMC Meetin"
+        "Moomoo 于 12-07 00:00 报道：A December rate hike by the Federal Reserve is all but certain, yet bo"
       ],
       "entities": [
-        "Aktualita.co"
+        "Moomoo"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -460,10 +292,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Fed Interest Rate Decision December 2026: When Is the Next FOMC Meeting and Will Rates Rise Again? - Aktualita.co",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OZlJfUi16c1hlc19yOW13dVpvMkNCbmJsekRxMUx5ZmRFaThqeThWSmd2VHFzb1ltR1VsaGpnUnlRZk00eG0xVVp4YkhwWndlei13Wk9mQ3VCTDJZUnY2akgwS1psaUVUekNDVXZiNU94SkpTb2drbXVaTVpfSUU?oc=5",
-          "publisher": "Aktualita.co",
-          "published_at": "2026-12-05 18:49"
+          "title": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT2htUVREd0VIY2NqcDc4YUtydGVkMF9lanBQQk9iV01Fa0NtY1Z2MTFCeDgzc2YxdFBnQTlSczBleGxodnFLQnZVajJiUWJGUlA5RVdSaEJPbUpwbFp2czRTSHlMNTkyTFBjQ1ZkMDdpNHdwNlk4YjNZQ2V6SDJINWpRMVBZWjNvSlB0NnNyS2p1Z3RCSnEtM3pn?oc=5",
+          "publisher": "Moomoo",
+          "published_at": "2026-12-07 00:00"
         }
       ],
       "related": [],
@@ -472,13 +304,13 @@ window.NEWS_DATA = {
     {
       "id": "finance-003",
       "category": "finance",
-      "title": "Fed holds interest rates stead",
-      "summary": "Fed holds interest rates steady as inflation hits 3-year high ABC News - Breaking News, Latest News and Videos",
+      "title": "Bank of Canada looks set for s",
+      "summary": "Bank of Canada looks set for second consecutive rate hike The Globe and Mail",
       "key_facts": [
-        "ABC News - Breaking News, Latest News and Videos 于 12-05 11:35 报道：Fed holds interest rates steady as inflation hits 3-year high - ABC Ne"
+        "The Globe and Mail 于 12-06 22:13 报道：Bank of Canada looks set for second consecutive rate hike - The Globe "
       ],
       "entities": [
-        "ABC News - Breaking News, Latest News and Videos"
+        "The Globe and Mail"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -488,10 +320,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "published_at": "2026-12-05 11:35"
+          "title": "Bank of Canada looks set for second consecutive rate hike - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORUpsaFJjV1E0UW5iaC1ZT1NNQi13TkdfQW1NNk5FbzNGUmMxbjRSbEJtc0p5QmJnLUZEVjFoUXJtcTZsNW1iRlBCVGk5ay1IQld2eXgyVDAyV09QZHpmVWQtR3hCbXZSRkUwU01BZGY3a1NfNmRqVXJvNEhBVm1CaEM1NUVlU1hyRGtDd0tVYzUySkRUWVFVRXVoVW5RTzdkUmZZSzVOM2VoNVNGZkVF?oc=5",
+          "publisher": "The Globe and Mail",
+          "published_at": "2026-12-06 22:13"
         }
       ],
       "related": [],
@@ -500,13 +332,13 @@ window.NEWS_DATA = {
     {
       "id": "finance-004",
       "category": "finance",
-      "title": "Fed likely to forge ahead with",
-      "summary": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street MarketWatch",
+      "title": "Bond Traders Guessing Fed’s Pa",
+      "summary": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net Bloomberg.com",
       "key_facts": [
-        "MarketWatch 于 12-05 12:30 报道：Fed likely to forge ahead with rate hikes despite warnings from Wall S"
+        "Bloomberg.com 于 12-07 00:10 报道：Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net - Bloo"
       ],
       "entities": [
-        "MarketWatch"
+        "Bloomberg.com"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -516,10 +348,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcnRlTUNNYmpULXFCYjJuLUpkVFJra1RtSDc3NlpoamVGZE5kcDg1ZkQyNF9jM0ZSUnVsOWQ2QjAyS1ZmYTNjaFl3bS1fT3VEcDA3MWpJanRJSC1kWVpLaVVTaXRGRTdqaHlmNVpQVUx6SkNRZDBFTTFWMnJmcHMwZGhkXzBmc2wwZi0zdFFlU3MxaXlCbVBnYTZISlpLVXJPX2xLdHcxZEFRaXFXMC1wSGV6SXdwekg2R0E?oc=5",
-          "publisher": "MarketWatch",
-          "published_at": "2026-12-05 12:30"
+          "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXVQeWtQVEJEWDYxcDlBMDZvZmFfOWxXZ3JrWEhnbVhuLVB3TzVIZU53YzRMQXVIcHZuV1l1ZVlHOUNXdjk4WW8tYWRhamlEM1VibzBQbVFyNWc2Qy1vOVJsaGlxTXE0OTdRaGp0U2tXYUdLM1JtRlBOclptYzVTazdYUUtPMW5BM2twSWlZR3dyNjVRVEpkeVV2V2ZKUDZZM2FCM3RsTm1tUmtLa09XNjZtaHk?oc=5",
+          "publisher": "Bloomberg.com",
+          "published_at": "2026-12-07 00:10"
         }
       ],
       "related": [],
@@ -528,13 +360,13 @@ window.NEWS_DATA = {
     {
       "id": "finance-005",
       "category": "finance",
-      "title": "Federal Reserve: A December Ra",
-      "summary": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It. The Motley Fool",
+      "title": "Citi Expects Federal Reserve R",
+      "summary": "Citi Expects Federal Reserve Rate Hikes in December and January Before Three Cuts in 2027 Yahoo Finance",
       "key_facts": [
-        "The Motley Fool 于 12-05 17:20 报道：Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How"
+        "Yahoo Finance 于 12-06 13:55 报道：Citi Expects Federal Reserve Rate Hikes in December and January Before"
       ],
       "entities": [
-        "The Motley Fool"
+        "Yahoo Finance"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -544,10 +376,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It. - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS0RIXzRiTTBMNlhNUG1Jd1ZNMkkxQUZfZWVRLWpRTWZ0T0RoakNGZUx2eGc4SlRZVi04cVNpSVRJYkNTVzA3MVl1TUdvbldCa1RQVVZ6b2ZWQnFhWlFZa0lqclFkMW5RNFVEMmxHeVAyV1pjVG9HNTBBZGtNUktJSUpQWW42VnRRdVhSdExuMGZYT0dFTUExbEJlem5KdkUzUTkyRGlMelRJZ0t0SXdVUHVxQVlhNXR2dm5LbVJlUndKc3NZOUZQVVlCR1M1VUk?oc=5",
-          "publisher": "The Motley Fool",
-          "published_at": "2026-12-05 17:20"
+          "title": "Citi Expects Federal Reserve Rate Hikes in December and January Before Three Cuts in 2027 - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd05pVW1xRlAtWGRZYURIS2JxWkJzN1k0Q0RjNUhJb1ZlenhtX3o4ODNHdFE1eEZiZlJ6VE15RWloZnkyMldWajhLMFlNSDdYSDU1VkF6dEhFaDNyWnNyVkw0Q1VqQ0JsWUxsTmlFN3dYdWpLYk9mSDBWVjhobkdXTk9Yc1ZNc3kyRUVXTnAyN3d6MlRST25WeUR1azg?oc=5",
+          "publisher": "Yahoo Finance",
+          "published_at": "2026-12-06 13:55"
         }
       ],
       "related": [],
@@ -556,13 +388,13 @@ window.NEWS_DATA = {
     {
       "id": "finance-006",
       "category": "finance",
-      "title": "Gold prices next week: Optimis",
-      "summary": "Gold prices next week: Optimism returns, market awaits Fed interest rate decision. Vietnam.vn",
+      "title": "Dollar stands tall as traders ",
+      "summary": "Dollar stands tall as traders turn to the Fed Global Banking & Finance Review",
       "key_facts": [
-        "Vietnam.vn 于 12-06 00:56 报道：Gold prices next week: Optimism returns, market awaits Fed interest ra"
+        "Global Banking & Finance Review 于 12-07 01:06 报道：Dollar stands tall as traders turn to the Fed - Global Banking & Finan"
       ],
       "entities": [
-        "Vietnam.vn"
+        "Global Banking & Finance Review"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -572,10 +404,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Gold prices next week: Optimism returns, market awaits Fed interest rate decision. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2dGRkdKazRsY0N5S2pGeUJZbXd5dk9IUVczNms3Vmg2UWI5VFAxcFVla2UtWk1KbkpNdVI4N1Z3bU1yREFRTmx2MHFCdU5zUXhHOXRTYlBtZnY5RE56V1g1V3UyanoteGlBenk4Y1N6RDF1R29mSjFRaW1LRUJZeE9OV2JVLVpKQkg0MHU2c0pHdTNnTHROVVdWZHdncGFvU1V6QUNKbkp0SmtsSEJv?oc=5",
-          "publisher": "Vietnam.vn",
-          "published_at": "2026-12-06 00:56"
+          "title": "Dollar stands tall as traders turn to the Fed - Global Banking & Finance Review",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGZud2wzanNFelg2SFlVZEZJbTdCSUtRaHRHenQ0N3VuZ1lUNnNrbzVIQ0ZMWnZ3ZWNnMjN1aC1nQTA1V0JwRFV0MGlfbklOSWQzZVI1Nnphc1JhWnVQNzdIYjZYZlBpRkNaS2dzRUVjWFF4T01nU2M5U2JXV09PVkJ3?oc=5",
+          "publisher": "Global Banking & Finance Review",
+          "published_at": "2026-12-07 01:06"
         }
       ],
       "related": [],
@@ -584,10 +416,38 @@ window.NEWS_DATA = {
     {
       "id": "military-001",
       "category": "military",
-      "title": "#每天认识一件兵器#伊朗情报局特战手里的现代化改装56 ​ ",
-      "summary": "#每天认识一件兵器#伊朗情报局特战手里的现代化改装56 ​ 新浪网",
+      "title": "123 Critical Targets and Aroun",
+      "summary": "123 Critical Targets and Around 500 More: Ukraine Develops Strategic Strike Plan Against russia Defense Express",
       "key_facts": [
-        "新浪网 于 12-05 21:39 报道：#每天认识一件兵器#伊朗情报局特战手里的现代化改装56 ​ - 新浪网"
+        "Defense Express 于 12-06 22:46 报道：123 Critical Targets and Around 500 More: Ukraine Develops Strategic S"
+      ],
+      "entities": [
+        "Defense Express"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "123 Critical Targets and Around 500 More: Ukraine Develops Strategic Strike Plan Against russia - Defense Express",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSGprM0s1blp2OFZwZlhZNnJVTHgzV1RNTDlubXFnQkw5U2hIOG5lYkFGWUFQU2pBamFDS3VRbGtIUjJSLTVxS1dQQVpMNjJDb28zQVlUVUUtZUxGWGU3V0lTdGNEVG44R3FiX1RlSzQ1bXZycUJQelVtdzdzQmtYMS10dGJSTGk5N2luSVJqMV9NUVJQRTNySU1KQ1ZuUVZBeXh5TENMRzBjTnQzcVRvVWRBZ3NZeDFORmlodE9aMGlZZWUxNk9McnpkeXlLcldLREE?oc=5",
+          "publisher": "Defense Express",
+          "published_at": "2026-12-06 22:46"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "military-002",
+      "category": "military",
+      "title": "2026/12/5 KNDF第三战区和KA联合举办新兵集训。",
+      "summary": "2026/12/5 KNDF第三战区和KA联合举办新兵集训。 ​ 新浪网",
+      "key_facts": [
+        "新浪网 于 12-06 15:31 报道：2026/12/5 KNDF第三战区和KA联合举办新兵集训。 ​ - 新浪网"
       ],
       "entities": [
         "新浪网"
@@ -600,38 +460,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "#每天认识一件兵器#伊朗情报局特战手里的现代化改装56 ​ - 新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XTlpScXprQmZmNFFTX1RpdUZrWDZLMkNURnZqcFJGN3VKcEFaY3ByeEswWENvejBGNmc4Ymt1Wmg3Mkp2aGh5YUJLeDFZbjdrTkJSZUZUV0RpOE1lUlVTUkVuNA?oc=5",
+          "title": "2026/12/5 KNDF第三战区和KA联合举办新兵集训。 ​ - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kLUNDamsyOGtFazBjd09TZExzQXlSaU5SYzRxQVBPS1gzZ2w3a1ZhbFFfWW9GeUx3MkxfcmFpS1VWTUFwMlVpWUdwZ0RqSm9ncHhGdHg2SEJoTmRrTDQ4ZGlTaw?oc=5",
           "publisher": "新浪网",
-          "published_at": "2026-12-05 21:39"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "military-002",
-      "category": "military",
-      "title": "2009年美国胡德堡军事基地枪击案凶手伏法 - 香港電台",
-      "summary": "2009年美国胡德堡军事基地枪击案凶手伏法 香港電台",
-      "key_facts": [
-        "香港電台 于 12-05 22:18 报道：2009年美国胡德堡军事基地枪击案凶手伏法 - 香港電台"
-      ],
-      "entities": [
-        "香港電台"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "2009年美国胡德堡军事基地枪击案凶手伏法 - 香港電台",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSm1WSTFVa0pvaEIxdWxGMFVDVXk1OHMwV1lJWlNPS2h2MzhCaUN4U3BBVEtvV2t1dURiQWxubS1nMnBZV0RNa0p3NDZpOWJ3dXMwRnZHM3o5c05FVWwzUF9Sbnl2U1NBWVRvUXd2YndYeVRMSmg4ZlpVZ2IxU0ZyR2NVbWxleVpJWmJz?oc=5",
-          "publisher": "香港電台",
-          "published_at": "2026-12-05 22:18"
+          "published_at": "2026-12-06 15:31"
         }
       ],
       "related": [],
@@ -640,13 +472,13 @@ window.NEWS_DATA = {
     {
       "id": "military-003",
       "category": "military",
-      "title": "40 thousand UAH per month even",
-      "summary": "40 thousand UAH per month even on vacation: The Ministry of Defense revealed details of increased payments to military personnel from January 1 Судово-юридична газета",
+      "title": "40国军方代表齐聚珠海 - Sohu",
+      "summary": "40国军方代表齐聚珠海 Sohu",
       "key_facts": [
-        "Судово-юридична газета 于 12-05 14:55 报道：40 thousand UAH per month even on vacation: The Ministry of Defense re"
+        "Sohu 于 12-06 13:27 报道：40国军方代表齐聚珠海 - Sohu"
       ],
       "entities": [
-        "Судово-юридична газета"
+        "Sohu"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -656,10 +488,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "40 thousand UAH per month even on vacation: The Ministry of Defense revealed details of increased payments to military personnel from January 1 - Судово-юридична газета",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWFdySmFEN2t5X18xSWZ6LUI1Y2JfWWhfbGtfNS16UWhZeGxsdFpadlVPdTlMbzlrNVNwWmxHWFUyaTJIZVl5MVl4TG5WRjNyQWhHSGRPV01qU1BxX2NFVGZVR0RJM0Z6NUhWdGFqZFVTMTZyZFphb0ZMcENBRjZNOG1JcGJGaDVLNlA4WENwMjRJMW1WelF6amV1OTRrRHJTcGhyMDR5Tlp2TUljUjQ2di1DUmd2d1FsU1pjVXZ1a1NIUC1yZ01DS0R2T2NIcGhJN1d2bVdsbEJ4ZHdZSFhidThDMHJhaFc5?oc=5",
-          "publisher": "Судово-юридична газета",
-          "published_at": "2026-12-05 14:55"
+          "title": "40国军方代表齐聚珠海 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjYtNUVVSGw1LXpabERwb1J6UEExUGZjaTlyNHlLZ2ZxdFE1OEIwR0lqVVJ0SHVqcjBiSEFsX2YzQ1pibzZrMzE2djBEbXFiLWlmNTlSVjdnSkZlc1pKZGlSdXBGSGdoTnpsejBlQVFOZGlPcTVYUWZsQzJ2VEhCblhDSmg4eG1nWDE0dw?oc=5",
+          "publisher": "Sohu",
+          "published_at": "2026-12-06 13:27"
         }
       ],
       "related": [],
@@ -668,13 +500,13 @@ window.NEWS_DATA = {
     {
       "id": "military-004",
       "category": "military",
-      "title": "AI重现英雄音容笑貌 - 人民网军事",
-      "summary": "AI重现英雄音容笑貌 人民网军事",
+      "title": "Army Navy created favorable ca",
+      "summary": "Army Navy created favorable capacity in defense, naval combat Mehr News Agency",
       "key_facts": [
-        "人民网军事 于 12-06 00:55 报道：AI重现英雄音容笑貌 - 人民网军事"
+        "Mehr News Agency 于 12-06 11:45 报道：Army Navy created favorable capacity in defense, naval combat - Mehr N"
       ],
       "entities": [
-        "人民网军事"
+        "Mehr News Agency"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -684,10 +516,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "AI重现英雄音容笑貌 - 人民网军事",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52RVZzTlNBZnRSUTl6WUxDYzFueC1BUVloWFNpVU1rVVN1Mm9vaXItLWxjWnlvS1RLaU1iMkhhcjlaY3NCcEJzNVVIbnNqT09HN3JfaklrYkNNQ0JaTzJzNmZob3ZnRlYwME1NNE91UQ?oc=5",
-          "publisher": "人民网军事",
-          "published_at": "2026-12-06 00:55"
+          "title": "Army Navy created favorable capacity in defense, naval combat - Mehr News Agency",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTENIbDNsaUVfMGZfeVJueUJxNEZTV2hPT25jTHdKTjZEV3EyWktMNk9IaERBVl9QNHotdEFtVlVEbEJCWUU4bEprQkpKT251ZDNPcHdvQXVIYjB4bjJmVU16aTQwczcxSzkyel9rSmRleENZa1VwUGtjQmFFRWJBX2g4VjY5R0hKRHFWcUg3bzMyM2hBaW1pT0psYmY?oc=5",
+          "publisher": "Mehr News Agency",
+          "published_at": "2026-12-06 11:45"
         }
       ],
       "related": [],
@@ -696,13 +528,13 @@ window.NEWS_DATA = {
     {
       "id": "military-005",
       "category": "military",
-      "title": "Austria to Extend Compulsory M",
-      "summary": "Austria to Extend Compulsory Military Service to Nine Months The Defense Post",
+      "title": "Azerbaijani Air Defense Units ",
+      "summary": "Azerbaijani Air Defense Units Test Counter-Drone Capabilities caspiannews.com",
       "key_facts": [
-        "The Defense Post 于 12-05 18:10 报道：Austria to Extend Compulsory Military Service to Nine Months - The Def"
+        "caspiannews.com 于 12-06 22:00 报道：Azerbaijani Air Defense Units Test Counter-Drone Capabilities - caspia"
       ],
       "entities": [
-        "The Defense Post"
+        "caspiannews.com"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -712,10 +544,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Austria to Extend Compulsory Military Service to Nine Months - The Defense Post",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGdOSzVPV1dPakhtM2QwR0N4ZnQ3S1FUVFVES0tacUk0THdqS0ZsTjV2YjVDekdSd3lraTJOODRDTmtxcGxUN0cxbUs1WVpxWUx1Yy1GczFrYXJVMzB0UWxBZENNc1FUbUdLV2d0MU56R3VSVjFib0NyOVhwcTdVZ284R1VRWmdLd2JOYjN1eUpqRTlYV3Y5SDlZYnhQMTNO0gGmAUFVX3lxTE1jOXpocS1qeGpfU2hwdTVZZk9RWERNTVdsUDJsNlA2XzY0SjVvU3lLd0xGbldWTlNoMzRxazBIVV9GeGV3V09RYWNoNEVHREN0aXdRd25lZE9seHNza3JJR3Y0by1YX2RXclBvX1p5eGE5eXZpYVFwODh6N1AxeE5EOUk0YnRaWmJDZ2dmaXRKQlpFd05yMVpfMkdtdmswcUJCVFdkWEE?oc=5",
-          "publisher": "The Defense Post",
-          "published_at": "2026-12-05 18:10"
+          "title": "Azerbaijani Air Defense Units Test Counter-Drone Capabilities - caspiannews.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYnlNX09XM3NpLTdhM1JjOWVfa2NoUXM3bndTbFRSY3hQdWRKWWcxR1RZaVZtVnpoMVBSZ09UVzdONjQySTQ2blB2N3BETWRnZXZDTDNIdld0Y0VaMXNNVnJ3eGRCZVd6ZmlvT0E4Y3J0ZjEydW1jbWlqd2xlYnQ3Q2dscW1PaE5YVTVGVGxBTUthV2d3SXkwNkpTVVkyU2pneXJNV1FuREJ1TnVxQ2x4cQ?oc=5",
+          "publisher": "caspiannews.com",
+          "published_at": "2026-12-06 22:00"
         }
       ],
       "related": [],
@@ -724,13 +556,13 @@ window.NEWS_DATA = {
     {
       "id": "military-006",
       "category": "military",
-      "title": "China Fired Space-Based Interc",
-      "summary": "China Fired Space-Based Interceptor at Missile in October Test: Report The Defense Post",
+      "title": "Bangladesh taps China, Turkiye",
+      "summary": "Bangladesh taps China, Turkiye to build military capabilities The Economic Times",
       "key_facts": [
-        "The Defense Post 于 12-05 18:10 报道：China Fired Space-Based Interceptor at Missile in October Test: Report"
+        "The Economic Times 于 12-06 18:21 报道：Bangladesh taps China, Turkiye to build military capabilities - The Ec"
       ],
       "entities": [
-        "The Defense Post"
+        "The Economic Times"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -740,10 +572,178 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "China Fired Space-Based Interceptor at Missile in October Test: Report - The Defense Post",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekpxNGVzT2ZsZDNBNVNTNVozQk92Mzd2ZVZraTN6UGlwM2VhckZRcWYzclQ1YjZGeTRlNzBoVmgxM1dHYzZBTU1rUmZwQ0hSazhsdkRSN0NhSExpY1JvRWE1OEpaZ19oR3BIV3RsNGtRNU53d2M5blAwa0kwcGlPSHl4RFludUYyWXdNdExlRzFQNEd0YjROWGx2TDk3SEVKV3loY1NhY09GcDdP0gGyAUFVX3lxTFBfeW9FdGZ1Wml4aGxpZDY4Wk96SEg1WGVQMlhQQmlLS2tvRk9KR01YVHctUnVCQ3VSMGRCanlFczc5bTJndW8zdWJESTV1cGQxWG1DS3VvV2hxd2dKSVMwTnNoemVQZUtadWx5MW1tamdxd2ZHVzdQUExyQ2ppNmhEOXhCenBWYW5IVnpsQzFrXzNzTGRjaFRpbVh4Mm9jOGRWYXZOU0JOc0ZrRzJSRDdEWmc?oc=5",
-          "publisher": "The Defense Post",
-          "published_at": "2026-12-05 18:10"
+          "title": "Bangladesh taps China, Turkiye to build military capabilities - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeThoZlpQVUpmWF9ZQ21ZT1JDa1R0V3Z5cFdYVTYwZW82YVpXdGlDS1dGZERXc1ptNXZSVl9TOWVvcFJkTjJHYzhuR2N4Qnl0SDJvbkZiX200MTI1WGxqeHA5NFA3RnRYbDR1ZXkyWnZFU2lrNTZSa2thRnMzOTRrSzFwQnBmWnJoOFNVc2hYZGk2NXZDU3JQWk5VbEtQZ0dLNkVXTThNUHVuam1PQlZmM2VRTmVTWXF2RnV0WFBZOHdxSTJCaHfSAcsBQVVfeXFMTWgzNS1OMm0wWDN0Y2phYU1CN0pQMnZaMWRkSTJFdUhpNEVCaTB3c0VWMnJLbzBxejBUaFQyRzI1VXYzTUtSVFdHZGFvNGxZRktJLU9lMkl5dHk2ZEwtR2JWV2lTaXdoNUY2RUhNRVBWWDY1d3VnUTVNNjZlajVTeV9objgtTnR6aGtmdHZiLWVyemZPRHVoQXJzV2d2TjhVdXpLWlVRdkpxT2lOZFd6bF92NDh4WHpxUlFUVEcwZUYyWWNnQl92NFlGajQ?oc=5",
+          "publisher": "The Economic Times",
+          "published_at": "2026-12-06 18:21"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_cn-001",
+      "category": "politics_cn",
+      "title": "China Coast Guard expels Japan",
+      "summary": "China Coast Guard expels Japanese fishing boat near Diaoyu Islands China Labour Bulletin",
+      "key_facts": [
+        "China Labour Bulletin 于 12-06 11:45 报道：China Coast Guard expels Japanese fishing boat near Diaoyu Islands - C"
+      ],
+      "entities": [
+        "China Labour Bulletin"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "China Coast Guard expels Japanese fishing boat near Diaoyu Islands - China Labour Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX3dGYU9UMEZucmtUMEp1RXVQNnB0RnJqVDRPd2htRlN3czB6VGRmQ2pZazRMeUR3eUhWTFF1UHZyLTg3VHA5R2s0SlVwZXpjRl9mLW5WeDVtSlFTYVhGVnhrcGdqd25rZHdPQzdFYldVLTJIZjA1emFYNDJ4RGl5OG9vVS1Jb3BzcDV2UDFFV0NXWG9DMVR1R0UtMA?oc=5",
+          "publisher": "China Labour Bulletin",
+          "published_at": "2026-12-06 11:45"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_cn-002",
+      "category": "politics_cn",
+      "title": "China Extends South Koreans' V",
+      "summary": "China Extends South Koreans' Visa-Free Entry to 2028 as Parata Air Adds Regional Routes 파이낸셜뉴스",
+      "key_facts": [
+        "파이낸셜뉴스 于 12-06 21:59 报道：China Extends South Koreans' Visa-Free Entry to 2028 as Parata Air Add"
+      ],
+      "entities": [
+        "파이낸셜뉴스"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "China Extends South Koreans' Visa-Free Entry to 2028 as Parata Air Adds Regional Routes - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzcFdjOFBNTkN3UG84SmpwZ2d1TWNFekJKNEIza2dDYzJZcWU0TEJiQVZvMUtSbGYtdnpBT3B3bTZPazhtT3JEN01kWXJabVdDQUYwckxNQzY?oc=5",
+          "publisher": "파이낸셜뉴스",
+          "published_at": "2026-12-06 21:59"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_cn-003",
+      "category": "politics_cn",
+      "title": "China’s Cross-Border Gambling ",
+      "summary": "China’s Cross-Border Gambling Crackdown Began Before the 2027 Rules, Says Expert iGamingToday.com",
+      "key_facts": [
+        "iGamingToday.com 于 12-06 23:47 报道：China’s Cross-Border Gambling Crackdown Began Before the 2027 Rules, S"
+      ],
+      "entities": [
+        "iGamingToday.com"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "China’s Cross-Border Gambling Crackdown Began Before the 2027 Rules, Says Expert - iGamingToday.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDZITlBaeElUUXE2Q29QMmlicFFFYjBiMDE1b3oyTUFUdzI5SXh5eVUzZDJBd0ZqYWNSNUg0d1F2bEtZMks2X2Fhc2RVRXM5blJCUnJJOERNOEtNWE5sdlViMDdBTnFaSVo0RUJ1UzhBcDE1T3lWc0E3S3pXaWZ0MjNiRXJqcGYxYko3OWpOem9ZWlc1cjFvZW1vQ210OUJQakNmRXNVakhGaElx?oc=5",
+          "publisher": "iGamingToday.com",
+          "published_at": "2026-12-06 23:47"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_cn-004",
+      "category": "politics_cn",
+      "title": "DFA defends Lazaro’s China pol",
+      "summary": "DFA defends Lazaro’s China policy, cites 18 incident-free Ayungin missions Politiko.com.ph",
+      "key_facts": [
+        "Politiko.com.ph 于 12-07 00:46 报道：DFA defends Lazaro’s China policy, cites 18 incident-free Ayungin miss"
+      ],
+      "entities": [
+        "Politiko.com.ph"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "DFA defends Lazaro’s China policy, cites 18 incident-free Ayungin missions - Politiko.com.ph",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbnZ1VHRYQWR5YXVlTEU5Yk1rY2lXdHg1eDFvOWdscTNscDA4b3NybVZ6UjhGRGhfUlZwd1pjTzVoa0xYcXZNNTRkR3FJVGhrNzVjdDFOSEdsWUppUzNBNzlwRmxsSkJONW0zUTFmeEJSa2dXWkZCd3dpT2hSLUgyWVcyQjFWbGhpaDM3eWlZMVRSaktZM1VLNUtVVXdoQQ?oc=5",
+          "publisher": "Politiko.com.ph",
+          "published_at": "2026-12-07 00:46"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_cn-005",
+      "category": "politics_cn",
+      "title": "Diplomats appointed to China a",
+      "summary": "Diplomats appointed to China and Russia The Mandarin",
+      "key_facts": [
+        "The Mandarin 于 12-06 22:41 报道：Diplomats appointed to China and Russia - The Mandarin"
+      ],
+      "entities": [
+        "The Mandarin"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "Diplomats appointed to China and Russia - The Mandarin",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb3BQdWZWTmdNMGF6Z0lNNE9iekNwQkx3VWdLRmxrNV96NUlRdFFBRF9BYUZDQkl0ZWlSX3A2ZVU3WGxfdVBmVTdUdUZndWlJc19USFJtUWVQRTRzOVQxQnJTVUR5TGkxR0RTc0pieDFsdkswRFpleG5SZnJJNkVEMWh0bk4?oc=5",
+          "publisher": "The Mandarin",
+          "published_at": "2026-12-06 22:41"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_cn-006",
+      "category": "politics_cn",
+      "title": "Eisenkot announces new governm",
+      "summary": "Eisenkot announces new government in Israel, set to unseat Netanyahu South China Morning Post",
+      "key_facts": [
+        "South China Morning Post 于 12-06 20:01 报道：Eisenkot announces new government in Israel, set to unseat Netanyahu -"
+      ],
+      "entities": [
+        "South China Morning Post"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "Eisenkot announces new government in Israel, set to unseat Netanyahu - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT0dzMF9OZEJiRVZkdzBqVnBaeFRlR1NOTEtpWFBiY3dVWC1nUGpOZ29ERWhaU1IxOEtWRS1LYVBvMEpuWWhNOE5kS1FkRVNNZ3ktbndOWXdpVDRqNUNZTTl4akpiZkd2QTlMYnViWjBEMDRKUEpuN1d3Smt1WnNZUk9vNnp3WWUxMlFYZzVuYTB1N2Q0WkhRT2syaEl1UHk4bzdRVXlwNUxTTzBUV0x3ZWptNFVhWGhoSUNGb2Vkd9IBvwFBVV95cUxOLVh0Z0ZveExpQVpURU91eWtpNlFpc0ZtNkF3bEpKTlIzUnhkRWVXUFNyUVN2cEotQVRwanZ1d28wa2dwempnemRaOGRVQnc5MjV5anFzeVVnR2FOb1R6bHdOUzVOa2R5RUVtcTBuUVJQZkxkWmJjMmZra0Y3YUZnRjdFdTF2alYxdldoZ3JrdnUzYVBuYlgwckg1NnplZW5sZkk0Z2dXSE4xTUYxZktoLVFhWXZteE11RWhNS2pwOA?oc=5",
+          "publisher": "South China Morning Post",
+          "published_at": "2026-12-06 20:01"
         }
       ],
       "related": [],
@@ -752,13 +752,13 @@ window.NEWS_DATA = {
     {
       "id": "politics_eu-001",
       "category": "politics_eu",
-      "title": "\"Music in Belgrade does not ch",
-      "summary": "\"Music in Belgrade does not change\", analysts draw Rama's attention to Serbia's stance towards Kosovo Bota Sot",
+      "title": "Alexandru-Mihai Ghigiu：自愿合并的地方",
+      "summary": "Alexandru-Mihai Ghigiu：自愿合并的地方行政单位可能获得欧盟资金 Informat.ro",
       "key_facts": [
-        "Bota Sot 于 12-05 13:23 报道：\"Music in Belgrade does not change\", analysts draw Rama's attention to"
+        "Informat.ro 于 12-06 20:07 报道：Alexandru-Mihai Ghigiu：自愿合并的地方行政单位可能获得欧盟资金 - Informat.ro"
       ],
       "entities": [
-        "Bota Sot"
+        "Informat.ro"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -768,10 +768,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "\"Music in Belgrade does not change\", analysts draw Rama's attention to Serbia's stance towards Kosovo - Bota Sot",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUjNwbHJ1U3JWQ19vZkFPNTZ6VW5ZRlBXczlVeTRxQ09US3NYWWxxMWt3dHA5dGhXdnhBRjNncTZ4RTRzUktfQUZUWWw3R0pUajZld0xiN2Y4LUEwSHB6b1pNMlpzU19XTlRHUUZ6d01fRlVRQmxNY1V3OEozX05IM0ZYTVNpS0dwNDloYTlHSExOMmdkdTI3a3huODE1WWM2cGIwZnFJRGp5eTF1amF5LVdMYzQya05HTEJCVmM3b3ktRUxKZ0R2MllkMXBFZU0zdUtxRDZBQXRpR0ZWRk1JT2NvbzhtYkVDSjZTcg?oc=5",
-          "publisher": "Bota Sot",
-          "published_at": "2026-12-05 13:23"
+          "title": "Alexandru-Mihai Ghigiu：自愿合并的地方行政单位可能获得欧盟资金 - Informat.ro",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSHNJVGdUMzBQLU5wT2ZrOTdSY0ZvV0RWWG9MdG8zVm8zSDdwNXlQM09aZUtIR2NoWGFCejVsZzc3a0MyUUtpaVlyOUMxUVNwUnZPX3NMb2E1a1IxWTlPZTU2OGlwbDZOREU2Zy1IcDZIRWFHamJ6R3ZkbmhRSWJXVGhHM2FWOFRiclNROXVlSGVpdnZEUmstdFZXbW04WkQtTWVyLWJGNFRyTkdr?oc=5",
+          "publisher": "Informat.ro",
+          "published_at": "2026-12-06 20:07"
         }
       ],
       "related": [],
@@ -780,13 +780,13 @@ window.NEWS_DATA = {
     {
       "id": "politics_eu-002",
       "category": "politics_eu",
-      "title": "Armenia’s migration policy pri",
-      "summary": "Armenia’s migration policy priorities have been presented Radar Armenia",
+      "title": "EU countries move closer to de",
+      "summary": "EU countries move closer to deal on new emissions rules for cars Business Standard",
       "key_facts": [
-        "Radar Armenia 于 12-05 11:41 报道：Armenia’s migration policy priorities have been presented - Radar Arme"
+        "Business Standard 于 12-06 14:21 报道：EU countries move closer to deal on new emissions rules for cars - Bus"
       ],
       "entities": [
-        "Radar Armenia"
+        "Business Standard"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -796,10 +796,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Armenia’s migration policy priorities have been presented - Radar Armenia",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxNjNMa0xDUUZDbUNQSGpYdUxHWnhpSGhKMUJpNU95U2p2amY0YjVnSTRrb2NnR3RLZktOaHV5RUlsaEhIZ0dhaXMzYzJMQ2JRMWJ0TFNR?oc=5",
-          "publisher": "Radar Armenia",
-          "published_at": "2026-12-05 11:41"
+          "title": "EU countries move closer to deal on new emissions rules for cars - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX09wLUJIUTJCS3lFcUptbDF1UGc0RkN6dGt6eVFZMFJwOTVFTHZoNVdLVG4zTVhaUzkyT3IyRnZEOHcxek0tWEVHVEhramVOQldVNHBoNnJRNThKS3B6UU50ZTB3eHpKTXFHS1J5d2stUE5lc1BadGw1cTNuTFNXRHpCcE9zOE5oQm0yUlViZjBjUmh0MkFGVThpVHhneGpRZXBMOWtBTTVtVDVicVlwMnZuMG8tcDNiOEtGOWJHZjMwNnYzOG1QZNIBzgFBVV95cUxQQS12aUpSTjUzOVZMUkxzMlRXR2g0aHE4amlsYUt1V0VyTzlDendjdzhMamtrMUg0NGxoS2MyZjVhSFJ3SVpHUE9URUpJWVJCMS1NVXZNQzNDNV9uQjA5WjFzZllwMXBDdFM4WUlPTWRnTUFmMVNlMG5rODhUaTJlOU03SUoxRVgtNVBlNFBvMXkxVUVMV29UYU1ldUc1NTJKa002SENTUVJlNFE2blV3bnZ1bmMzZTd3OWo3bnlvV2ZvS1RLanFLS2tUTzZXdw?oc=5",
+          "publisher": "Business Standard",
+          "published_at": "2026-12-06 14:21"
         }
       ],
       "related": [],
@@ -808,13 +808,13 @@ window.NEWS_DATA = {
     {
       "id": "politics_eu-003",
       "category": "politics_eu",
-      "title": "BCG: EU industrial rules threa",
-      "summary": "BCG: EU industrial rules threatening Morocco's role in EV supply chains HESPRESS English - Morocco News",
+      "title": "EU foreign policy chief accuse",
+      "summary": "EU foreign policy chief accuses US envoy Kushner of embracing Russian narratives on Ukraine TRT World",
       "key_facts": [
-        "HESPRESS English - Morocco News 于 12-05 12:03 报道：BCG: EU industrial rules threatening Morocco's role in EV supply chain"
+        "TRT World 于 12-06 20:14 报道：EU foreign policy chief accuses US envoy Kushner of embracing Russian "
       ],
       "entities": [
-        "HESPRESS English - Morocco News"
+        "TRT World"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -824,10 +824,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "BCG: EU industrial rules threatening Morocco's role in EV supply chains - HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaEFaY0pwQnpPNmVuRzFoaERlMU9IajhwTXhMUGJrQzF4cGtLa3p3LTRQaFZ2NjRHRmF2ZGNxRUM3VGNOUjhHUG1teVkxa0NDSHYzbV9jOXJWd0lwb3h3dk53bHJKeW1CLUkyVWJMNFpFMlhVVEV6S2ZMaTVpYUhLOUpUNjdoaWlLN3JzVVdJTVJwaWVjUmNwY2xMdEZIQjI0bUY5RzJ2aWk?oc=5",
-          "publisher": "HESPRESS English - Morocco News",
-          "published_at": "2026-12-05 12:03"
+          "title": "EU foreign policy chief accuses US envoy Kushner of embracing Russian narratives on Ukraine - TRT World",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yYXhrN2VqcjY4LWhpNjVWZHZYVzRZWHloS0MwdUVKZXJwd19oSUswSDZEcnlScE1Dc2QteW1jWC00TUZsSVB0czJZc3l5NkxJZDhWbGhmaTI?oc=5",
+          "publisher": "TRT World",
+          "published_at": "2026-12-06 20:14"
         }
       ],
       "related": [],
@@ -836,13 +836,13 @@ window.NEWS_DATA = {
     {
       "id": "politics_eu-004",
       "category": "politics_eu",
-      "title": "Bangladesh to begin FTA talks ",
-      "summary": "Bangladesh to begin FTA talks with EU on 15 Dec: Commerce minister The Business Standard",
+      "title": "EU foreign policy chief highli",
+      "summary": "EU foreign policy chief highlights disagreements with US over Russia Apa.az",
       "key_facts": [
-        "The Business Standard 于 12-05 18:26 报道：Bangladesh to begin FTA talks with EU on 15 Dec: Commerce minister - T"
+        "Apa.az 于 12-06 23:24 报道：EU foreign policy chief highlights disagreements with US over Russia -"
       ],
       "entities": [
-        "The Business Standard"
+        "Apa.az"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -852,10 +852,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Bangladesh to begin FTA talks with EU on 15 Dec: Commerce minister - The Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORUJ5RW80bDlVbGlwV0ViVUk2MUp2NFpJWlNXbGdkaC11enBWVWJMZFZRRlI1Z3RKb1NpVXdvajlCUXNEQmU0UTlMRU5xYVhrMkRjZ3RzR3Jjb0YtLXNRTDZaVnA3dy1mY2xjVXRhQ1RTaDlLbGJ6NldCektvMTh2MHVUMjVGdExEVTRfREpKY0tBeFR0UmJfOWhZZ3ZQYkdJeDJ3?oc=5",
-          "publisher": "The Business Standard",
-          "published_at": "2026-12-05 18:26"
+          "title": "EU foreign policy chief highlights disagreements with US over Russia - Apa.az",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZm1fbEVvS3RISzJPUjJmbkdZTlZBSTROc1B6aGg3R1oxQ1V4Zi1oQ1NQRGpwanB5UjQwNVd2b191TFFONlVVU2JDTmRxZm53aHkyS2ViOVhOOUo0N3FVWFpMdVNUbjF3NklhaS1lakw3ZlRxSjZhUHp0X0czYlJGTGRJMnFnMmRrc09XWGpELVpwWWl4eHNrbEFTRDhUODNtdUE?oc=5",
+          "publisher": "Apa.az",
+          "published_at": "2026-12-06 23:24"
         }
       ],
       "related": [],
@@ -864,13 +864,13 @@ window.NEWS_DATA = {
     {
       "id": "politics_eu-005",
       "category": "politics_eu",
-      "title": "Brussels reminds Serbia of the",
-      "summary": "Brussels reminds Serbia of the need to implement EU sanctions against Russia after Vucic-Putin talk Bota Sot",
+      "title": "EU nears deal on new vehicle e",
+      "summary": "EU nears deal on new vehicle emission rules The Economic Times",
       "key_facts": [
-        "Bota Sot 于 12-05 12:29 报道：Brussels reminds Serbia of the need to implement EU sanctions against "
+        "The Economic Times 于 12-06 18:10 报道：EU nears deal on new vehicle emission rules - The Economic Times"
       ],
       "entities": [
-        "Bota Sot"
+        "The Economic Times"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -880,10 +880,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Brussels reminds Serbia of the need to implement EU sanctions against Russia after Vucic-Putin talk - Bota Sot",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNTBGMGNkY01xZWtYZXlVU1hfM0p0YTVNeVBUdkxPSS1abXpUa1Y0TXFRdnhuemxKb2YtRlZDZ1R5eWNPTVIyNjV1cUYzbkVYMk53b3c1b1d2aFVieFBSakVvTDN0VUFSbG1OZ2lNMnlnOUg4SkJQX21hekVPLTZkWUdNRE5tRlV6TnQ1TGZ2MC1IT011NGtiU0p3b2pCVjR3QUdDUElaaE5XQjFoaVg4czZTcFg1dTlZZmotUGFJZ2ZyTFk0OFVhMmxPNmJlR2xuVFotaEQyVEEtZWZYemdUMGQzZVNCQnhNRERR?oc=5",
-          "publisher": "Bota Sot",
-          "published_at": "2026-12-05 12:29"
+          "title": "EU nears deal on new vehicle emission rules - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaElKVXdad1FXamFReG9oM2FjU25BNWhKLU9ib1ptQWxRQk9TR1o1MWZvX3RTTW1wbnBZVUlGd2lVMVJyel9oUFpZUEJRQmhVOGVDcnFmd2hTZVJEQXpxSFZwYXRWWWlXeXBPaTNfTlRDbF9MdjNFeFFlRXZ0cWEzbEZKTldQRkI0cS1RdXNLazVOZl9EV0J0TkFpZWZndEx1WXVXU0E2dHJBbkh3WXFGRlNHRG40ZlJESmZBTTlMQ2JXdjVQbFV1TXlOY9IBywFBVV95cUxOaElKVXdad1FXamFReG9oM2FjU25BNWhKLU9ib1ptQWxRQk9TR1o1MWZvX3RTTW1wbnBZVUlGd2lVMVJyel9oUFpZUEJRQmhVOGVDcnFmd2hTZVJEQXpxSFZwYXRWWWlXeXBPaTNfTlRDbF9MdjNFeFFlRXZ0cWEzbEZKTldQRkI0cS1RdXNLazVOZl9EV0J0TkFpZWZndEx1WXVXU0E2dHJBbkh3WXFGRlNHRG40ZlJESmZBTTlMQ2JXdjVQbFV1TXlOYw?oc=5",
+          "publisher": "The Economic Times",
+          "published_at": "2026-12-06 18:10"
         }
       ],
       "related": [],
@@ -892,13 +892,13 @@ window.NEWS_DATA = {
     {
       "id": "politics_eu-006",
       "category": "politics_eu",
-      "title": "CPI | EU Antitrust Chief Backs",
-      "summary": "CPI | EU Antitrust Chief Backs Digital Tax to Raise $6.45 Billion Annually PYMNTS.com",
+      "title": "EU set to clear India trade pa",
+      "summary": "EU set to clear India trade pact for signing on December 9, ahead of PM’s visit The Financial Express",
       "key_facts": [
-        "PYMNTS.com 于 12-05 16:54 报道：CPI | EU Antitrust Chief Backs Digital Tax to Raise $6.45 Billion Annu"
+        "The Financial Express 于 12-06 19:33 报道：EU set to clear India trade pact for signing on December 9, ahead of P"
       ],
       "entities": [
-        "PYMNTS.com"
+        "The Financial Express"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -908,10 +908,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "CPI | EU Antitrust Chief Backs Digital Tax to Raise $6.45 Billion Annually - PYMNTS.com",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQajFnWldhTk1RU2ZNWUozTl80cC0wRGtNaURkMk9zRlZTU3lCTlJ1R1Q1akpkQV9UZF9DeHBxVi13SW1LMXFiczVzZWQ0UlZlTEVodk9YVlBFQTFFLTFBQU5ncjdWYnlOeUJZSjIwa3FLOFFzNE4xX2FUN1FyQkRRX25ybjBPZnNNdTBKUUtnOTVYSHlVZzlzdXRSazdpbzQzT0pN?oc=5",
-          "publisher": "PYMNTS.com",
-          "published_at": "2026-12-05 16:54"
+          "title": "EU set to clear India trade pact for signing on December 9, ahead of PM’s visit - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQXU5SlZPZXI0VzBXZDRCSkRWelJzWjBuZGJRSEdZNkw3NGE2VHBTc0RyT0EtQm80TVhtZC1IenJLeHgxeEx0WTlhOXUzMVVtaGhGX3JaUW84UjJnelBlenJpb081NkxHWWRKWHNzeXZmbkotbVN1MllYcFhMZmNyQTBhakNzaGlYaUFaRm9GOXVEVWIzd09SZjlhamlNbmlVbFBTRFhYd1cxQzc1WHBpV3Y5eGtMVy14bmkzZ2R0OE9IMGVoX3ptQ2ljVUJWeUHSAdYBQVVfeXFMTUFxSkZDTFZObm1KNEhBX2RPYjNaWU1DN2h5aDRLdjdIODd6S3VKeEo5NkZOOGNJNXdDNjZfN2VubWhkR20yQnZmb24wb29LbW9JcnFKZXlLM2d6QTdsd1FkOXYyQTQ4bUZpS3d6SVlRcUl2Q0Z6VER5dE0yZXJxTEhsM3ViX3lvV2ltZnF3dFhhTWlJMFNyTXdZOW04Z2FxZ25wX09UcXhzRUJXVTNsY1VYUmtvZUdZSlNRS2s0VFplVzlZOHRfZW0yVndKcnBIQ2p6NHBmQQ?oc=5",
+          "publisher": "The Financial Express",
+          "published_at": "2026-12-06 19:33"
         }
       ],
       "related": [],
@@ -920,10 +920,38 @@ window.NEWS_DATA = {
     {
       "id": "politics_us-001",
       "category": "politics_us",
+      "title": "'Build Plants in U.S. or Face ",
+      "summary": "'Build Plants in U.S. or Face 300% Tariffs': Korea Must Mount All-Out Response Seoul Economic Daily",
+      "key_facts": [
+        "Seoul Economic Daily 于 12-06 15:01 报道：'Build Plants in U.S. or Face 300% Tariffs': Korea Must Mount All-Out "
+      ],
+      "entities": [
+        "Seoul Economic Daily"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "'Build Plants in U.S. or Face 300% Tariffs': Korea Must Mount All-Out Response - Seoul Economic Daily",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdm9NODNPQmFJRVc4LVhhc3phS3BRTkJ2OGtBdW1IZVNsX204eGJmYXNxNDBtMlFUbUJTeGRnMkpJTERudW9WRkxsZnJOZ3ZyTHptZE9jYkR5NmVCRkdiTDY0N1l5SnF0S0lyem5ELWNKbDd1eGU2Tk16eENCdXQyQXZHUlB4NGVsMW9WZVREczFwWDFfbjQzYUJsRjd4ZjVh?oc=5",
+          "publisher": "Seoul Economic Daily",
+          "published_at": "2026-12-06 15:01"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_us-002",
+      "category": "politics_us",
       "title": "25年来最贵的一笔债：正给白宫敲响警钟？ - 财联社",
       "summary": "25年来最贵的一笔债：正给白宫敲响警钟？ 财联社",
       "key_facts": [
-        "财联社 于 12-05 17:48 报道：25年来最贵的一笔债：正给白宫敲响警钟？ - 财联社"
+        "财联社 于 12-06 15:34 报道：25年来最贵的一笔债：正给白宫敲响警钟？ - 财联社"
       ],
       "entities": [
         "财联社"
@@ -939,35 +967,7 @@ window.NEWS_DATA = {
           "title": "25年来最贵的一笔债：正给白宫敲响警钟？ - 财联社",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1qSTlIN2J2dkZJX2h2cjB0bFJZQU05RWVhcnRlVGl1R1VNTUhsSG83QXpveXNJM2xjTDZRSWlZb29tOFI4TGJJSA?oc=5",
           "publisher": "财联社",
-          "published_at": "2026-12-05 17:48"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_us-002",
-      "category": "politics_us",
-      "title": "AI模型加速破解加密技术！Anthropic与OpenAI将",
-      "summary": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 Sohu",
-      "key_facts": [
-        "Sohu 于 12-05 18:52 报道：AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 - Sohu"
-      ],
-      "entities": [
-        "Sohu"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMEVVU2JuMmZjN1cyQU5YNkdFTzl2Qm9DR2Q2X093MmhVNVl0OHR3RmJLRmY0andLUlB5aHJxbjFjTlpEYnZrNlYwV3Fray12ZFg0UkJFeF9MRm9SMWQtVGM2ZGRHVFJweU5vSDV0aFBULWZPMks2cFZxZnNmLWFweWkxbzRyUnVEUjVXcg?oc=5",
-          "publisher": "Sohu",
-          "published_at": "2026-12-05 18:52"
+          "published_at": "2026-12-06 15:34"
         }
       ],
       "related": [],
@@ -976,13 +976,13 @@ window.NEWS_DATA = {
     {
       "id": "politics_us-003",
       "category": "politics_us",
-      "title": "Anthropic、OpenAI再发声明 将提前加密系统的升",
-      "summary": "Anthropic、OpenAI再发声明 将提前加密系统的升级 希望之声国际广播电台",
+      "title": "90年代以来最严管制！传美国国安局拟收紧AI密码学研究管控，",
+      "summary": "90年代以来最严管制！传美国国安局拟收紧AI密码学研究管控，谷歌、Anthropic等已暂停相关探索 证券之星",
       "key_facts": [
-        "希望之声国际广播电台 于 12-05 21:05 报道：Anthropic、OpenAI再发声明 将提前加密系统的升级 - 希望之声国际广播电台"
+        "证券之星 于 12-06 22:58 报道：90年代以来最严管制！传美国国安局拟收紧AI密码学研究管控，谷歌、Anthropic等已暂停相关探索 - 证券之星"
       ],
       "entities": [
-        "希望之声国际广播电台"
+        "证券之星"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -992,10 +992,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Anthropic、OpenAI再发声明 将提前加密系统的升级 - 希望之声国际广播电台",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CZjBhTE9sZUJWTVJRMHhhSlZMR2JxWW00enlkcVdrdlJlVW9rUDdVZDFDRGVZRWh3X3E0WXJyZFBWQ09iSl9Ud3dEZVh6T2hk?oc=5",
-          "publisher": "希望之声国际广播电台",
-          "published_at": "2026-12-05 21:05"
+          "title": "90年代以来最严管制！传美国国安局拟收紧AI密码学研究管控，谷歌、Anthropic等已暂停相关探索 - 证券之星",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YaEVHa3dYWWxtUW4yUWJiamJ5MG1rb0VvZjZXSTJtR3JUQlVVQUo1TXItYVM4Si1qVDF5eWdScXVleEE2dDd5QzdTc244RUkxTEpyd3RJTmxXeFBtUUoxNExjNVU?oc=5",
+          "publisher": "证券之星",
+          "published_at": "2026-12-06 22:58"
         }
       ],
       "related": [],
@@ -1004,13 +1004,13 @@ window.NEWS_DATA = {
     {
       "id": "politics_us-004",
       "category": "politics_us",
-      "title": "Anthropic与OpenAI暂缓公开加密研究细节，正与美",
-      "summary": "Anthropic与OpenAI暂缓公开加密研究细节，正与美国政府协商披露范围 디지털투데이",
+      "title": "AI密码破解能力令美国震惊：“考虑实施全面监管” - 아시아",
+      "summary": "AI密码破解能力令美国震惊：“考虑实施全面监管” 아시아경제",
       "key_facts": [
-        "디지털투데이 于 12-05 23:27 报道：Anthropic与OpenAI暂缓公开加密研究细节，正与美国政府协商披露范围 - 디지털투데이"
+        "아시아경제 于 12-07 01:35 报道：AI密码破解能力令美国震惊：“考虑实施全面监管” - 아시아경제"
       ],
       "entities": [
-        "디지털투데이"
+        "아시아경제"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1020,10 +1020,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Anthropic与OpenAI暂缓公开加密研究细节，正与美国政府协商披露范围 - 디지털투데이",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWDVGUFZnN0t3T291ZnduSExZTmtiR2FXWFRHNlc5WHF1aWUxRVhHTEtnNG83WVJCNnlObzRndlA4T1BWZ1RqOHBDa0NSdF84cW9CNEJHbnYwSkpYaTJ2M3FBeDRpYmdsdzJCdEpEZi00SFR5ZnRRUlRKMEpNQzBDeEQweVNyaTMyTVNmOHNvMVlUc3JwN0dBZ1JXeW1QaDJxS3dUNHVFamYtTUFDWUV4UGpqbUx6bEJsVkp0WDJQVU0?oc=5",
-          "publisher": "디지털투데이",
-          "published_at": "2026-12-05 23:27"
+          "title": "AI密码破解能力令美国震惊：“考虑实施全面监管” - 아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zZVp0VktzR1c1VWtubW0wR0VNMGNvLUdqbHdYd0tLbjBobGw3TGNXcndrLVZiTnZ0eHBIUkI2QVdzcjJSSkFFMV83YVo1X3JMaldkU0FINXBDeUdYREJka1hHdFQ?oc=5",
+          "publisher": "아시아경제",
+          "published_at": "2026-12-07 01:35"
         }
       ],
       "related": [],
@@ -1032,13 +1032,13 @@ window.NEWS_DATA = {
     {
       "id": "politics_us-005",
       "category": "politics_us",
-      "title": "Anthropic和OpenAI加快防範密碼攻擊 - 大紀元",
-      "summary": "Anthropic和OpenAI加快防範密碼攻擊 大紀元",
+      "title": "AI引发加密安全恐慌，美国家安全局拟全面限制相关研究- 产业",
+      "summary": "AI引发加密安全恐慌，美国家安全局拟全面限制相关研究- 产业链 光通信Pro",
       "key_facts": [
-        "大紀元 于 12-05 20:36 报道：Anthropic和OpenAI加快防範密碼攻擊 - 大紀元"
+        "光通信Pro 于 12-06 23:50 报道：AI引发加密安全恐慌，美国家安全局拟全面限制相关研究- 产业链 - 光通信Pro"
       ],
       "entities": [
-        "大紀元"
+        "光通信Pro"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1048,10 +1048,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Anthropic和OpenAI加快防範密碼攻擊 - 大紀元",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94TFhoOTFnT1lxWEJHdTNjZzItZGtRejQ4M090cHhSajZ1VG1ocThjVlBIWFBvQ0NyNVlxNE1haXR3ZVdUR2NubEFSc00xTFBiLUdxbmpwRExGT1g4MlhWWl9JNm8xd9IBZkFVX3lxTE94TFhoOTFnT1lxWEJHdTNjZzItZGtRejQ4M090cHhSajZ1VG1ocThjVlBIWFBvQ0NyNVlxNE1haXR3ZVdUR2NubEFSc00xTFBiLUdxbmpwRExGT1g4MlhWWl9JNm8xdw?oc=5",
-          "publisher": "大紀元",
-          "published_at": "2026-12-05 20:36"
+          "title": "AI引发加密安全恐慌，美国家安全局拟全面限制相关研究- 产业链 - 光通信Pro",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04NE5JenZjN1B4UjZ4MGFkUG52TFZBS3VGVk1Nb2NnWnJVb1F0QjB6Ni1jMnpZZkpjQktmVU9KaWpFb2pGblFDU1Ywa3prWklhYUdmTmd3UQ?oc=5",
+          "publisher": "光通信Pro",
+          "published_at": "2026-12-06 23:50"
         }
       ],
       "related": [],
@@ -1060,13 +1060,13 @@ window.NEWS_DATA = {
     {
       "id": "politics_us-006",
       "category": "politics_us",
-      "title": "As U.S. Companies Return to Ve",
-      "summary": "As U.S. Companies Return to Venezuela’s Oilfields – One Canadian Driller Has a Head Start EnergyNow",
+      "title": "Capital region nightlife, even",
+      "summary": "Capital region nightlife, events and more things to do — Albany Times Union Times Union",
       "key_facts": [
-        "EnergyNow 于 12-05 13:05 报道：As U.S. Companies Return to Venezuela’s Oilfields – One Canadian Drill"
+        "Times Union 于 12-06 12:50 报道：Capital region nightlife, events and more things to do — Albany Times "
       ],
       "entities": [
-        "EnergyNow"
+        "Times Union"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1076,10 +1076,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "As U.S. Companies Return to Venezuela’s Oilfields – One Canadian Driller Has a Head Start - EnergyNow",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0RpaFY0VFlvT1R6ekRPNXlVb25LMVdfZUgtWFRJNURPUGZBSjctNFExT1I0X0M0cW9TUk9vaFNTYUNEeWk0eEVINzZJTVVkUEg4bEdOb09SRGlqSWZTeFNpcDJUQ3V4WXE1R2lkWkhxX0h6NzJ2OTZzTk9vNVdWMjB2bGZtX2JQQ083NWhqTGRabU5mWW9vanNrbDdaSUk0TmhSSW1FS2xMY3RNalZiSl8ycnNNQQ?oc=5",
-          "publisher": "EnergyNow",
-          "published_at": "2026-12-05 13:05"
+          "title": "Capital region nightlife, events and more things to do — Albany Times Union - Times Union",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUlXOHBMSzNFUUxzZGQ4aWdTUkhXcFJVSTJhSlpfVzBrZU5MR3AxMzlId3k1cDRUS21LZVk5Wk5iRDZkWEJkY3ZCbjVnSkU0cUY5eXFIMWhZRXFxaUhFemc1QnRUcDlKT19YUXcwUU5JVzNGVHhBVlIzVkVqYXctT0pOZlJ2eU1VWjZ5NzF2VDNIZUV3TzhjdFhaUHpCVXhmaVVIUkJwc1dqNnQtdThpV1FWVVY2ZXJyS1ZLeU5TYlhYZ2NKRGVBekdR?oc=5",
+          "publisher": "Times Union",
+          "published_at": "2026-12-06 12:50"
         }
       ],
       "related": [],
@@ -1088,13 +1088,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ai-001",
       "category": "tech_ai",
-      "title": "2026上海国际人工智能展览会 - C114通信网",
-      "summary": "2026上海国际人工智能展览会 C114通信网",
+      "title": "2026IYF南京篇——青年主导的文化遗产与人工智能创新 -",
+      "summary": "2026IYF南京篇——青年主导的文化遗产与人工智能创新 UNESCO",
       "key_facts": [
-        "C114通信网 于 12-05 16:04 报道：2026上海国际人工智能展览会 - C114通信网"
+        "UNESCO 于 12-06 20:30 报道：2026IYF南京篇——青年主导的文化遗产与人工智能创新 - UNESCO"
       ],
       "entities": [
-        "C114通信网"
+        "UNESCO"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1104,10 +1104,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "2026上海国际人工智能展览会 - C114通信网",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLd2RSWWVNajVBZHFuWWprSmhadXdqcFJ5S21rU0loTktJdGZKTU1rYWdVQnJMMDhfOHJjRTVmWmwzNmMxOG5uMHJXNmpMemZjTEE?oc=5",
-          "publisher": "C114通信网",
-          "published_at": "2026-12-05 16:04"
+          "title": "2026IYF南京篇——青年主导的文化遗产与人工智能创新 - UNESCO",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmxnemNtQnZJWVRqWVlkVGs1QmRpVGdTYW92M3djX3JBMHM1TWt0dW42MmJJLUxRTXhLMWtPUU1ld292cDZ3dHZUcVVyNzB5eTNESWxSczdxZHJaSnVtRHpPazJLaU5yV2ZVTms0TXV5Q2RfY2Yzd2NIZy1oNXlxSzVkVjdNWXRQU3hGUnNNRzhJNmN3S0Z6TDdIbzg2cTJHWGVibGNnOWxSRzg?oc=5",
+          "publisher": "UNESCO",
+          "published_at": "2026-12-06 20:30"
         }
       ],
       "related": [],
@@ -1116,13 +1116,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ai-002",
       "category": "tech_ai",
-      "title": "2026中国人工智能大会暨全国人工智能学院院长（系主任）年会",
-      "summary": "2026中国人工智能大会暨全国人工智能学院院长（系主任）年会在成都开幕- 中国日报网 China Daily",
+      "title": "2026IYF长沙篇——青年创作者运用人工智能重构遗产表达 ",
+      "summary": "2026IYF长沙篇——青年创作者运用人工智能重构遗产表达 UNESCO",
       "key_facts": [
-        "China Daily 于 12-05 11:54 报道：2026中国人工智能大会暨全国人工智能学院院长（系主任）年会在成都开幕- 中国日报网 - China Daily"
+        "UNESCO 于 12-06 19:13 报道：2026IYF长沙篇——青年创作者运用人工智能重构遗产表达 - UNESCO"
       ],
       "entities": [
-        "China Daily"
+        "UNESCO"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1132,10 +1132,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "2026中国人工智能大会暨全国人工智能学院院长（系主任）年会在成都开幕- 中国日报网 - China Daily",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UN0F6ekg1T1JNYlQ5RUtYUmtIbGlxVGJpdkFpQmJqanB0bTdLdkVob2l0aEhuQXVnQnNZbW91Vndwc0xlZm8xT0U5TklvQU12eXN5MWZyeVBsVzVCZ0RqVGFMRTBZRHl2bWhPNzJ0RjBwNDl6WS03a0lWR1U?oc=5",
-          "publisher": "China Daily",
-          "published_at": "2026-12-05 11:54"
+          "title": "2026IYF长沙篇——青年创作者运用人工智能重构遗产表达 - UNESCO",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOVRKSHlvblI4WGZnYnlWVlM0aVZYUk01NjNPWEN2eTd3RHBuR1NtRWN4ZFJRZjRTOU9CdDRpcUFWRGg4VXVKYzdpNklWN01zMFl0MFhSZEVIWTBTenZsZXN4SVNJTXhteEktME1RaFVEUVpuQk1aX1lHeTBmdmFlcUxfdG92THBFdE5Td3VoZWpMd01IVGo2Y0kxWFZlSnk0Y1dpcU9LWm5lY2tscXJSSVpTS1ppQmc?oc=5",
+          "publisher": "UNESCO",
+          "published_at": "2026-12-06 19:13"
         }
       ],
       "related": [],
@@ -1144,13 +1144,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ai-003",
       "category": "tech_ai",
-      "title": "2026全球校园人工智能算法精英大赛成果对接会在南京举办 -",
-      "summary": "2026全球校园人工智能算法精英大赛成果对接会在南京举办 人民网江苏频道",
+      "title": "2026数智科技生态大会观察：从“拥抱AI”到“Token经",
+      "summary": "2026数智科技生态大会观察：从“拥抱AI”到“Token经营”，中国电信答卷成色几何？ 飞象网",
       "key_facts": [
-        "人民网江苏频道 于 12-05 13:09 报道：2026全球校园人工智能算法精英大赛成果对接会在南京举办 - 人民网江苏频道"
+        "飞象网 于 12-06 22:42 报道：2026数智科技生态大会观察：从“拥抱AI”到“Token经营”，中国电信答卷成色几何？ - 飞象网"
       ],
       "entities": [
-        "人民网江苏频道"
+        "飞象网"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1160,10 +1160,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "2026全球校园人工智能算法精英大赛成果对接会在南京举办 - 人民网江苏频道",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NVlRJbFhidDZ3SUFnX3hfdTFKc2NYc3M0dlVnT0hxblBhazd1Z3pQbGpPQWl3ZTBpOFMzVU1GSHVXV0hFQ19GOG1OVDUxTU14X1VjMndQa3lQQ2hFd1VHYXZFY0ExMkFDOGc?oc=5",
-          "publisher": "人民网江苏频道",
-          "published_at": "2026-12-05 13:09"
+          "title": "2026数智科技生态大会观察：从“拥抱AI”到“Token经营”，中国电信答卷成色几何？ - 飞象网",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02X0NNU2hsV2dwazJkZ2xremRzNmZoajZhNEVDZEtwaVZfdFNrb19aNV9ZWXJqYTYtRm53bzNZeWZfTVBLRG9ieGxJNUo5Yi16UV9FREcwWDBxQnZJWVE?oc=5",
+          "publisher": "飞象网",
+          "published_at": "2026-12-06 22:42"
         }
       ],
       "related": [],
@@ -1172,13 +1172,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ai-004",
       "category": "tech_ai",
-      "title": "2026腾冲科学家论坛人工智能论坛举行 - 新华网",
-      "summary": "2026腾冲科学家论坛人工智能论坛举行 新华网",
+      "title": "50亿元！大湾区规模最大央地合作AI基金落地 - 粤港澳都市",
+      "summary": "50亿元！大湾区规模最大央地合作AI基金落地 粤港澳都市网",
       "key_facts": [
-        "新华网 于 12-06 01:40 报道：2026腾冲科学家论坛人工智能论坛举行 - 新华网"
+        "粤港澳都市网 于 12-07 01:33 报道：50亿元！大湾区规模最大央地合作AI基金落地 - 粤港澳都市网"
       ],
       "entities": [
-        "新华网"
+        "粤港澳都市网"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1188,10 +1188,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "2026腾冲科学家论坛人工智能论坛举行 - 新华网",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTEx4N29XUjZrMGhIa1drWG9sM2pWa2FwcXN4VmZweDNSeWk1dG5haFNpeE1NM0Y5SDJMQ3puLUtXNVlrQ1MtMUc5aGxDZFQ1VFlTSmMzM1JNcWxfanNSSkptdEdQQkpiVmFuYjRQSUk0UjRiaXlzVWtYMGU5UzFzQV93?oc=5",
-          "publisher": "新华网",
-          "published_at": "2026-12-06 01:40"
+          "title": "50亿元！大湾区规模最大央地合作AI基金落地 - 粤港澳都市网",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJV1RfYTl0YmRuTlh4TVlpdVVZeW9xN1V2MlRxSEpDWUtMcTJ2bzRLdHc4dUtXVFZoQUE0amRPY1otd3ZjZTBjS2UyNUFVT2lzdjBOcnRlRDZuOG5O?oc=5",
+          "publisher": "粤港澳都市网",
+          "published_at": "2026-12-07 01:33"
         }
       ],
       "related": [],
@@ -1200,13 +1200,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ai-005",
       "category": "tech_ai",
-      "title": "28000篇论文，横跨20年！谷歌正用AI重新检验人类全部数",
-      "summary": "28000篇论文，横跨20年！谷歌正用AI重新检验人类全部数学遗产 36Kr",
+      "title": "6个月大限 两大AI巨头联手确认密码学底层漏洞 - 文学城",
+      "summary": "6个月大限 两大AI巨头联手确认密码学底层漏洞 文学城",
       "key_facts": [
-        "36Kr 于 12-05 12:38 报道：28000篇论文，横跨20年！谷歌正用AI重新检验人类全部数学遗产 - 36Kr"
+        "文学城 于 12-06 22:46 报道：6个月大限 两大AI巨头联手确认密码学底层漏洞 - 文学城"
       ],
       "entities": [
-        "36Kr"
+        "文学城"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1216,10 +1216,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "28000篇论文，横跨20年！谷歌正用AI重新检验人类全部数学遗产 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91WjRSOE5oY1JpaENPaWUxeGVJMTFfd2huNVNnVlZVNWZsN09xX3NJNmFnRF9DOEZJUEhoZ3V2bGlNSEhabThFVEliM2c0Zw?oc=5",
-          "publisher": "36Kr",
-          "published_at": "2026-12-05 12:38"
+          "title": "6个月大限 两大AI巨头联手确认密码学底层漏洞 - 文学城",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQVplU1V1bERtWFBqb2wxSGpOTHJPMkx3ZGJpa3gzSEFOYjVVdnpwcmVwaFhjNDN5dmNmSVVFZkZ1a2I2RDU3NHRHTDM4LXNYX1BXVEcyRERySW9hQzQ1S3diaTMxenYxQlI4NlZ1bmFMZ2JHaFU1YzRFV3pVc1ZiTw?oc=5",
+          "publisher": "文学城",
+          "published_at": "2026-12-06 22:46"
         }
       ],
       "related": [],
@@ -1228,13 +1228,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ai-006",
       "category": "tech_ai",
-      "title": "AI 代理不应直接访问数据库——下面介绍如何构建更安全的 S",
-      "summary": "AI 代理不应直接访问数据库——下面介绍如何构建更安全的 SQL 工具 news.lavx.hu",
+      "title": "7万次对话实证研究：AI炒股建议，格外能诱人买指数基金？ -",
+      "summary": "7万次对话实证研究：AI炒股建议，格外能诱人买指数基金？ 财联社",
       "key_facts": [
-        "news.lavx.hu 于 12-05 18:42 报道：AI 代理不应直接访问数据库——下面介绍如何构建更安全的 SQL 工具 - news.lavx.hu"
+        "财联社 于 12-07 01:58 报道：7万次对话实证研究：AI炒股建议，格外能诱人买指数基金？ - 财联社"
       ],
       "entities": [
-        "news.lavx.hu"
+        "财联社"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1244,10 +1244,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "AI 代理不应直接访问数据库——下面介绍如何构建更安全的 SQL 工具 - news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbjl5ZndsMmFtN2JlMm5qVE1ad29hTGw3U1BOcUpjNFd0VzdKblI0eWNfRDRFYXR5eWxwT0ZKMkZvZ1ZXOEI5eWNvNHB2ZEVVNWUzdXhxZXVvSW1tXzNyQzdzaUw3Q2EyWDZKS2x6RXpVb0dRUE9VVi1CZTdoV1hDcFFXV0tJeHlibHVidFFzN042R3FkVzg4X2ZkNWJZZnBMbFFNRVd4RFVSVWJwbl9aM2g5dE9LVTZwZ1RYLTQ5dndVSTVaZllXcThjRzRrS1dzOXR0RjhLcEM4QQ?oc=5",
-          "publisher": "news.lavx.hu",
-          "published_at": "2026-12-05 18:42"
+          "title": "7万次对话实证研究：AI炒股建议，格外能诱人买指数基金？ - 财联社",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OU19GakF5dEMzdHh5Z2ZoWXhqX2pLVVpZY1RFUXU3bm9NZGdab19MNlFsOFFBbkRKS3VEYnpsbHBnQWVjUkZ4WQ?oc=5",
+          "publisher": "财联社",
+          "published_at": "2026-12-07 01:58"
         }
       ],
       "related": [],
@@ -1256,13 +1256,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ev-001",
       "category": "tech_ev",
-      "title": "'More Than Just A Work Vehicle",
-      "summary": "'More Than Just A Work Vehicle:' Kia Has Big Plans For Its Commercial Vans Motor1.com",
+      "title": "\"Made in EU\" splits over Asia ",
+      "summary": "\"Made in EU\" splits over Asia Aju Press",
       "key_facts": [
-        "Motor1.com 于 12-05 17:27 报道：'More Than Just A Work Vehicle:' Kia Has Big Plans For Its Commercial "
+        "Aju Press 于 12-06 22:34 报道：\"Made in EU\" splits over Asia - Aju Press"
       ],
       "entities": [
-        "Motor1.com"
+        "Aju Press"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1272,10 +1272,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "'More Than Just A Work Vehicle:' Kia Has Big Plans For Its Commercial Vans - Motor1.com",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHc3JINWdoRlljUVZlOW8xOFVMdm1NWHg3Tjg1VW1sT05ueDY1MzBOb3FWSEg5Qmt3VGlfVmtpQTNiU0xVQWlkYWVlSzBqMVBfUjRGVlZsanM3X0hjaVRyY290UlZyNHBuZE9YcG1Ua2Yxd3loX05JQmF6dzNlVms?oc=5",
-          "publisher": "Motor1.com",
-          "published_at": "2026-12-05 17:27"
+          "title": "\"Made in EU\" splits over Asia - Aju Press",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Eci1pLWZlRm8yclJ6eGZDQUdwYmp2VUdKbmdzTVRZNjZ2YTN2Si0zSVR5MzV0S3dIcThmTklka05nSzc0N2VKQzhXeERFNm9yYWd0SUNvQVg4VWs?oc=5",
+          "publisher": "Aju Press",
+          "published_at": "2026-12-06 22:34"
         }
       ],
       "related": [],
@@ -1284,13 +1284,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ev-002",
       "category": "tech_ev",
-      "title": "2026 Honda Super-One First Dri",
-      "summary": "2026 Honda Super-One First Drive Review: Little Purple Giggle Box Edmunds",
+      "title": "'Most Companies Are Struggling",
+      "summary": "'Most Companies Are Struggling': Executive Shares An Uncomfortable Truth About Solid-State EV Batteries InsideEVs",
       "key_facts": [
-        "Edmunds 于 12-05 14:05 报道：2026 Honda Super-One First Drive Review: Little Purple Giggle Box - Ed"
+        "InsideEVs 于 12-06 23:02 报道：'Most Companies Are Struggling': Executive Shares An Uncomfortable Tru"
       ],
       "entities": [
-        "Edmunds"
+        "InsideEVs"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1300,10 +1300,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "2026 Honda Super-One First Drive Review: Little Purple Giggle Box - Edmunds",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHBMZ3Y4NnNQOUc0T2FKMnMxb21uYkNIMlY1QUc3VDdYdWZQRTNpcURrVndmeVdHNk0taVMtT0cwZ2JLejN2XzVYTE51OVpscFQ4Vk0xTUpaZGhMNHVJWGRKbmtiT1NEcFNaUlBRRFdITVFvTnpqVDJ6OXAzdU53LW1TYWhYeEk?oc=5",
-          "publisher": "Edmunds",
-          "published_at": "2026-12-05 14:05"
+          "title": "'Most Companies Are Struggling': Executive Shares An Uncomfortable Truth About Solid-State EV Batteries - InsideEVs",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmpiNE9XaXZwZ3ZEclFyOE02b1gtemxTbGNabGZKYURoWURMTEdGbXBBNkwwU083WldELVgwQkk3LVVDckVCMGxaTjNaXzVRamZ0R3RTdWJ6YXVRTWhrR1BiYUVCTVh3YXdjaTlHMWxneFA1WmpGeGdOQ1FBSkliSDJnRENFalo4Ukdn?oc=5",
+          "publisher": "InsideEVs",
+          "published_at": "2026-12-06 23:02"
         }
       ],
       "related": [],
@@ -1312,10 +1312,10 @@ window.NEWS_DATA = {
     {
       "id": "tech_ev-003",
       "category": "tech_ev",
-      "title": "2026广州车展雷克萨斯首款纯电三排座SUV全新TZ静态亮相",
-      "summary": "2026广州车展雷克萨斯首款纯电三排座SUV全新TZ静态亮相 新浪网",
+      "title": "15万级大五座新能源SUV怎么选？小鹏MONA L05、零跑",
+      "summary": "15万级大五座新能源SUV怎么选？小鹏MONA L05、零跑C11、深蓝S07三车横评，空间与智驾谁更懂全家出行+FAQ 新浪网",
       "key_facts": [
-        "新浪网 于 12-06 00:50 报道：2026广州车展雷克萨斯首款纯电三排座SUV全新TZ静态亮相 - 新浪网"
+        "新浪网 于 12-06 23:39 报道：15万级大五座新能源SUV怎么选？小鹏MONA L05、零跑C11、深蓝S07三车横评，空间与智驾谁更懂全家出行+FAQ - 新浪网"
       ],
       "entities": [
         "新浪网"
@@ -1328,10 +1328,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "2026广州车展雷克萨斯首款纯电三排座SUV全新TZ静态亮相 - 新浪网",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkxYRVRBcUlKM05UVV9nS01EN1VVZWhVU21tREdDQndoLUdXUXFfZzRJclZNM1p0NzY5UFM0STNBaWpjdUFrY0VnR0FIemMwOVVGZ2lCZVFuOU9aazdRSUJLNzNOOFIzWVU1T3dFSXRpOS12M1MxaEUxVlpKX2Z2SXlmbDhUS0xqNHlXSlJraw?oc=5",
+          "title": "15万级大五座新能源SUV怎么选？小鹏MONA L05、零跑C11、深蓝S07三车横评，空间与智驾谁更懂全家出行+FAQ - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wb1hXVnhoX1NzYkgwdkFmZXVSdmdtVnJuVV8tNG90SUE5bzNiSExmcGNhQkhobUlHWmFSY01TYnNGdEI0OTBFYklGcms5WXdQamZUSkVqclpxem0xY0JZ?oc=5",
           "publisher": "新浪网",
-          "published_at": "2026-12-06 00:50"
+          "published_at": "2026-12-06 23:39"
         }
       ],
       "related": [],
@@ -1340,38 +1340,10 @@ window.NEWS_DATA = {
     {
       "id": "tech_ev-004",
       "category": "tech_ev",
-      "title": "2027 Mitsubishi ASX VR-e Aspir",
-      "summary": "2027 Mitsubishi ASX VR-e Aspire and Exceed Brief Drive: Remember when driving was fun? EV Central",
+      "title": "15万级大五座新能源SUV怎么选？小鹏MONA L05对比3",
+      "summary": "15万级大五座新能源SUV怎么选？小鹏MONA L05对比3款热门车，空间续航智驾四车横评+FAQ 新浪网",
       "key_facts": [
-        "EV Central 于 12-06 00:27 报道：2027 Mitsubishi ASX VR-e Aspire and Exceed Brief Drive: Remember when "
-      ],
-      "entities": [
-        "EV Central"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "2027 Mitsubishi ASX VR-e Aspire and Exceed Brief Drive: Remember when driving was fun? - EV Central",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3B5NGJkQXdEVmtYM2tSSkNZSXltWTU0NkdiMGlONXF6ajRLREQ5ZkFXa0hodHJwUDZRd1dHOThVbDUtWUFTRW5FbWhTY0N3ZjZUQVRlTXJmY0dXeFp3ZFpyelRLem9JellrRDVBVkdqY2t0cWNXSFB2ZUwyYWpydzhhWERTMXoyeVhiWlJUMF9mVjYzbFVlZl9fekRqMnZYM2o0NUJUOC05a0pZbXZz?oc=5",
-          "publisher": "EV Central",
-          "published_at": "2026-12-06 00:27"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "tech_ev-005",
-      "category": "tech_ev",
-      "title": "25万级纯电SUV销量前三对比，理想i6小米YU7特斯拉Mo",
-      "summary": "25万级纯电SUV销量前三对比，理想i6小米YU7特斯拉ModelY结果意外 新浪网",
-      "key_facts": [
-        "新浪网 于 12-06 00:28 报道：25万级纯电SUV销量前三对比，理想i6小米YU7特斯拉ModelY结果意外 - 新浪网"
+        "新浪网 于 12-07 01:38 报道：15万级大五座新能源SUV怎么选？小鹏MONA L05对比3款热门车，空间续航智驾四车横评+FAQ - 新浪网"
       ],
       "entities": [
         "新浪网"
@@ -1384,25 +1356,25 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "25万级纯电SUV销量前三对比，理想i6小米YU7特斯拉ModelY结果意外 - 新浪网",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DdENfYjZleERYQXcyaHlPS0FZSnRhcXZzZlpaSm5fQlZaVUl0dlVGUU1weE55QkdmR21DcG40ZW5vYzdoU3dqSnAyWkl5SGZJbUdlRjNBUmwwcXRwMFdrcVJtSXp2UFRKc19HaDFSeXhGWDA?oc=5",
+          "title": "15万级大五座新能源SUV怎么选？小鹏MONA L05对比3款热门车，空间续航智驾四车横评+FAQ - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mdENYTzl6LXNzVUFjdHBnQ0RNajUtUjJzc0o0eXFkMlgzcGh1UlVZdHlqSERNS3h2RlNZWTYzWFdGZ3MyR28yLXdES0k1Vk1zZ3Vob0RfbFozb1BVMkRr?oc=5",
           "publisher": "新浪网",
-          "published_at": "2026-12-06 00:28"
+          "published_at": "2026-12-07 01:38"
         }
       ],
       "related": [],
       "timeline": []
     },
     {
-      "id": "tech_ev-006",
+      "id": "tech_ev-005",
       "category": "tech_ev",
-      "title": "3 EV Stocks With Revenue Growt",
-      "summary": "3 EV Stocks With Revenue Growth Up To 33% Yahoo Finance",
+      "title": "2026中国新能源汽车产能出海的环境社会影响与协同治理研究报",
+      "summary": "2026中国新能源汽车产能出海的环境社会影响与协同治理研究报告 电子工程专辑EE Times China",
       "key_facts": [
-        "Yahoo Finance 于 12-05 15:11 报道：3 EV Stocks With Revenue Growth Up To 33% - Yahoo Finance"
+        "电子工程专辑EE Times China 于 12-07 01:00 报道：2026中国新能源汽车产能出海的环境社会影响与协同治理研究报告 - 电子工程专辑EE Times China"
       ],
       "entities": [
-        "Yahoo Finance"
+        "电子工程专辑EE Times China"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1412,10 +1384,38 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "3 EV Stocks With Revenue Growth Up To 33% - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSWJsajFqMmNpa1lvOGUySmZYODZLY1BTcVAxbGZZM01NbTd6VE5oWG53NDZhLUtsdkdJanUtM081V1IxenBKY1VwVEtISkNkWHdXOWl5ZmNtZmVZVTh2TmJ1MHlrZzlhNTJsODNzUll5YWpwbmp4aXFrQks0N3IyRnhGYXVnLUVQMEVXLWxpRURxR040TEE?oc=5",
-          "publisher": "Yahoo Finance",
-          "published_at": "2026-12-05 15:11"
+          "title": "2026中国新能源汽车产能出海的环境社会影响与协同治理研究报告 - 电子工程专辑EE Times China",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JRWxDQk5vNHNYVU1pRU1VdDJYZkp2MzhJRE15TWtEOS1CZzduOTNGWjNsdG1IeFJ1bU1scmY3bU9zaHFvTE1EOVZqRjdMX1hmTlZn?oc=5",
+          "publisher": "电子工程专辑EE Times China",
+          "published_at": "2026-12-07 01:00"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "tech_ev-006",
+      "category": "tech_ev",
+      "title": "20款新车同台登场！宁德时代电池成核心看点 - 新浪网",
+      "summary": "20款新车同台登场！宁德时代电池成核心看点 新浪网",
+      "key_facts": [
+        "新浪网 于 12-06 23:49 报道：20款新车同台登场！宁德时代电池成核心看点 - 新浪网"
+      ],
+      "entities": [
+        "新浪网"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "20款新车同台登场！宁德时代电池成核心看点 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFdFhGdVBSX3hKYmRNY0NyX3V1VWRWMDlYeGdRS1o4ZHJzQjQ1b0dVa2l0cnA3cUZjaFNTRGhpX1gxZzBYTDBKbjRSYjB0YkxieFFzRUdyYmR3TmZEblJibUNSV3VINjZ3Q0RrbnczVmxVX3M?oc=5",
+          "publisher": "新浪网",
+          "published_at": "2026-12-06 23:49"
         }
       ],
       "related": [],
@@ -1427,28 +1427,22 @@ window.NEWS_DATA = {
     "GDELT[generative AI model] HTTP 429",
     "GDELT[electric vehicle EV] HTTP 429",
     "GDELT[battery technology EV] HTTP 429",
+    "GDELT[China government policy] HTTP 429",
     "GDELT[China diplomacy] HTTP 429",
     "GDELT[US government policy] HTTP 429",
     "GDELT[White House announcement] HTTP 429",
     "GDELT[European Union policy] HTTP 429",
     "GDELT[EU regulation] HTTP 429",
     "GDELT[global economy outlook] HTTP 429",
+    "GDELT[inflation GDP growth] HTTP 429",
     "GDELT[Federal Reserve interest rate] HTTP 429",
     "GDELT[stock market rally selloff] HTTP 429",
     "GDELT[military defense news] HTTP 429",
-    "GDELT[NATO deployment] HTTP 429",
-    "RSS[BBC World] SSLError: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Max retries exceeded with url: /news/world/rss.xml (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)')))",
     "RSS[央视网科技] HTTP 404",
     "Hotlist[36kr] ConnectionError: HTTPSConnectionPool(host='api-hot.imsyy.top', port=443): Max retries exceeded with url: /36kr (Caused by NameResolutionError(\"HTTPSConnection(host='api-hot.imsyy.top', port=443): Failed to resolve 'api-hot.imsyy.top' ([Errno -5] No address associated with hostname)\"))",
     "Hotlist[zhihu] ConnectionError: HTTPSConnectionPool(host='api-hot.imsyy.top', port=443): Max retries exceeded with url: /zhihu (Caused by NameResolutionError(\"HTTPSConnection(host='api-hot.imsyy.top', port=443): Failed to resolve 'api-hot.imsyy.top' ([Errno -5] No address associated with hostname)\"))",
     "Hotlist[weibo] ConnectionError: HTTPSConnectionPool(host='api-hot.imsyy.top', port=443): Max retries exceeded with url: /weibo (Caused by NameResolutionError(\"HTTPSConnection(host='api-hot.imsyy.top', port=443): Failed to resolve 'api-hot.imsyy.top' ([Errno -5] No address associated with hostname)\"))",
     "Hotlist[toutiao] ConnectionError: HTTPSConnectionPool(host='api-hot.imsyy.top', port=443): Max retries exceeded with url: /toutiao (Caused by NameResolutionError(\"HTTPSConnection(host='api-hot.imsyy.top', port=443): Failed to resolve 'api-hot.imsyy.top' ([Errno -5] No address associated with hostname)\"))",
-    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
-    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
-    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
-    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
-    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
-    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
     "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
     "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
     "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
