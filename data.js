@@ -1,44 +1,44 @@
 window.NEWS_DATA = {
-  "generatedAt": "2026-12-21 16:29:44",
+  "generatedAt": "2026-12-22 16:35:25",
   "window": {
-    "start": "2026-12-20 10:00",
-    "end": "2026-12-21 10:00",
+    "start": "2026-12-21 10:00",
+    "end": "2026-12-22 10:00",
     "timezone": "Asia/Shanghai"
   },
   "stats": {
-    "fetched": 1232,
-    "valid": 579,
+    "fetched": 1289,
+    "valid": 707,
     "leads": 48,
     "sources": 15,
     "byCategory": {
-      "politics_cn": 40,
       "tech_ai": 120,
-      "economy": 46,
-      "finance": 82,
-      "military": 93,
-      "politics_eu": 71,
-      "politics_us": 40,
-      "tech_ev": 87
+      "economy": 72,
+      "finance": 104,
+      "military": 114,
+      "politics_cn": 34,
+      "politics_eu": 95,
+      "politics_us": 51,
+      "tech_ev": 117
     },
     "bySource": {
-      "手机新浪网": 19,
-      "搜狐网": 13,
-      "朝鮮日報中文版": 10,
-      "生物通": 10,
-      "汽车之家": 10,
-      "证券之星": 9,
-      "财联社": 9,
-      "CCTV节目官网": 9,
-      "The Defense Post": 7,
-      "中华军事": 7,
-      "Vietnam.vn": 6,
-      "LiveChennai": 6,
-      "Electric Vehicles": 6,
-      "stuttgarter-nachrichten.de": 5,
-      "VT Markets": 5
+      "OrcaRouter": 26,
+      "手机新浪网": 24,
+      "搜狐网": 19,
+      "金十数据": 17,
+      "The Defense Post": 14,
+      "凤凰网": 13,
+      "证券之星": 12,
+      "CCTV节目官网": 12,
+      "财联社": 11,
+      "TradingView": 10,
+      "kalkine.co.uk": 9,
+      "生物通": 9,
+      "36Kr": 8,
+      "Vietnam.vn": 7,
+      "新浪网": 7
     }
   },
-  "brief": "本窗口共采集 579 条报道，覆盖 8 个主题。当前为规则式降级输出，配置 GEMINI_API_KEY 后可生成完整研判。",
+  "brief": "本窗口共采集 707 条报道，覆盖 8 个主题。当前为规则式降级输出，配置 GEMINI_API_KEY 后可生成完整研判。",
   "crossDomain": [
     "配置 GEMINI_API_KEY 后可获得跨领域关联分析"
   ],
@@ -78,183 +78,15 @@ window.NEWS_DATA = {
   },
   "leads": [
     {
-      "id": "politics_cn-001",
-      "category": "politics_cn",
-      "title": "Mauritius President Dharambeer",
-      "summary": "Mauritius President Dharambeer Gokhool hails",
-      "key_facts": [
-        "chinanationalnews.com 于 12-20 17:45 报道：Mauritius President Dharambeer Gokhool hails"
-      ],
-      "entities": [
-        "chinanationalnews.com"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "Mauritius President Dharambeer Gokhool hails",
-          "url": "http://www.chinanationalnews.com/news/279515083/mauritius-president-dharambeer-gokhool-hails-very-special-ties-with-india-says-relations-with-china-carefully-calibrated",
-          "publisher": "chinanationalnews.com",
-          "published_at": "2026-12-20 17:45"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_cn-002",
-      "category": "politics_cn",
-      "title": "东吴证券 ： 内需牛 和 AI应用牛 2027年A股投资策略",
-      "summary": "东吴证券 ： 内需牛 和 AI应用牛 2027年A股投资策略展望 _ 东方财富网",
-      "key_facts": [
-        "finance.eastmoney.com 于 12-20 12:15 报道：东吴证券 ： 内需牛 和 AI应用牛 2027年A股投资策略展望 _ 东方财富网"
-      ],
-      "entities": [
-        "finance.eastmoney.com"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "东吴证券 ： 内需牛 和 AI应用牛 2027年A股投资策略展望 _ 东方财富网",
-          "url": "https://finance.eastmoney.com/a/202612203959872445.html",
-          "publisher": "finance.eastmoney.com",
-          "published_at": "2026-12-20 12:15"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_cn-003",
-      "category": "politics_cn",
-      "title": "出生医学证明 武汉方案 ： 以智能技术强化出生 印记",
-      "summary": "出生医学证明 武汉方案 ： 以智能技术强化出生 印记",
-      "key_facts": [
-        "stdaily.com 于 12-20 12:15 报道：出生医学证明 武汉方案 ： 以智能技术强化出生 印记"
-      ],
-      "entities": [
-        "stdaily.com"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "出生医学证明 武汉方案 ： 以智能技术强化出生 印记",
-          "url": "https://www.stdaily.com/web/gdxw/2026-12/20/content_633251.html",
-          "publisher": "stdaily.com",
-          "published_at": "2026-12-20 12:15"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_cn-004",
-      "category": "politics_cn",
-      "title": "十大前沿场景向民企开放 央企地方协同提振民间投资 _ 东方财",
-      "summary": "十大前沿场景向民企开放 央企地方协同提振民间投资 _ 东方财富网",
-      "key_facts": [
-        "finance.eastmoney.com 于 12-20 17:45 报道：十大前沿场景向民企开放 央企地方协同提振民间投资 _ 东方财富网"
-      ],
-      "entities": [
-        "finance.eastmoney.com"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "十大前沿场景向民企开放 央企地方协同提振民间投资 _ 东方财富网",
-          "url": "https://finance.eastmoney.com/a/202612203959908268.html",
-          "publisher": "finance.eastmoney.com",
-          "published_at": "2026-12-20 17:45"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_cn-005",
-      "category": "politics_cn",
-      "title": "4 million Americans have no vo",
-      "summary": "4 million Americans have no vote in Congress . Who represents them ?",
-      "key_facts": [
-        "krwg.org 于 12-20 12:15 报道：4 million Americans have no vote in Congress . Who represents them ?"
-      ],
-      "entities": [
-        "krwg.org"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "4 million Americans have no vote in Congress . Who represents them ?",
-          "url": "https://www.krwg.org/national-news/2026-12-20/4-million-americans-have-no-vote-in-congress-who-represents-them",
-          "publisher": "krwg.org",
-          "published_at": "2026-12-20 12:15"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_cn-006",
-      "category": "politics_cn",
-      "title": "Concerns , warnings multiply a",
-      "summary": "Concerns , warnings multiply at home and abroad as Japan rewrites security policy",
-      "key_facts": [
-        "sundayworld.co.za 于 12-20 12:15 报道：Concerns , warnings multiply at home and abroad as Japan rewrites secu"
-      ],
-      "entities": [
-        "sundayworld.co.za"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "Concerns , warnings multiply at home and abroad as Japan rewrites security policy",
-          "url": "https://sundayworld.co.za/world/concerns-warnings-multiply-at-home-and-abroad-as-japan-rewrites-security-policy/",
-          "publisher": "sundayworld.co.za",
-          "published_at": "2026-12-20 12:15"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
       "id": "tech_ai-001",
       "category": "tech_ai",
-      "title": "A posse antecipada de Trabuco ",
-      "summary": "A posse antecipada de Trabuco - Blog da Denise",
+      "title": "A mund ta deshifrojë inteligje",
+      "summary": "A mund ta deshifrojë inteligjenca artificiale shkrimin e Indusit ?",
       "key_facts": [
-        "blogs.correiobraziliense.com.br 于 12-20 12:15 报道：A posse antecipada de Trabuco - Blog da Denise"
+        "top24.mk 于 12-21 23:30 报道：A mund ta deshifrojë inteligjenca artificiale shkrimin e Indusit ?"
       ],
       "entities": [
-        "blogs.correiobraziliense.com.br"
+        "top24.mk"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -264,10 +96,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "A posse antecipada de Trabuco - Blog da Denise",
-          "url": "https://blogs.correiobraziliense.com.br/denise/a-posse-antecipada-de-trabuco/",
-          "publisher": "blogs.correiobraziliense.com.br",
-          "published_at": "2026-12-20 12:15"
+          "title": "A mund ta deshifrojë inteligjenca artificiale shkrimin e Indusit ?",
+          "url": "https://top24.mk/2026/12/a-mund-ta-deshifroje-inteligjenca-artificiale-shkrimin-e-indusit/",
+          "publisher": "top24.mk",
+          "published_at": "2026-12-21 23:30"
         }
       ],
       "related": [],
@@ -276,13 +108,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ai-002",
       "category": "tech_ai",
-      "title": "Arab News | How Egypt religiou",
-      "summary": "Arab News | How Egypt religious institutions are weighing the benefits and risks of AI",
+      "title": "An OpenAI model took it upon i",
+      "summary": "An OpenAI model took it upon itself to write poems and plan a wedding . Here what to know",
       "key_facts": [
-        "arabnews.com 于 12-20 12:15 报道：Arab News | How Egypt religious institutions are weighing the benefits"
+        "goskagit.com 于 12-22 01:15 报道：An OpenAI model took it upon itself to write poems and plan a wedding "
       ],
       "entities": [
-        "arabnews.com"
+        "goskagit.com"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -292,10 +124,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Arab News | How Egypt religious institutions are weighing the benefits and risks of AI",
-          "url": "https://www.arabnews.com/middle-east/how-egypts-religious-institutions-are-weighing-the-benefits-and-risks-of-ai-3017158",
-          "publisher": "arabnews.com",
-          "published_at": "2026-12-20 12:15"
+          "title": "An OpenAI model took it upon itself to write poems and plan a wedding . Here what to know",
+          "url": "http://www.goskagit.com/news/nation/an-openai-model-took-it-upon-itself-to-write-poems-and-plan-a-wedding-heres/article_8f2fa2f1-71f3-51b8-99d9-e0a13d7e8d5b.html",
+          "publisher": "goskagit.com",
+          "published_at": "2026-12-22 01:15"
         }
       ],
       "related": [],
@@ -304,13 +136,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ai-003",
       "category": "tech_ai",
-      "title": "Arab News | Makkah to host ent",
-      "summary": "Arab News | Makkah to host entrepreneurship forum on Dec . 28",
+      "title": "BLU G96 Review : 7 , 000mAh Ba",
+      "summary": "BLU G96 Review : 7 , 000mAh Battery and 256GB for Under $200",
       "key_facts": [
-        "arabnews.com 于 12-20 12:15 报道：Arab News | Makkah to host entrepreneurship forum on Dec . 28"
+        "androidguys.com 于 12-22 01:15 报道：BLU G96 Review : 7 , 000mAh Battery and 256GB for Under $200"
       ],
       "entities": [
-        "arabnews.com"
+        "androidguys.com"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -320,10 +152,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Arab News | Makkah to host entrepreneurship forum on Dec . 28",
-          "url": "https://www.arabnews.com/saudi-arabia/makkah-to-host-entrepreneurship-forum-on-dec-28-3017153",
-          "publisher": "arabnews.com",
-          "published_at": "2026-12-20 12:15"
+          "title": "BLU G96 Review : 7 , 000mAh Battery and 256GB for Under $200",
+          "url": "https://androidguys.com/reviews/phone-reviews/blu-g96/",
+          "publisher": "androidguys.com",
+          "published_at": "2026-12-22 01:15"
         }
       ],
       "related": [],
@@ -332,13 +164,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ai-004",
       "category": "tech_ai",
-      "title": "Arab News | Saudi justice mini",
-      "summary": "Arab News | Saudi justice minister launches AI tools , digital legal library",
+      "title": "BMO Announces Cash Distributio",
+      "summary": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
       "key_facts": [
-        "arabnews.com 于 12-20 12:15 报道：Arab News | Saudi justice minister launches AI tools , digital legal l"
+        "thesudburystar.com 于 12-22 01:15 报道：BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series o"
       ],
       "entities": [
-        "arabnews.com"
+        "thesudburystar.com"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -348,10 +180,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Arab News | Saudi justice minister launches AI tools , digital legal library",
-          "url": "https://www.arabnews.com/saudi-arabia/saudi-justice-minister-launches-ai-tools-digital-legal-library-3017151",
-          "publisher": "arabnews.com",
-          "published_at": "2026-12-20 12:15"
+          "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
+          "url": "https://www.thesudburystar.com/press-releases/pr-newswire/bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/",
+          "publisher": "thesudburystar.com",
+          "published_at": "2026-12-22 01:15"
         }
       ],
       "related": [],
@@ -360,13 +192,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ai-005",
       "category": "tech_ai",
-      "title": "Bundesver integrisao ukrajinsk",
-      "summary": "Bundesver integrisao ukrajinsko borbeno iskustvo u novu doktrinu Kopnenih snaga",
+      "title": "CHARLEBOIS : Ten biggest Canad",
+      "summary": "CHARLEBOIS : Ten biggest Canadian food stories of 2026",
       "key_facts": [
-        "tanjug.rs 于 12-20 17:45 报道：Bundesver integrisao ukrajinsko borbeno iskustvo u novu doktrinu Kopne"
+        "edmontonsun.com 于 12-21 23:30 报道：CHARLEBOIS : Ten biggest Canadian food stories of 2026"
       ],
       "entities": [
-        "tanjug.rs"
+        "edmontonsun.com"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -376,10 +208,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Bundesver integrisao ukrajinsko borbeno iskustvo u novu doktrinu Kopnenih snaga",
-          "url": "https://www.tanjug.rs/svet/drustvo/308056/bundesver-integrisao-ukrajinsko-borbeno-iskustvo-u-novu-doktrinu-kopnenih-snaga/vest",
-          "publisher": "tanjug.rs",
-          "published_at": "2026-12-20 17:45"
+          "title": "CHARLEBOIS : Ten biggest Canadian food stories of 2026",
+          "url": "https://edmontonsun.com/opinion/columnists/ten-biggest-food-stories-2026/",
+          "publisher": "edmontonsun.com",
+          "published_at": "2026-12-21 23:30"
         }
       ],
       "related": [],
@@ -388,13 +220,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ai-006",
       "category": "tech_ai",
-      "title": "Homberg in Hessen : Haus stürz",
-      "summary": "Homberg in Hessen : Haus stürzt plötzlich ein – Bewohner aus Trümmern gerettet",
+      "title": "Empleo en Argentina : las habi",
+      "summary": "Empleo en Argentina : las habilidades que ganarán terreno con la IA",
       "key_facts": [
-        "stuttgarter-nachrichten.de 于 12-20 17:45 报道：Homberg in Hessen : Haus stürzt plötzlich ein – Bewohner aus Trümmern "
+        "puntobiz.com.ar 于 12-21 23:30 报道：Empleo en Argentina : las habilidades que ganarán terreno con la IA"
       ],
       "entities": [
-        "stuttgarter-nachrichten.de"
+        "puntobiz.com.ar"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -404,10 +236,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Homberg in Hessen : Haus stürzt plötzlich ein – Bewohner aus Trümmern gerettet",
-          "url": "https://www.stuttgarter-nachrichten.de/panorama/homberg-in-hessen-haus-stuerzt-ploetzlich-ein-bewohner-aus-truemmern-gerettet-79879025.html",
-          "publisher": "stuttgarter-nachrichten.de",
-          "published_at": "2026-12-20 17:45"
+          "title": "Empleo en Argentina : las habilidades que ganarán terreno con la IA",
+          "url": "http://puntobiz.com.ar/gestion/empleo-en-argentina-las-habilidades-que-ganaran-terreno-con-la-ia-20261221182400",
+          "publisher": "puntobiz.com.ar",
+          "published_at": "2026-12-21 23:30"
         }
       ],
       "related": [],
@@ -416,13 +248,13 @@ window.NEWS_DATA = {
     {
       "id": "economy-001",
       "category": "economy",
-      "title": "2027年养老金再提高！经济学家：不止老人受益，子女赡养压力",
-      "summary": "2027年养老金再提高！经济学家：不止老人受益，子女赡养压力减轻，消费意愿进一步增强 京报网",
+      "title": "2027 Economic Scenarios: The V",
+      "summary": "2027 Economic Scenarios: The Variables That Could Change the Global Outlook kalkine.co.uk",
       "key_facts": [
-        "京报网 于 12-20 12:23 报道：2027年养老金再提高！经济学家：不止老人受益，子女赡养压力减轻，消费意愿进一步增强 - 京报网"
+        "kalkine.co.uk 于 12-21 09:03 报道：2027 Economic Scenarios: The Variables That Could Change the Global Ou"
       ],
       "entities": [
-        "京报网"
+        "kalkine.co.uk"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -432,10 +264,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "2027年养老金再提高！经济学家：不止老人受益，子女赡养压力减轻，消费意愿进一步增强 - 京报网",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XTXlZVk5oMi1rcGg4ZExpMGpaMUNwYm1Rc21zV01URkk0cWRrb0VqU0NqaHZXcWVTYzZLX2FBdFhSREdxME1vc09PZGc4S0ZDZ2pjUEVMWmluX2ZZbWg4ZnBGSkphOWxNTGpyWnIxZU85dw?oc=5",
-          "publisher": "京报网",
-          "published_at": "2026-12-20 12:23"
+          "title": "2027 Economic Scenarios: The Variables That Could Change the Global Outlook - kalkine.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkFDR25qMUVkQmcwZlljWDJwRHkyblBmVm4zZ1Z0RnUwZzEwaVdhaHNyQ0RTSy1ucUdNd0x2UVVhNkJLMDZvRmFtWXJVVmc5NlRxMV9wS05DMUh3ZFJzbUFneGVVMDNkNFgtcHhEbjcwVUNUcUhVOEN4VTdnVlR4b3lLZkFYX2tNLUR2WnpxanBCbG9ILXZ5aHF3Sml2NXZpcG1hNGlJeVgzSWpqODhDZU5CX28tZw?oc=5",
+          "publisher": "kalkine.co.uk",
+          "published_at": "2026-12-21 09:03"
         }
       ],
       "related": [],
@@ -444,13 +276,13 @@ window.NEWS_DATA = {
     {
       "id": "economy-002",
       "category": "economy",
-      "title": "2027年斋月：跨部门与经济运营商协调以强化国内市场供应| ",
-      "summary": "2027年斋月：跨部门与经济运营商协调以强化国内市场供应| 阿尔及利亚新闻社 وكالة الأنباء الجزائرية",
+      "title": "88 per cent of Indians expect ",
+      "summary": "88 per cent of Indians expect 2027 to be a better year Indian Television Dot Com",
       "key_facts": [
-        "وكالة الأنباء الجزائرية 于 12-20 17:36 报道：2027年斋月：跨部门与经济运营商协调以强化国内市场供应| 阿尔及利亚新闻社 - وكالة الأنباء الجزائرية"
+        "Indian Television Dot Com 于 12-21 14:37 报道：88 per cent of Indians expect 2027 to be a better year - Indian Televi"
       ],
       "entities": [
-        "وكالة الأنباء الجزائرية"
+        "Indian Television Dot Com"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -460,10 +292,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "2027年斋月：跨部门与经济运营商协调以强化国内市场供应| 阿尔及利亚新闻社 - وكالة الأنباء الجزائرية",
-          "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNdi1nNi03V3JZcVp0VGtScEk3U1FrM0Fab290akNla3RqbFhJMmIyXzUzNDRPWXc2UmtBN2YtWUtab1F6eHljOTlvZTdkWmRIYzZmNFJZZldzb0NmYTBKMmZVa0h0U0pLRmFvLXZvb2UxUzkwcDZOYTJVT0o4cmhfVDkzQVB5czhPdlE5bDBSNXc2WWNReGlZS0RlNkhTLWxzRm9yazJSV2o1Y05UaW10RXlkNkhSQ1hGeGVPY2toQU9BamZsSW5ObmVpTVRXSmZYbE15dUZGb2MxUlRYcndBeTNBQUNwdnVwYldDZmNIVEV3Q3RoamxzaDRiRzU0Qnk2dW1pd01UWFdtSV9QRktIQ3AtMHhlNnE1YjJvZFFCU1Z5RlJWSzFOdHZLUGxjb2dvQnlDNXBvVzVFaEpvZWN6RGdTdHhxTU9IWUNqTk1fUVdVdG52M2xPT3ZPOHA5LTY0cXEwdXM5N0RSdUdHMThYRlZZMVpMbTMxZURfcGc5VmtHMVBXYVFN?oc=5",
-          "publisher": "وكالة الأنباء الجزائرية",
-          "published_at": "2026-12-20 17:36"
+          "title": "88 per cent of Indians expect 2027 to be a better year - Indian Television Dot Com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVUUxWnRFeEVQZG5vRndxRGNZWWR2VXJJUVZQcnAxaEcwLXdhSFNRRjM3QkxZZ0g4bDNGUk82R1BQdi1SV1NUczBkS003bng2YVpTbXRNMjg4em11UVpIcV9xTnRZOGgwSVZWTUlNMG91cGVnRjc4RkFYMkFka2JaLS15NDNKWkZoc1ZxcV9fSnJvUQ?oc=5",
+          "publisher": "Indian Television Dot Com",
+          "published_at": "2026-12-21 14:37"
         }
       ],
       "related": [],
@@ -472,13 +304,13 @@ window.NEWS_DATA = {
     {
       "id": "economy-003",
       "category": "economy",
-      "title": "Australia Construction Outlook",
-      "summary": "Australia Construction Outlook Conference 2027 Oxford Economics",
+      "title": "AI Boom Faces 2027 Fatigue as ",
+      "summary": "AI Boom Faces 2027 Fatigue as Debt Hits $1.5 Trillion Howl.link",
       "key_facts": [
-        "Oxford Economics 于 12-20 15:30 报道：Australia Construction Outlook Conference 2027 - Oxford Economics"
+        "Howl.link 于 12-21 14:08 报道：AI Boom Faces 2027 Fatigue as Debt Hits $1.5 Trillion - Howl.link"
       ],
       "entities": [
-        "Oxford Economics"
+        "Howl.link"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -488,10 +320,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Australia Construction Outlook Conference 2027 - Oxford Economics",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSl9PUHZoY0lkd3djYXJEYzJBMWRjOXV6UFc0RThMSVZKSWdJaGJ6cGdia0xObHRoQnE3MkRnUjMwUmlnYWZXUzNHY1VOZG5BaG9kdURXcm1BVmZnZGF0MjdfUG1ZYnNoQXpHR0ZlMHNRamlDXzI3VEdQaU4wZ08weHF0SUEwVEU?oc=5",
-          "publisher": "Oxford Economics",
-          "published_at": "2026-12-20 15:30"
+          "title": "AI Boom Faces 2027 Fatigue as Debt Hits $1.5 Trillion - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE96eVZhci1LUzF3UWU5UEV0bDkzb0wxRkExNExWTFZ1WG9tSmtGY2ZwY3JlTWl3eGwyN0dV?oc=5",
+          "publisher": "Howl.link",
+          "published_at": "2026-12-21 14:08"
         }
       ],
       "related": [],
@@ -500,13 +332,13 @@ window.NEWS_DATA = {
     {
       "id": "economy-004",
       "category": "economy",
-      "title": "Australia is being swamped by ",
-      "summary": "Australia is being swamped by cyber attacks, but it's far from alone ABC News & Headlines – Australian Broadcasting Corporation",
+      "title": "AI concerns cause hesitancy: s",
+      "summary": "AI concerns cause hesitancy: survey Taipei Times",
       "key_facts": [
-        "ABC News & Headlines – Australian Broadcasting Corporation 于 12-20 18:45 报道：Australia is being swamped by cyber attacks, but it's far from alone -"
+        "Taipei Times 于 12-21 16:00 报道：AI concerns cause hesitancy: survey - Taipei Times"
       ],
       "entities": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
+        "Taipei Times"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -516,10 +348,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Australia is being swamped by cyber attacks, but it's far from alone - ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZUJYREllRmYzSEJjTmRrV3BLbXpBZ1pIS0R1b3Awa3hJQXF4YmQxZ0xIVjFEUXZzNFFrbUJqc2N6SVhlVTgxMFQ1QzZ2ZXNYQ281ckUxXzBnQUhNMXlHcEI3M0JIMjVkSjBLdE9aTk4zN1RxSVFOQW1JZXQwd2VFS1FMcFlFZEwxY05wenN5bi1Ccll6ZGJaWUxQZw?oc=5",
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "published_at": "2026-12-20 18:45"
+          "title": "AI concerns cause hesitancy: survey - Taipei Times",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9acURkQ3dxekpPR3BLWWJGaUY1R3Z6MXBRZXROLUR4Y2NkenhzYnVzT1pwbndHemxsdVhNYjhUU1Iyb2JIM1YzQXd5X1JXRmRVaVZzV3VOVlp4ZnpvbzljZ1NKNmR6R1BrZTYxd0V1YkkzY01TaXc?oc=5",
+          "publisher": "Taipei Times",
+          "published_at": "2026-12-21 16:00"
         }
       ],
       "related": [],
@@ -528,13 +360,13 @@ window.NEWS_DATA = {
     {
       "id": "economy-005",
       "category": "economy",
-      "title": "Australia’s Cyber Attack Share",
-      "summary": "Australia’s Cyber Attack Share Tracks Economic Weight Oz Arab Media",
+      "title": "ASSOCHAM Outlines India's 2027",
+      "summary": "ASSOCHAM Outlines India's 2027 Growth Roadmap, Focus on Trade, MSMEs and Global Competitiveness Indian Masterminds",
       "key_facts": [
-        "Oz Arab Media 于 12-20 19:01 报道：Australia’s Cyber Attack Share Tracks Economic Weight - Oz Arab Media"
+        "Indian Masterminds 于 12-21 12:16 报道：ASSOCHAM Outlines India's 2027 Growth Roadmap, Focus on Trade, MSMEs a"
       ],
       "entities": [
-        "Oz Arab Media"
+        "Indian Masterminds"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -544,10 +376,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Australia’s Cyber Attack Share Tracks Economic Weight - Oz Arab Media",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MU0RxRy1jdzZ4bXNKUFZlZlBBb3E4VDg0RG0tYm9UWjBXSjNoWVJJMHpEakp5YVJKS3BELUFJcWpQLWQyY2plbGxPekZlbHFiZVRHdnM2eWVVUkVLejVEbHlSZk9kdzNLdWFmT2RTN0s0bWlESVNQenotdUdSdlE?oc=5",
-          "publisher": "Oz Arab Media",
-          "published_at": "2026-12-20 19:01"
+          "title": "ASSOCHAM Outlines India's 2027 Growth Roadmap, Focus on Trade, MSMEs and Global Competitiveness - Indian Masterminds",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN1IwUF9ZS2VhV2NYLUR5VC1jNXdQX2gtRHRtQ1VvbXNEOVo2QnNoS2NVbzBaM0w0bk5YRVMtV1M3ME82a3JXdTVaYk1hYl9Dcy1BTjdfYW5EcUtucU5nbE0wZFJaTHRHREZSUEJjVWlCU25VWVVVSWhLVDFWY3BldlFNMHpIZDZlY2lPXzc2bnZEc1NuTXFoVEdTYmFDQQ?oc=5",
+          "publisher": "Indian Masterminds",
+          "published_at": "2026-12-21 12:16"
         }
       ],
       "related": [],
@@ -556,13 +388,13 @@ window.NEWS_DATA = {
     {
       "id": "economy-006",
       "category": "economy",
-      "title": "BJP Adopts 3 Resolutions Prais",
-      "summary": "BJP Adopts 3 Resolutions Praising Modi, Targets Congress Over 'Anti-Women Politics' Outlook India",
+      "title": "Asia Investing Outlook: India ",
+      "summary": "Asia Investing Outlook: India Pauses, Korea Beckons and Concentration Risk Becomes the Year-End Theme Kalkine India",
       "key_facts": [
-        "Outlook India 于 12-20 19:24 报道：BJP Adopts 3 Resolutions Praising Modi, Targets Congress Over 'Anti-Wo"
+        "Kalkine India 于 12-21 12:04 报道：Asia Investing Outlook: India Pauses, Korea Beckons and Concentration "
       ],
       "entities": [
-        "Outlook India"
+        "Kalkine India"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -572,10 +404,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "BJP Adopts 3 Resolutions Praising Modi, Targets Congress Over 'Anti-Women Politics' - Outlook India",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNi15d1BVb3VKM3FOSzBrVV9mMlJMUVk2bkxaUHZicEduUG1HT19IekkxeHA4bFN0WVRreUk0dEszYTZQYk9vLWVDdlR2cnprTVRlejRZY2NjdWJDX0wycllwUE9kNTBuN0ZNS2F1cDZrcTd4ZHlJRXNjVDA4azg4NWp1eDBjSHhaU0hMeFRBempwRVI0djlKUHRyVXFUMWU4bDN5aUZ1SmV1aVVKSlpwcUtQd0lra2pfeGdKbkcwRDdETFXSAdABQVVfeXFMUEExYlVqSkdWUWw4QjJTTlJCQVBZdHl6dHNCQ25yTmJNdW5PcjhPR0tSYlBkS3p3QkRiLW93UmlHV3lFVW5selVvdUk1cmpfYUNQc21KTUVSTXdLaWpRUFEwc3AteTl0cXVmazVZYnFSSWNCLThIMGYxckxGRkhDUS01RHJLSVJyaWZJanRHU0FHRVVOazdYc2lzQXFzY3dJdUFuLW51Vkg3R3ZKcFFRNUlSOWNGYkJTNHdwaVR5MTJWVmRLeDY4UVAzcHFLc3Vvag?oc=5",
-          "publisher": "Outlook India",
-          "published_at": "2026-12-20 19:24"
+          "title": "Asia Investing Outlook: India Pauses, Korea Beckons and Concentration Risk Becomes the Year-End Theme - Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcVItdjAtbk5sTThlcnFGeU1QdGRIWndQdGdhRXJHMmJaLVB3dFlOcFpxNDM0ZGNNSTJpUnV1enRmMDZLUkZ6S2xOdzlzYjFUZUEtQndxcVpEMGtvUjFqN1RhOElSRWpROEpOWU1hZTFCSTVUampqbEtVOW1fTGdONWlpREhlWkFOSXdHcVY4U1ZyU3h6VFhhNHdDeW1TZlNUUVQyRHNSSHIyVmMwY0dEUGJmT09iSmRvTk4yaFdZa01PQjcta1JtU3dYNlJQcmVfWXRmdV92enMzZw?oc=5",
+          "publisher": "Kalkine India",
+          "published_at": "2026-12-21 12:04"
         }
       ],
       "related": [],
@@ -584,13 +416,13 @@ window.NEWS_DATA = {
     {
       "id": "finance-001",
       "category": "finance",
-      "title": "12月21日财经早餐：美联储谨慎信号压制金价，伊朗中东袭击升",
-      "summary": "12月21日财经早餐：美联储谨慎信号压制金价，伊朗中东袭击升级，油价周线涨超5%_外汇动态报道 汇通财经",
+      "title": "10 Year Treasury Yield Tops 5%",
+      "summary": "10 Year Treasury Yield Tops 5% Amid Inflation Outlook US The Cryptonomist",
       "key_facts": [
-        "汇通财经 于 12-20 23:12 报道：12月21日财经早餐：美联储谨慎信号压制金价，伊朗中东袭击升级，油价周线涨超5%_外汇动态报道 - 汇通财经"
+        "The Cryptonomist 于 12-21 19:00 报道：10 Year Treasury Yield Tops 5% Amid Inflation Outlook US - The Crypton"
       ],
       "entities": [
-        "汇通财经"
+        "The Cryptonomist"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -600,10 +432,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "12月21日财经早餐：美联储谨慎信号压制金价，伊朗中东袭击升级，油价周线涨超5%_外汇动态报道 - 汇通财经",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNajAyWnFuUGRpNGtkRm9rM2JOcDl5T2poYzVpQXZnV1E4anFuVTQ4Z21qV1ZabUozM29pdDRsbjRESC1MMmpkVjBPRzJOYVhzMTJMWE1zT1haQQ?oc=5",
-          "publisher": "汇通财经",
-          "published_at": "2026-12-20 23:12"
+          "title": "10 Year Treasury Yield Tops 5% Amid Inflation Outlook US - The Cryptonomist",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HYlJ5bExJaVI1U1l2WkdjNlE3b3ktSG5PVVM5MVVoRWN3T19tVk41MnlkUTdtQlJiSFJ0bU94SVFFZjNxQW9FYmpHS2lNUEhkRkV1XzZVS2NBZUJBa0l5WHB0ZUQ4U2JtLUlvaVR3?oc=5",
+          "publisher": "The Cryptonomist",
+          "published_at": "2026-12-21 19:00"
         }
       ],
       "related": [],
@@ -612,10 +444,38 @@ window.NEWS_DATA = {
     {
       "id": "finance-002",
       "category": "finance",
-      "title": "1年期CPI掉期大致比fed货币政策调门儿, 领先3个月… ",
-      "summary": "1年期CPI掉期大致比fed货币政策调门儿, 领先3个月… 反正这个时间点大差不差… ​ 手机新浪网",
+      "title": "10月会不会再加息？美国9月非农今晚八点半揭晓！-市场参考 ",
+      "summary": "10月会不会再加息？美国9月非农今晚八点半揭晓！-市场参考 金十数据",
       "key_facts": [
-        "手机新浪网 于 12-20 12:06 报道：1年期CPI掉期大致比fed货币政策调门儿, 领先3个月… 反正这个时间点大差不差… ​ - 手机新浪网"
+        "金十数据 于 12-21 10:20 报道：10月会不会再加息？美国9月非农今晚八点半揭晓！-市场参考 - 金十数据"
+      ],
+      "entities": [
+        "金十数据"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "10月会不会再加息？美国9月非农今晚八点半揭晓！-市场参考 - 金十数据",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFb19kZmxWQk5qS2FjdlZ1SHRZbDd6MTNROFh1U09lU2tlQ21ROGJuQ3NsZnhneldJMGJBcEhMcnpYR1loWF9xZHgySTF4X1k?oc=5",
+          "publisher": "金十数据",
+          "published_at": "2026-12-21 10:20"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "finance-003",
+      "category": "finance",
+      "title": "9家交易对手在美联储逆回购操作中获得2.96亿美元。 - 手",
+      "summary": "9家交易对手在美联储逆回购操作中获得2.96亿美元。 手机新浪网",
+      "key_facts": [
+        "手机新浪网 于 12-21 18:15 报道：9家交易对手在美联储逆回购操作中获得2.96亿美元。 - 手机新浪网"
       ],
       "entities": [
         "手机新浪网"
@@ -628,38 +488,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "1年期CPI掉期大致比fed货币政策调门儿, 领先3个月… 反正这个时间点大差不差… ​ - 手机新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Jb2hRbk5vMDNLYnlHa1VwOTNEaFVqS3lBakRVSVJlYXRuYW9jZFlwN0tOYU9OMzVGQmdlY0Y4dkZxbUxoTmhuWDQ2aWxydDdrbE5SQjlzVVNWUjZ4U3RQdXA5MA?oc=5",
+          "title": "9家交易对手在美联储逆回购操作中获得2.96亿美元。 - 手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRUG5BNWVERFdyNkR2R0E4MlVUUXBfR19DZ0l6bjZEUENCTkFMOV9DWEFQd2VFSEJ5bk1PMTdRcUFoU1YxQVpTLTMtWQ?oc=5",
           "publisher": "手机新浪网",
-          "published_at": "2026-12-20 12:06"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "finance-003",
-      "category": "finance",
-      "title": "30-Year Fixed Mortgage Rates F",
-      "summary": "30-Year Fixed Mortgage Rates Fall to 7.15% Despite Fed Rate Hike Aktualita.co",
-      "key_facts": [
-        "Aktualita.co 于 12-20 09:03 报道：30-Year Fixed Mortgage Rates Fall to 7.15% Despite Fed Rate Hike - Akt"
-      ],
-      "entities": [
-        "Aktualita.co"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "30-Year Fixed Mortgage Rates Fall to 7.15% Despite Fed Rate Hike - Aktualita.co",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwdzdvdlZ4cmJKU0JvQlZZXzVGXzgwbHAwSmtqZFhPRXA2MXdPODdkQ3dfTUpLV21RUzNCeEpNVTBOZHJFNmNWMmFiSHlTUXA5RHFFRkpvRGNaMmNyX0JiWTVEQXdyanpEallvVTVJV3lHa1BIREIzdTZfaw?oc=5",
-          "publisher": "Aktualita.co",
-          "published_at": "2026-12-20 09:03"
+          "published_at": "2026-12-21 18:15"
         }
       ],
       "related": [],
@@ -668,13 +500,13 @@ window.NEWS_DATA = {
     {
       "id": "finance-004",
       "category": "finance",
-      "title": "Asian shares rise, inflation a",
-      "summary": "Asian shares rise, inflation and Nvidia remain risks KLSE Screener",
+      "title": "AI Investment Slowdown Could P",
+      "summary": "AI Investment Slowdown Could Push US Interest Rates Lower Limapagi",
       "key_facts": [
-        "KLSE Screener 于 12-21 01:04 报道：Asian shares rise, inflation and Nvidia remain risks - KLSE Screener"
+        "Limapagi 于 12-21 11:53 报道：AI Investment Slowdown Could Push US Interest Rates Lower - Limapagi"
       ],
       "entities": [
-        "KLSE Screener"
+        "Limapagi"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -684,10 +516,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Asian shares rise, inflation and Nvidia remain risks - KLSE Screener",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3lyYlFDM1d5Vk9TNC1MRGFzMUs3QlBMbWZsSnB2MXhYVEl6XzZZSjRBcVpJaGRrMmoxWXFqMlFNQkpERUIyYVd6bFBKSU9xUFpxVGx1WTlIRzE4VkN5OGxadXZMaHBkRGo0VXVMUS11SzdpcDBUVEhPQnFZMHd5RFBiRHoxRTR2S1RxTUh5ZmwwT0xnWUxjX0dfQlVaNVRncmFn?oc=5",
-          "publisher": "KLSE Screener",
-          "published_at": "2026-12-21 01:04"
+          "title": "AI Investment Slowdown Could Push US Interest Rates Lower - Limapagi",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QY2d6V0pfQzgydmhiYjJmcVJOQXA2cDhxR3d3LTlEUUYtTHVVNl9DUlQwN192M0tkS2FaRk1WRmNCNnRDYkVHd2htaF9MZmRxeEs1ZUlxSEFqVDV5eUV0c2w4enkxVlZJa0RHUnpmVQ?oc=5",
+          "publisher": "Limapagi",
+          "published_at": "2026-12-21 11:53"
         }
       ],
       "related": [],
@@ -696,13 +528,13 @@ window.NEWS_DATA = {
     {
       "id": "finance-005",
       "category": "finance",
-      "title": "A股跨年行情正式开启 - 新浪新闻_手机新浪网",
-      "summary": "A股跨年行情正式开启 新浪新闻_手机新浪网",
+      "title": "AI抛售潮冲击美联储加息预期！投机资金转向押注12月暂停加息",
+      "summary": "AI抛售潮冲击美联储加息预期！投机资金转向押注12月暂停加息-市场参考 金十数据",
       "key_facts": [
-        "新浪新闻_手机新浪网 于 12-20 11:43 报道：A股跨年行情正式开启 - 新浪新闻_手机新浪网"
+        "金十数据 于 12-21 12:00 报道：AI抛售潮冲击美联储加息预期！投机资金转向押注12月暂停加息-市场参考 - 金十数据"
       ],
       "entities": [
-        "新浪新闻_手机新浪网"
+        "金十数据"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -712,10 +544,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "A股跨年行情正式开启 - 新浪新闻_手机新浪网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XUk02YWVZM2MyOWVkdVFWd0Q4TndXa1Fidk5yQ1VKVmRuNlF6QU5ibnJpdnZUQTlYYW0xeUIwd1otNzRpTC1DVXpFRHRWYzdubmh6ZXlZS3NYYVQ4ZGFnX28yTmVoZEFvVF9iaktrc2h2cHg5Z3E4Rw?oc=5",
-          "publisher": "新浪新闻_手机新浪网",
-          "published_at": "2026-12-20 11:43"
+          "title": "AI抛售潮冲击美联储加息预期！投机资金转向押注12月暂停加息-市场参考 - 金十数据",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iR2pxYm5SNHhyeFNiTmxyTzlySTA4ZS1ZcmFlSDNIeDctWE9aVXFNNk45UGFCWWViQUNmb1RXQ0pWc2x4ZXhQUGFRSHByVms?oc=5",
+          "publisher": "金十数据",
+          "published_at": "2026-12-21 12:00"
         }
       ],
       "related": [],
@@ -724,13 +556,13 @@ window.NEWS_DATA = {
     {
       "id": "finance-006",
       "category": "finance",
-      "title": "Byron Donalds says Florida has",
-      "summary": "Byron Donalds says Florida has to be ready when Washington tells states to do more with less Florida Politics",
+      "title": "Are 6% CDs Coming Back in 2027",
+      "summary": "Are 6% CDs Coming Back in 2027? Here’s What It Could Take Investopedia",
       "key_facts": [
-        "Florida Politics 于 12-20 15:54 报道：Byron Donalds says Florida has to be ready when Washington tells state"
+        "Investopedia 于 12-21 10:15 报道：Are 6% CDs Coming Back in 2027? Here’s What It Could Take - Investoped"
       ],
       "entities": [
-        "Florida Politics"
+        "Investopedia"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -740,10 +572,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Byron Donalds says Florida has to be ready when Washington tells states to do more with less - Florida Politics",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYU56V0djdDgxV3ZJeTdFWEZHNUNZQUhtaURMRW5McmUtWkd3TGhrSFpOZjZyVDgyU3pZeTFHZ1RPVUVaVUptSXdKdXlIMDJUOTdyblBnSkt0X0VKbVZkZldXMUY3Q2ljTVp4VldYMXNLaUJKS1g2Y0JNekswTlZsRDFWb0tWODktZVZiTHlnbWE2QldwUlRnd2hOSGJwTXg4VXZlYUlSczZBbFpFVnVLdmxtZTRqZ0VPNXFCV3Fn?oc=5",
-          "publisher": "Florida Politics",
-          "published_at": "2026-12-20 15:54"
+          "title": "Are 6% CDs Coming Back in 2027? Here’s What It Could Take - Investopedia",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wVExwNXFzUHZMOGhwbGVxMWMzS3BVZDVHRnJ3ak1hMVg1cm1BWTlzdVcyWGZSd2xPdE93UmJLQ050UzA4RFVvQVM1cGZVMzhBZHVucGVQTFpjMnRzUExfUGJEcTBtV2lpMVZFcHVuXzNyRFpSaVE?oc=5",
+          "publisher": "Investopedia",
+          "published_at": "2026-12-21 10:15"
         }
       ],
       "related": [],
@@ -752,13 +584,13 @@ window.NEWS_DATA = {
     {
       "id": "military-001",
       "category": "military",
-      "title": "2027 Military Pay Raise in Lim",
-      "summary": "2027 Military Pay Raise in Limbo as Senate Blocks $1.15 Trillion Defense Bill Aktualita.co",
+      "title": "26-12-21 18:57 微博认证：军事博主 - 手机新",
+      "summary": "26-12-21 18:57 微博认证：军事博主 手机新浪网",
       "key_facts": [
-        "Aktualita.co 于 12-20 16:53 报道：2027 Military Pay Raise in Limbo as Senate Blocks $1.15 Trillion Defen"
+        "手机新浪网 于 12-21 10:57 报道：26-12-21 18:57 微博认证：军事博主 - 手机新浪网"
       ],
       "entities": [
-        "Aktualita.co"
+        "手机新浪网"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -768,10 +600,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "2027 Military Pay Raise in Limbo as Senate Blocks $1.15 Trillion Defense Bill - Aktualita.co",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhaDg3MW1tVXI5eGhXcnZPZmRmT1d6WmYwNG5zOWg2NU9yYXhDYVA2S3BHNHlxSVVxZUtuMjZjdDRGU2plZmFqMHdYTEFJRU56eElJVzA1cC1ETklaOEJiYkdQU21Cd1BkNjQ1ekJGcmJQWEE4aW5CZWw5TDhWdw?oc=5",
-          "publisher": "Aktualita.co",
-          "published_at": "2026-12-20 16:53"
+          "title": "26-12-21 18:57 微博认证：军事博主 - 手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkRkhzbnVka0JPX252N29qMG1HazU3T0ZEbVJ0WTdnSC1DVHRsX0NodWxvYzEycjV3RVR0dGNxVFE3em1xWTVsR0tmTGNvM0lnY0VfQlVNOWJCcmIzd2RfUVp3cw?oc=5",
+          "publisher": "手机新浪网",
+          "published_at": "2026-12-21 10:57"
         }
       ],
       "related": [],
@@ -780,13 +612,13 @@ window.NEWS_DATA = {
     {
       "id": "military-002",
       "category": "military",
-      "title": "A 43-foot carbon-fiber drone b",
-      "summary": "A 43-foot carbon-fiber drone boat built with offshore-wind production methods and rated for 1,400 nautical miles and a top speed above 40 knots is going to the Danish navy, in the waters where another Danish drone boat f",
+      "title": "65年来首次卡壳！这项事关美国国家安全的年度“必过法案”为何",
+      "summary": "65年来首次卡壳！这项事关美国国家安全的年度“必过法案”为何过不了？ 上观",
       "key_facts": [
-        "Autonocion.com 于 12-20 11:00 报道：A 43-foot carbon-fiber drone boat built with offshore-wind production "
+        "上观 于 12-21 09:09 报道：65年来首次卡壳！这项事关美国国家安全的年度“必过法案”为何过不了？ - 上观"
       ],
       "entities": [
-        "Autonocion.com"
+        "上观"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -796,10 +628,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "A 43-foot carbon-fiber drone boat built with offshore-wind production methods and rated for 1,400 nautical miles and a top speed above 40 knots is going to the Danish navy, in the waters where another Danish drone boat filmed a Russian corvette passing 65 - Autonocion.com",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oWTE2allCNGp2aUN5bDdlcHFlR2NxUUVLbFU1T1dJWld3T0pQQVpCTDBYV2t6dkVoWlgySTl3NzcxODZIWkNRNF9BNzFKQ0xqbm9teXQ3QkFfbXhleU9JUVc0cVJhbUdmbHVGTEJvY05GMzgwS1IyeEkwY0tvVWc?oc=5",
-          "publisher": "Autonocion.com",
-          "published_at": "2026-12-20 11:00"
+          "title": "65年来首次卡壳！这项事关美国国家安全的年度“必过法案”为何过不了？ - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpOEQ0RGpuX0hPT3pQSFBfd1ZNRFJSV3ludk1xUHNLbVdtY0tiU3g1MWE1ZmJxQVdPYUNtMTRGTzhQVkZIcHFUcUJBdEhmR1gwcTZIUWpuS1hJLWdq?oc=5",
+          "publisher": "上观",
+          "published_at": "2026-12-21 09:09"
         }
       ],
       "related": [],
@@ -808,13 +640,13 @@ window.NEWS_DATA = {
     {
       "id": "military-003",
       "category": "military",
-      "title": "Congress Just Broke Its 65-Yea",
-      "summary": "Congress Just Broke Its 65-Year Streak of Passing a Defense Bill WSJ",
+      "title": "A sweeping veterans bill heads",
+      "summary": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26 Army Times",
       "key_facts": [
-        "WSJ 于 12-20 16:45 报道：Congress Just Broke Its 65-Year Streak of Passing a Defense Bill - WSJ"
+        "Army Times 于 12-21 14:34 报道：A sweeping veterans bill heads to Trump’s desk | Defense News Weekly F"
       ],
       "entities": [
-        "WSJ"
+        "Army Times"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -824,10 +656,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Congress Just Broke Its 65-Year Streak of Passing a Defense Bill - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPblRZMGVvYlA5a3NMMnJwN2s3RW54Slg4QVFndnNZcUFob1h2d0xNQXBBY2RJM25nYl93NS00eHpYbVRDT0FJaTRHWW0yNW5PV1RFRVYzTURfakhaRWdRZEUycU1xY240aG5IUVhnTGlqZDhURzdWcVRWSWV2aU5HZXRfbG00UUJFNldidnhKb1pWUk55Q1FOSUlwWkpoSjFXNzJpd0RNNzRKaXYxUFZtaGFWdnBTdGE1MkxXUw?oc=5",
-          "publisher": "WSJ",
-          "published_at": "2026-12-20 16:45"
+          "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26 - Army Times",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaC1XLW1TX18xWE1CS1NSaFZ1UEtJTjN3QlVPZHpUN1d0Q04tUkVHWFh5R0RvRmRuY2VBelM0NEh2d0k4VlU5aGxtdlNWREd1Z3dFNTl3eVA1YllLUm1TbjVveUdSVmc2UU9nZm1zMHNRTnJ0Yzktc0tkbU9fRUttMmh0NW9PdTRmU3JDM19vNl9kOHJlaThHemtBdUVtRjBJMzNQOHBuV2xsNlF4Qm9RWko3Q25zWlhFZmczVWhtVDktZGZ5SGoyM2Nqdw?oc=5",
+          "publisher": "Army Times",
+          "published_at": "2026-12-21 14:34"
         }
       ],
       "related": [],
@@ -836,13 +668,13 @@ window.NEWS_DATA = {
     {
       "id": "military-004",
       "category": "military",
-      "title": "Defence bill fails to pass US ",
-      "summary": "Defence bill fails to pass US Senate, despite last-minute Republican push ABC News & Headlines – Australian Broadcasting Corporation",
+      "title": "Army Chief Meets Polish, Germa",
+      "summary": "Army Chief Meets Polish, German Defense Officials وكالة الانباء الاردنية",
       "key_facts": [
-        "ABC News & Headlines – Australian Broadcasting Corporation 于 12-20 12:24 报道：Defence bill fails to pass US Senate, despite last-minute Republican p"
+        "وكالة الانباء الاردنية 于 12-21 20:44 报道：Army Chief Meets Polish, German Defense Officials - وكالة الانباء الار"
       ],
       "entities": [
-        "ABC News & Headlines – Australian Broadcasting Corporation"
+        "وكالة الانباء الاردنية"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -852,10 +684,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Defence bill fails to pass US Senate, despite last-minute Republican push - ABC News & Headlines – Australian Broadcasting Corporation",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaG9HMllHcXhiRzl2bTR5M241aGNjc3RGYWJ2Q3pSTUlCbVd0QndEU2xUa0xUak9jN1AzdFExSXp1RTRXLTE4dWMzRXlyZm5uV1dlMXB1SFVfdjJwWE4wV1BmTkhQLV82ZnluZDJoeXU4Q0xTNFV4MVY4MGowbEVxV2ZfWXVxRHRfenJ3cGxfektrRUhWUklRZw?oc=5",
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "published_at": "2026-12-20 12:24"
+          "title": "Army Chief Meets Polish, German Defense Officials - وكالة الانباء الاردنية",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUDZhR1hLOE1IRnlUNUpadUxxNU9zQnNsMEdITFhzT3hPQTFBYXVqX3Y1M3M1b3Rya2x0Z2dHeTJ0d0hyOUNzbFpkM19TSjFSWFhzNGxzVGlsZllDTFplYkRJRkFrbmhhUHJvM1RPcmF5U0xFQnBzOVpEOHBsR2w4UktrZHA1amN6bzgxT25VekZNMExxdWhXN25KRQ?oc=5",
+          "publisher": "وكالة الانباء الاردنية",
+          "published_at": "2026-12-21 20:44"
         }
       ],
       "related": [],
@@ -864,13 +696,13 @@ window.NEWS_DATA = {
     {
       "id": "military-005",
       "category": "military",
-      "title": "Defense bill fails to advance ",
-      "summary": "Defense bill fails to advance despite a 6-decade streak of passage in Congress The Killeen Daily Herald",
+      "title": "Azerbaijan, UK defense ministr",
+      "summary": "Azerbaijan, UK defense ministries sign 2027 military cooperation plan Azərtac",
       "key_facts": [
-        "The Killeen Daily Herald 于 12-20 10:01 报道：Defense bill fails to advance despite a 6-decade streak of passage in "
+        "Azərtac 于 12-21 17:56 报道：Azerbaijan, UK defense ministries sign 2027 military cooperation plan "
       ],
       "entities": [
-        "The Killeen Daily Herald"
+        "Azərtac"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -880,10 +712,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Defense bill fails to advance despite a 6-decade streak of passage in Congress - The Killeen Daily Herald",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNblM4TjU5NVVVRFVaQ1A1eC1JaU1FYWxxVldYd3hCSy1VNzhjSU56Nk94Wmdwa1FTN1pXR2FXVG12N2FwbkFMV3dBMzY1YjBzdGx5Y3U4Vy1BeVpWMF9PNkg4Y1BHRGwtN0VVWmtneFYwQXFyb0I2ZGloVVRHWUd1RUxyNUVkN3JRcDliOG9Fd3hZbTEyQ29YRmNIVDhxRlROOXZMQ2w0R3Z1U05OTnpaUnNjMlVTTjZXYlRsLVNpOHI3R203WGpCUVdlUVNXS1pBRldpaUZvOWExdmdYbE8tZmNjQ1FlN2NGb0FDdWdoNmVnendwV3pR?oc=5",
-          "publisher": "The Killeen Daily Herald",
-          "published_at": "2026-12-20 10:01"
+          "title": "Azerbaijan, UK defense ministries sign 2027 military cooperation plan - Azərtac",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcldmQ0ZIVU9NMFJuYjdlSmhPOTZ5bDllbEJCU25jWUdWUExoYU5adkJlT015TzBPU1dFS3pIWXhTNl9ZNmU5NGZuMWpRc18zTURRejlTN1Y1S213RUJ1NHhPaFhaeU1UQlNmU25rLXZXcmFSOU9QM3IyeUN5Z3hXQWpjS3lQSkg4WElaLV96ZTRwQU1CRnotOEo1eUl5czIxR2dnXzVsYw?oc=5",
+          "publisher": "Azərtac",
+          "published_at": "2026-12-21 17:56"
         }
       ],
       "related": [],
@@ -892,13 +724,13 @@ window.NEWS_DATA = {
     {
       "id": "military-006",
       "category": "military",
-      "title": "Defense bill with North Dakota",
-      "summary": "Defense bill with North Dakota military projects stalls in Senate KFYR-TV",
+      "title": "Bangladesh Gives Army Officers",
+      "summary": "Bangladesh Gives Army Officers Magistrate Powers After Deadly Hasina Protests The Defense Post",
       "key_facts": [
-        "KFYR-TV 于 12-20 22:54 报道：Defense bill with North Dakota military projects stalls in Senate - KF"
+        "The Defense Post 于 12-21 15:13 报道：Bangladesh Gives Army Officers Magistrate Powers After Deadly Hasina P"
       ],
       "entities": [
-        "KFYR-TV"
+        "The Defense Post"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -908,25 +740,25 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Defense bill with North Dakota military projects stalls in Senate - KFYR-TV",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM2FXUmN6VVJjNUM3aE5SREFkMWFsNkpiLUNXRXBmT1NRRzZhd0lZUkFyTkIwaWF1aWNmWl9BdEhyRDlsV1NoaGJnblNzLVFCZDV4RkI0YnRlUjAtVktxUkJvTEJvWXVPOFAydjlLd3pod045a0t4QkE3RllGQTRNa0VjY0lYd2FBb19fdnBaSm9wMElONk5rVlZuN3FEUQ?oc=5",
-          "publisher": "KFYR-TV",
-          "published_at": "2026-12-20 22:54"
+          "title": "Bangladesh Gives Army Officers Magistrate Powers After Deadly Hasina Protests - The Defense Post",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Seml4RXpLNFRiTHczSkx2c19Od2Z0cnRJVDNqcjVHUTNrNmdLdWlxdHNPODV0MkxVSG91TmpOSU9BMkVVRDI2ejF5RUZKMFpHenQxendDczRVQ2xHaUN3S1ZCajdwTk9NeVY2Uzh3WllSYS04ODN2V21rM2Y?oc=5",
+          "publisher": "The Defense Post",
+          "published_at": "2026-12-21 15:13"
         }
       ],
       "related": [],
       "timeline": []
     },
     {
-      "id": "politics_eu-001",
-      "category": "politics_eu",
-      "title": "Alphabet欧洲售1,000亿 在爱外欧盟缴税3.62亿",
-      "summary": "Alphabet欧洲售1,000亿 在爱外欧盟缴税3.62亿 TradingView",
+      "id": "politics_cn-001",
+      "category": "politics_cn",
+      "title": "2027年宏观政策如何发力？专家建言加力扩内需、稳就业 - ",
+      "summary": "2027年宏观政策如何发力？专家建言加力扩内需、稳就业 21财经",
       "key_facts": [
-        "TradingView 于 12-20 14:13 报道：Alphabet欧洲售1,000亿 在爱外欧盟缴税3.62亿 - TradingView"
+        "21财经 于 12-21 12:38 报道：2027年宏观政策如何发力？专家建言加力扩内需、稳就业 - 21财经"
       ],
       "entities": [
-        "TradingView"
+        "21财经"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -936,274 +768,22 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Alphabet欧洲售1,000亿 在爱外欧盟缴税3.62亿 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CZVZsMlAtWldIWmNRcndnVmFqLXZ2ZlhMaFF3WUZ5LS1vZXVvbHBlSTI4cjlYYnNYYWRtWHd6QmJ2dmFvTkl0dkltUjk4cmNaaXNQVEJ2ZFdBRHhmT2dfUXUxbklpLWJJTzhyMGhGUlN1RXBHMl9xRw?oc=5",
-          "publisher": "TradingView",
-          "published_at": "2026-12-20 14:13"
+          "title": "2027年宏观政策如何发力？专家建言加力扩内需、稳就业 - 21财经",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaHA0ajI1NXNsOXR3cGEtc1J2dDBkOGNxLXVEX2JBOU51OERBVHk2ck4xOTRzNkhUQU55cHJNTlpjbVFKQjlfRjN6MzQ2cjZINF9lU0Ntd0FSTFpJdkctWl9NLXZUUGl4bnZVMzBrQ3RpVlJYNkQzRUoxMVJsZXdUb0Zyd3YtaDF1a2N0aw?oc=5",
+          "publisher": "21财经",
+          "published_at": "2026-12-21 12:38"
         }
       ],
       "related": [],
       "timeline": []
     },
     {
-      "id": "politics_eu-002",
-      "category": "politics_eu",
-      "title": "Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地",
-      "summary": "Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款 搜狐网",
+      "id": "politics_cn-002",
+      "category": "politics_cn",
+      "title": "Beijing reaffirms pledge to de",
+      "summary": "Beijing reaffirms pledge to defuse local debt risks despite challenges South China Morning Post",
       "key_facts": [
-        "搜狐网 于 12-20 14:50 报道：Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款 - 搜狐网"
-      ],
-      "entities": [
-        "搜狐网"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款 - 搜狐网",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWpaV0JMY2wzT3VnaERub21mdWQycndGVTBfVVdHMlZkMVA3Q2Z4THU5U05uTDE2YlZMZXIza0FUSFVtSFRmY2xoVDBlVzZMU1ZPRmx1YW1HcU9WRWE0LXVvMGhPZmxvQ294TUFjUW56UWxlLTFoeWRERFFjcU91RXVPYmlTM240X294YQ?oc=5",
-          "publisher": "搜狐网",
-          "published_at": "2026-12-20 14:50"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_eu-003",
-      "category": "politics_eu",
-      "title": "BTA :: Turkiye Asks Bulgaria, ",
-      "summary": "BTA :: Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers БТА",
-      "key_facts": [
-        "БТА 于 12-20 19:09 报道：BTA :: Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck"
-      ],
-      "entities": [
-        "БТА"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "BTA :: Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers - БТА",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzh5MV9jSnlxWXAxODdvU1NOTXBDclNGYUV4S2FscEtFT0pZcFR6NHFURDUwc0dSOFpFenE5d2NqbVd0MTI3MjBBLXAxdU1meFJ6cE96RkZna1E5YkpteWFnUmZjNWZaaFgwMHc2eU5DMGpRZ1VaQXIwMTNFcG9IYlNaX2c0MEtTLVFBZ0RpeG5wUjVhcmpuclZrYjRzZDFkaHdWRWRqX28?oc=5",
-          "publisher": "БТА",
-          "published_at": "2026-12-20 19:09"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_eu-004",
-      "category": "politics_eu",
-      "title": "Bangladesh, EU begin FTA explo",
-      "summary": "Bangladesh, EU begin FTA exploratory talks in Brussels today The Business Standard",
-      "key_facts": [
-        "The Business Standard 于 12-20 19:51 报道：Bangladesh, EU begin FTA exploratory talks in Brussels today - The Bus"
-      ],
-      "entities": [
-        "The Business Standard"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "Bangladesh, EU begin FTA exploratory talks in Brussels today - The Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUVZWFJudzE4UzdHa1pMNVBLVDJDT0lMcnphV2RBWmUwUUp1YnNKOHNiTmtOSWN1YVlHc2VWSkRjSlZEWE1Xd3VxVDFoOVZXZWVSMTFvQUFyY1duVzRCWFh0a2E3Zjhlc1FMUGt4bVJ3M1hPcnE2d1QyVjU5VTAtMDQyM243V2FveG1IcXlhQWZaNjBFOFRMUktBVUVpZlVrcTVjbERR?oc=5",
-          "publisher": "The Business Standard",
-          "published_at": "2026-12-20 19:51"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_eu-005",
-      "category": "politics_eu",
-      "title": "COP31推35-by-35电气化承诺中国欧盟加速转型_商业",
-      "summary": "COP31推35-by-35电气化承诺中国欧盟加速转型_商业_全球资讯 币海NEWS",
-      "key_facts": [
-        "币海NEWS 于 12-20 12:55 报道：COP31推35-by-35电气化承诺中国欧盟加速转型_商业_全球资讯 - 币海NEWS"
-      ],
-      "entities": [
-        "币海NEWS"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "COP31推35-by-35电气化承诺中国欧盟加速转型_商业_全球资讯 - 币海NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnZXdVVnJGTVNGUkpXVUVkTEVJa0VKbzlzcDRYeFo4UnpmZTlGZ0ZSc3dOWlVsS01UMHhiWHRiMW41M05RZFl6V0hDbWJ0clRkN2dob2ViajZabkQweTlCcHNVaXd4eEE?oc=5",
-          "publisher": "币海NEWS",
-          "published_at": "2026-12-20 12:55"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_eu-006",
-      "category": "politics_eu",
-      "title": "EU Border Security Deal Signed",
-      "summary": "EU Border Security Deal Signed as US Visa Waiver Deadline Nears immigration-analytics.com",
-      "key_facts": [
-        "immigration-analytics.com 于 12-20 21:04 报道：EU Border Security Deal Signed as US Visa Waiver Deadline Nears - immi"
-      ],
-      "entities": [
-        "immigration-analytics.com"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "EU Border Security Deal Signed as US Visa Waiver Deadline Nears - immigration-analytics.com",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY0dyRmJNTWFLZndFQ3g5XzY3M0ZDRzd3NUo3dU41MmFST3B3Y3NaODlCTHRwaDBHa0VWVUZEaEgtQ0NHc05aQXduY05aRTBaM3RwQTZFWG52MHhMN0x2dE9VVWxYbWM5NzZjclV6Y1ZFWFNDWm1tTEJ0cFRjcmZYWERaSkxzZXhw?oc=5",
-          "publisher": "immigration-analytics.com",
-          "published_at": "2026-12-20 21:04"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_us-001",
-      "category": "politics_us",
-      "title": "$10 Billion Wired Before Groun",
-      "summary": "$10 Billion Wired Before Groundbreaking: U.S. Investment Returns Unclear Seoul Economic Daily",
-      "key_facts": [
-        "Seoul Economic Daily 于 12-20 20:50 报道：$10 Billion Wired Before Groundbreaking: U.S. Investment Returns Uncle"
-      ],
-      "entities": [
-        "Seoul Economic Daily"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "$10 Billion Wired Before Groundbreaking: U.S. Investment Returns Unclear - Seoul Economic Daily",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbzA2WHdyZDNKd0ZNMGIxd2tFU3hONGZMQURBREg1N2tzRXpfV0k1TU9NQk9qUF9iTmFvXzRkRi1UVkFlOFNYOGFjQTJCOUpmZS1SNGw1dkNvV3Q2UzdEMmJQVnVmQ0gtaGdwZHR2S09EeGVhdWQ3enpCVDZIOEFEcVY2bzhJWU5EOFNwTjhVaDhFMzduMEJF?oc=5",
-          "publisher": "Seoul Economic Daily",
-          "published_at": "2026-12-20 20:50"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_us-002",
-      "category": "politics_us",
-      "title": "A new rule bans sexual relatio",
-      "summary": "A new rule bans sexual relations between US senators and staff Audacy",
-      "key_facts": [
-        "Audacy 于 12-20 09:42 报道：A new rule bans sexual relations between US senators and staff - Audac"
-      ],
-      "entities": [
-        "Audacy"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "A new rule bans sexual relations between US senators and staff - Audacy",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMXVmaHJxRFVWUFNCRy1IWEZRWDBMLWk5SnpSUUlDenRqMV9RdmgyWXdCYVg1elpJRFJsYy11bk0xTEU1SXJFVXFzY1k3SElBdVAyYlpIMDN2X2lOM3ppLTVXRWhwTldBbDhkei1ablpBUXd5bVJxN2ZEUFRaVkJmMkxJQzFpdHV6ckpqeWlydHVsRG1TLWl5Zy0ycGN4TTJQcktvVk5iaEQ3QzFP?oc=5",
-          "publisher": "Audacy",
-          "published_at": "2026-12-20 09:42"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_us-003",
-      "category": "politics_us",
-      "title": "Cancer Research Has Been Disru",
-      "summary": "Cancer Research Has Been Disrupted Under Trump The New York Times",
-      "key_facts": [
-        "The New York Times 于 12-20 10:00 报道：Cancer Research Has Been Disrupted Under Trump - The New York Times"
-      ],
-      "entities": [
-        "The New York Times"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "Cancer Research Has Been Disrupted Under Trump - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5ZkczdzhtZXJaUlJYSllDNkRTWFdiVnVxdC1Ld1IzbEs4b0VXdHlLMGhCU0hxa1RIVzJ0NTBXWmlXYy1XeHBtT3I5SzlFdkIzUlNwZmVGTVU2RHBxd0RwYVBjbkoxT2gyX0JhU3Z2M0tiOTVTNkZmVTZfM3l0UQ?oc=5",
-          "publisher": "The New York Times",
-          "published_at": "2026-12-20 10:00"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_us-004",
-      "category": "politics_us",
-      "title": "Circle旗下USYC代币化基金规模突破25.2亿美元 -",
-      "summary": "Circle旗下USYC代币化基金规模突破25.2亿美元 IDNFinancials",
-      "key_facts": [
-        "IDNFinancials 于 12-20 16:00 报道：Circle旗下USYC代币化基金规模突破25.2亿美元 - IDNFinancials"
-      ],
-      "entities": [
-        "IDNFinancials"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "Circle旗下USYC代币化基金规模突破25.2亿美元 - IDNFinancials",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNNS05V3Jma0pDVUxjcG9SOGUyRHlqNjA0RklwVEJoSnJhNUNTN3UyUEJOYmQ5X0syVF8xVTQtS1dsSjNPc1VBV19SLVZiOVJmSS00VDRPS2tTV0sxWXBXcnRVYXZvZ1RYckc4ZnNDdUMya2Z5WFBRdmo4dlpOdEJ6Z0pFSk92ZndObnUtX3BhY25FMjFCTDZlTm1Cci04U3ktMTNkNWY3djMteWpOdU9LeE8ta2V6bEJOU0poVEFsb2lzMUlnNFdhSG5lcjdub3JfV0FyZGU0enlRTnNtck1hX2FvTjI5ZkFQeWpQbUcybDdlVWI5TGpoRE1HOFUxSE5lNFZIemk5QlRMYkYtbGlwZU95Z3VnQUhZUXI0cmFn?oc=5",
-          "publisher": "IDNFinancials",
-          "published_at": "2026-12-20 16:00"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "politics_us-005",
-      "category": "politics_us",
-      "title": "Exclusive | Hong Kong must kee",
-      "summary": "Exclusive | Hong Kong must keep distinct edge while pitching bay area ambitions: AmCham head South China Morning Post",
-      "key_facts": [
-        "South China Morning Post 于 12-21 00:30 报道：Exclusive | Hong Kong must keep distinct edge while pitching bay area "
+        "South China Morning Post 于 12-21 10:30 报道：Beijing reaffirms pledge to defuse local debt risks despite challenges"
       ],
       "entities": [
         "South China Morning Post"
@@ -1216,10 +796,430 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Exclusive | Hong Kong must keep distinct edge while pitching bay area ambitions: AmCham head - South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeWpWS3NSdVRWTmFzekI2U3lXZHN5RWNaNFF4VnRVemlvMHlaNFZhdHFHUTB1WU1WV3BWcHpTMHdCNGtYS2RROVFkN3NvbGZkWVdSenI1WmxZSWVHbGR6Q1ktckVHY2lvWEVoaER2QTNyYmk2YjRtUWhCemprQ0o5ZDVrRVpiUXo5c0VUWlNlMlZKMW5JYm5sc0tqdkxHOG1DUkx2eFQ2VGlFMnB0U2w5TV9HRVRUZXNZNDlFdXM4dWZXN1RsdzhVamdUWFdXbUdJTlhLVkFLZE5tS0xqR21iSFYwZ9IB4wFBVV95cUxOeWpWS3NSdVRWTmFzekI2U3lXZHN5RWNaNFF4VnRVemlvMHlaNFZhdHFHUTB1WU1WV3BWcHpTMHdCNGtYS2RROVFkN3NvbGZkWVdSenI1WmxZSWVHbGR6Q1ktckVHY2lvWEVoaER2QTNyYmk2YjRtUWhCemprQ0o5ZDVrRVpiUXo5c0VUWlNlMlZKMW5JYm5sc0tqdkxHOG1DUkx2eFQ2VGlFMnB0U2w5TV9HRVRUZXNZNDlFdXM4dWZXN1RsdzhVamdUWFdXbUdJTlhLVkFLZE5tS0xqR21iSFYwZw?oc=5",
+          "title": "Beijing reaffirms pledge to defuse local debt risks despite challenges - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRDVOMDFPaXBfUGxHNGE3bDI1X2owWTlTeE9TTUdvNzA1M2pvXzMweTBQOEU1djd0TC1FSXB5UFpycUxfUWxMNVFEeGVXczl6UzluS0w4SVR0ZmJrQndVVDdsc1Bqb3cySzluMkRYOTlWVjdpNE5seHJTZVp5dVhkU1JQcmlkY0VVbjBhYWQteExuLTVybC1vZ3F3bTdQSWdJU3Y3VFZWXzlEcWhjYmFLREktWUNDQ21MWFVQNk1qX0VmSm10S1hUeklB0gHKAUFVX3lxTFAzZHp2UFhSbFRWcFVuZlZLeXBsUHdOV3d1SERuWFowZjhyMFBfRy1oczh5Mmc5blF1VWxrZlBWaS1XUkJPVlB3QUlCamNfUjJGTlFTWjlJU2FtVHpvQl9Ldk1GNTR5YVFUN09zQ1Y5aVJjU01neHVWT1k5ZlMtYldQaVV1OEEwRFlnakEteHpOd0NlOXRlX2V5aXIyZ3lMejZJaG9DNVhnRFg1SWxjOVF3ME1hXzlvOGtpd2dWSTNPVFYzSEZDSnh4Mmc?oc=5",
           "publisher": "South China Morning Post",
-          "published_at": "2026-12-21 00:30"
+          "published_at": "2026-12-21 10:30"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_cn-003",
+      "category": "politics_cn",
+      "title": "CTA Official Site in Chinese -",
+      "summary": "CTA Official Site in Chinese tibet.com",
+      "key_facts": [
+        "tibet.com 于 12-21 09:31 报道：CTA Official Site in Chinese - tibet.com"
+      ],
+      "entities": [
+        "tibet.com"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "CTA Official Site in Chinese - tibet.com",
+          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOMmtKQnMxS3VCSGdpblJ3SWpzS2h6aWgxWGFMTGRRd3dhdGV1VFhkM1RpUnhXV3g3Z19tZVhfT0sxOWVtQ2hyN3pnRzhUckhCVG9XdEhWUDR3V3RnUWpOeXRxVFhydl9YNFpobmoxaUpKTzUzeUgwVVhsS0ZRLU1ncjMtY0tVWlFDUHdROXJydUI0WHVKbjBRLWc1WlhIODRxajAyNkxJaDhBMm5kLVB3UWw0aDBQWVNvdHc2eTVZUE00WVFfRkhzOUNPNnhLQ0FiMkM5UXpIR2FNZXBPb05ZVEZwZEtPSEYtdFVkd0Y1MEIxcG1PSk5VWDc2bTZWN0xianh2Rkx6dXJXMjE0LVJDNllpOGtXLXVNaVpqeHpOTlBoWnZfM0FvLUM5ZElGUU1ONkRPaE1maFBoTnpMeXM0?oc=5",
+          "publisher": "tibet.com",
+          "published_at": "2026-12-21 09:31"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_cn-004",
+      "category": "politics_cn",
+      "title": "China plans more spending in 2",
+      "summary": "China plans more spending in 2027 as Beijing sets deadlines for local debt cleanup PRESS Insider",
+      "key_facts": [
+        "PRESS Insider 于 12-21 08:56 报道：China plans more spending in 2027 as Beijing sets deadlines for local "
+      ],
+      "entities": [
+        "PRESS Insider"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "China plans more spending in 2027 as Beijing sets deadlines for local debt cleanup - PRESS Insider",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11Vl9pclRsVHJCU3p0NWxtdVUwRHdBVHBTcmNaSFVObjVtZnVrRWR0ZHhNU2FzUGYyTVltZms2VmJZWXdXM0JoYTJhQ2ZGOHBONkRsd1dSYzlac1JmMnFhd2ttSFFwUkJieGptRlRKSHNldE5pLUZ0VjZ4Tk9Pdw?oc=5",
+          "publisher": "PRESS Insider",
+          "published_at": "2026-12-21 08:56"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_cn-005",
+      "category": "politics_cn",
+      "title": "Israel, Ukraine, China and the",
+      "summary": "Israel, Ukraine, China and the irrelevance of Spanish foreign policy Atalayar",
+      "key_facts": [
+        "Atalayar 于 12-21 11:20 报道：Israel, Ukraine, China and the irrelevance of Spanish foreign policy -"
+      ],
+      "entities": [
+        "Atalayar"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "Israel, Ukraine, China and the irrelevance of Spanish foreign policy - Atalayar",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMXJ3N0FBRVhQM1p2Y0k3V21ITmU3eFp4NjJKWlBxV240RGVXbTJCTjZqdGFtbEg3SHNxM0dBWGRmbXZVd1FMV1ByU3g4bHhDSy1Lc1pWZ080YTBVRnFtdElobjVDNXlIajAtZW1tSjJwVjE3NmtVa0s4QVJPZ3dZVDhXVHctSnpjRHl4NklvSEFaWnBHSklsQjJTbmtWUmNoaks3aWZPM25vS2c1Z1AtWnhHd3d3emJ2VlVzbXR3bVdpNUVsQlp3SQ?oc=5",
+          "publisher": "Atalayar",
+          "published_at": "2026-12-21 11:20"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_cn-006",
+      "category": "politics_cn",
+      "title": "Trump calls Taiwan chips 'made",
+      "summary": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions NPR",
+      "key_facts": [
+        "NPR 于 12-21 12:00 报道：Trump calls Taiwan chips 'made in China,' raising U.S. policy question"
+      ],
+      "entities": [
+        "NPR"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions - NPR",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1RlUnlxeERHREwweGF2ZkNtQXJpYXZOc3BVTWZnY2FqbVZWQm9nczJpS3FORVNXLTJjTndHZXBhNWpRSldWM3JVTkY3MjRXUUhlelZaWHFQZ2d2b2dsWkRwR2dIbWxRaXRNd0x3RTVPWVhoaGgzR0IxT0N3QXlYTzc4YURVbEtXVFdhenZEaS1DZ0huTmRPd1RiSFlwd2ptUlRfaUI2d1V0NVhheFJr?oc=5",
+          "publisher": "NPR",
+          "published_at": "2026-12-21 12:00"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_eu-001",
+      "category": "politics_eu",
+      "title": "\"Engage with all, choose our o",
+      "summary": "\"Engage with all, choose our own path\": EAM Jaishankar on India's foreign policy amid global uncertainty India's News.Net",
+      "key_facts": [
+        "India's News.Net 于 12-21 15:41 报道：\"Engage with all, choose our own path\": EAM Jaishankar on India's fore"
+      ],
+      "entities": [
+        "India's News.Net"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "\"Engage with all, choose our own path\": EAM Jaishankar on India's foreign policy amid global uncertainty - India's News.Net",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPemZKX0taNi03UktNNERZb05rRldSejFjc1ZCalMzWHRWeUd4TDdlN1pnNG9qQ2RBT283TFVoU0ZwT0dpakRkakVCVUx5YW1ydjJGSUlNcTdINFlBQVkwRG5IeE9qcDVuc01xbVZma0Fndl9lY0Q5OGFFSTVRNk5sbHVRaHdGdWwyaTdxOXFJS3NpUmx4NTE2XzVEMjhGWnI0QnJBaV9qLVJnd05nR2tqd1g5R0cycTh4cGY3WlRFYnp2UVRTOWtWNlRGeXdSeENQNlFSUk9JSQ?oc=5",
+          "publisher": "India's News.Net",
+          "published_at": "2026-12-21 15:41"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_eu-002",
+      "category": "politics_eu",
+      "title": "2040年，欧盟将走向何方？ - 新浪军事",
+      "summary": "2040年，欧盟将走向何方？ 新浪军事",
+      "key_facts": [
+        "新浪军事 于 12-21 23:57 报道：2040年，欧盟将走向何方？ - 新浪军事"
+      ],
+      "entities": [
+        "新浪军事"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "2040年，欧盟将走向何方？ - 新浪军事",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CYXZ5U19kSXU4dnR2eG9aSU5yakRUT2tWaXZwQXNzOFo1UGxwaHdkTWZ5d1ktdVJSbDUxNEdCT2NoVmlEV2FESFVsV1ExaldwM3NHRkh0SFhVRkhiZXZrdHlfUEZiT2dob0sybHA3V3lQMkk?oc=5",
+          "publisher": "新浪军事",
+          "published_at": "2026-12-21 23:57"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_eu-003",
+      "category": "politics_eu",
+      "title": "After Europe, UK, India to que",
+      "summary": "After Europe, UK, India to question Meta for blocking rival AI agents on WhatsApp OpIndia",
+      "key_facts": [
+        "OpIndia 于 12-21 13:44 报道：After Europe, UK, India to question Meta for blocking rival AI agents "
+      ],
+      "entities": [
+        "OpIndia"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "After Europe, UK, India to question Meta for blocking rival AI agents on WhatsApp - OpIndia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYXJmMVJ6UTFRSVRXd1lRb1BkdFBrWXAwN0lBZmg1LVZkNmFlQlF4QlR3dkYzZE5NOFFjck1aWnZBS3FQdUFoR3lSM0cyQlU0cUREZ2VRR0xtQWtEUmYxR3NyVU9ub0dyeE8tSklxWE9PaC1KZ2ZSNlNJdlJtdmJQTnR5bFhva0duSlJTT28yRzN3czBBbE80anJJRlhHLV8tcjdWbHdPSUZja3J4X3pCWS1QalZxZ1k1QnlURjBzU3RDNi1yRkpV?oc=5",
+          "publisher": "OpIndia",
+          "published_at": "2026-12-21 13:44"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_eu-004",
+      "category": "politics_eu",
+      "title": "Brussels considers a policy sh",
+      "summary": "Brussels considers a policy shift: “No asylum applications in the event of mass arrivals” la Repubblica",
+      "key_facts": [
+        "la Repubblica 于 12-21 23:53 报道：Brussels considers a policy shift: “No asylum applications in the even"
+      ],
+      "entities": [
+        "la Repubblica"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "Brussels considers a policy shift: “No asylum applications in the event of mass arrivals” - la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZlVwS01wcUFSVUVCdTRDbEIxaWRVWWdLbV9sMG5fNWlDTE01NlJUNkIxemxtcEl5TmZUaTdGMy1oOVppOGc3VERsVXpFYmJKdlhRdl9VZTFEcTVfdm8ta0tzM25tRGZwWXExR2JhZWIyQmxNYVRoSUEtcDZTZUEtMm5FSUp1VDdaV3E0QU9CWjl1M3d6WV9qR254dG9uU1AwTjEwM2NiUVM2TmV2RFVxN29LenFZYTlPTFZGbkpOZkQ2ZWZydmtEd3UzOEtMZUFYamp0ZEVITUdGbFZMS3RWSXNR?oc=5",
+          "publisher": "la Repubblica",
+          "published_at": "2026-12-21 23:53"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_eu-005",
+      "category": "politics_eu",
+      "title": "China’s tariffs on EU dairy pr",
+      "summary": "China’s tariffs on EU dairy products: Brussels launches a WTO dispute Eunews",
+      "key_facts": [
+        "Eunews 于 12-21 17:03 报道：China’s tariffs on EU dairy products: Brussels launches a WTO dispute "
+      ],
+      "entities": [
+        "Eunews"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "China’s tariffs on EU dairy products: Brussels launches a WTO dispute - Eunews",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbjNHTjlVc3RvMXZ1UzB1UW1BWVV6UGVrQk9OMTNGNVl4VVBKR3RUTVV0dElUTnlWVE9pWV9ENVBqbTlMbEsyeUt1enRBZDhoMkNFWVpsUG53VExVWS1rRFo5Z3dNTlk5dmlXTjlzYTRGdS1aVE1EZ3czY3I0WjlBLVNHN1hnRVM0WUVkV2l0VUkzRDk1QnRVaEdqM2RkTkkzU1dJaWpSTjNIRDdBRnJRZncwcTZRUkUwSERxQ1IyT3dPNDRx?oc=5",
+          "publisher": "Eunews",
+          "published_at": "2026-12-21 17:03"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_eu-006",
+      "category": "politics_eu",
+      "title": "EBB study says EU transport cl",
+      "summary": "EBB study says EU transport climate policies could lead to demand crisis for renewable fuels Oils & Fats International",
+      "key_facts": [
+        "Oils & Fats International 于 12-21 12:03 报道：EBB study says EU transport climate policies could lead to demand cris"
+      ],
+      "entities": [
+        "Oils & Fats International"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "EBB study says EU transport climate policies could lead to demand crisis for renewable fuels - Oils & Fats International",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdVBtWDFoNGNEbDV2STd4LUhyMFNXcmR4OWJZbFdjZzV5UTJRQlZ3NDUtbHhpX2dzd1UtT2ZXNVF4a3dENS1GRlphNzhQaEpJMkhvQUxhWUYya2hhc3cxd1dtVDRud3VXZ1ZfQ0RGSzFOcm5ySmR5bG55MWU3ejNCVXllVVFfNG1nb1hoX1NKZUptMmtSNi1yZlJrOElBckZ1amRxQXdHZGtiTnV3dDl2b3UyZ0liYUI0dHNMaUVQaEVMOTQ?oc=5",
+          "publisher": "Oils & Fats International",
+          "published_at": "2026-12-21 12:03"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_us-001",
+      "category": "politics_us",
+      "title": "4名“巴勒斯坦行动”（Palestine Action）成员",
+      "summary": "4名“巴勒斯坦行动”（Palestine Action）成员被禁入境美国 RFI",
+      "key_facts": [
+        "RFI 于 12-21 21:03 报道：4名“巴勒斯坦行动”（Palestine Action）成员被禁入境美国 - RFI"
+      ],
+      "entities": [
+        "RFI"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "4名“巴勒斯坦行动”（Palestine Action）成员被禁入境美国 - RFI",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOM3R3alV0MkRScjhfVHk1ODhUSDI5ZGJSYUNpWFNpLTVETlpRNHVUT2tUeTBvRE05X2hfaHBtVVdhRnRUUWNRbUQ3RF8xS1p5N29XTHpTeTg3T0lsZ2lfM2N3VmpuS1dvMFg3UFNMQzdza0tmY24zMWU2bU05OEt6Qm90UUtoVW9qNW1xUDlMMUpSUWFZQ0RFZlJfb2ZqSjQ3LXZTdDhrcmdOWUNVNnZyZnlJTHFIajZqRXFlQWpkenpNT19jUThRaTNrWllSYUtScVMxWkkwdHpXVG56ODczbE9vb3E1YlBpZDRYYUN4Q2NUQTM0ZldaWVhDU1NUMDd0NXB0aF9sQncxQUNtWnlGRGZkaGFXaUNQUnhKZDFKQ1JIdFhFSGtzYk4tamI3QQ?oc=5",
+          "publisher": "RFI",
+          "published_at": "2026-12-21 21:03"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_us-002",
+      "category": "politics_us",
+      "title": "ASM Leads Extension Request on",
+      "summary": "ASM Leads Extension Request on High Risk Life Sciences Policy ASM.org",
+      "key_facts": [
+        "ASM.org 于 12-21 12:38 报道：ASM Leads Extension Request on High Risk Life Sciences Policy - ASM.or"
+      ],
+      "entities": [
+        "ASM.org"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "ASM Leads Extension Request on High Risk Life Sciences Policy - ASM.org",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMGNYbWhFczJFYzlhMUpnXy1lN1ItaFIwSk5TRURDLW45aDRsTjRvdGViUHk5OXcyVE5uVEo3UklRcktzQlBTVC11THZjWEFuUkhDTGVmWUhlaDEtaUlDT0dwMXBNbjl3aFV6ZkVxaVF5ZkxFaWlNRG5Jc00zSWNsZkZZU04zdDYxaDYwZ0hYTEljNi1FUFFhbFJPR1JDTFgtb0FYbWRmWm1GZ3c?oc=5",
+          "publisher": "ASM.org",
+          "published_at": "2026-12-21 12:38"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_us-003",
+      "category": "politics_us",
+      "title": "How Gadi Eisenkot plans to cha",
+      "summary": "How Gadi Eisenkot plans to change Israel’s approach to Gaza, Iran and the U.S. NBC News",
+      "key_facts": [
+        "NBC News 于 12-21 20:27 报道：How Gadi Eisenkot plans to change Israel’s approach to Gaza, Iran and "
+      ],
+      "entities": [
+        "NBC News"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "How Gadi Eisenkot plans to change Israel’s approach to Gaza, Iran and the U.S. - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMENmdE4zemcySERLN2x0Sm9naHZDYnFDZGFDRW1lT2ZLUEh0ZUdENldDX0ZTdWthS2tBeG11UmZ3QkcwLVRfVTZ4a1UtQlBhdktIM1dINEhrQWZRTHRQMm9vbWZGV2Yybi1MVjZsa2lOQVZ5OWVvLTBBN00tb3l4Ui05ME4zcC12Y244UTZIcEZFTU52LVdFU2xLeWxUYWNnQTNXM1ZmMC15WkNPdDdZNjZOSQ?oc=5",
+          "publisher": "NBC News",
+          "published_at": "2026-12-21 20:27"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_us-004",
+      "category": "politics_us",
+      "title": "How the AI Race Is Shifting Fo",
+      "summary": "How the AI Race Is Shifting Foreign Policy Power to States and Cities The National Interest",
+      "key_facts": [
+        "The National Interest 于 12-21 12:03 报道：How the AI Race Is Shifting Foreign Policy Power to States and Cities "
+      ],
+      "entities": [
+        "The National Interest"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "How the AI Race Is Shifting Foreign Policy Power to States and Cities - The National Interest",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0drTm5TNk5yQmZrQzh5NzFDYmxWWmVjb2xpeENsSWUxRVRHQjBFMFhlanY4N0dJNzcwVFZLMmpBU1E0eGdvZU03SWJWVVM5bC1KdjdRbHloaExLU2wzSHZmRmJZMWtVeDZ0SDFXdFc5N216RmtnQVJ0bWVVb2F4RHE0WjZmSXdfeHpvaEozTF91aXlUS3MzTFhaeDQzUlcyZDVQTWhSTjJPQjJlYnEzRHln?oc=5",
+          "publisher": "The National Interest",
+          "published_at": "2026-12-21 12:03"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "politics_us-005",
+      "category": "politics_us",
+      "title": "Kim Jeong-gwan驳斥美国要求持有三星电子股份传闻",
+      "summary": "Kim Jeong-gwan驳斥美国要求持有三星电子股份传闻：“荒唐至极”……考虑正式应对- 阿视亚经济 아시아경제",
+      "key_facts": [
+        "아시아경제 于 12-22 01:00 报道：Kim Jeong-gwan驳斥美国要求持有三星电子股份传闻：“荒唐至极”……考虑正式应对- 阿视亚经济 - 아시아경제"
+      ],
+      "entities": [
+        "아시아경제"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "Kim Jeong-gwan驳斥美国要求持有三星电子股份传闻：“荒唐至极”……考虑正式应对- 阿视亚经济 - 아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00ZTBWYzR4QTJZQ3BWbHlMcjhLcHYtOGE4MTVoUzBFWGFMVjI1SlA3VmhtaUxKZXVJZ3lQOFA4Zjc0NVppaEZ6b19JNkFJVk1oTWtWN284SFQwVHN5NGVJWWgxYVM?oc=5",
+          "publisher": "아시아경제",
+          "published_at": "2026-12-22 01:00"
         }
       ],
       "related": [],
@@ -1228,13 +1228,13 @@ window.NEWS_DATA = {
     {
       "id": "politics_us-006",
       "category": "politics_us",
-      "title": "Liberman sets condition for Tr",
-      "summary": "Liberman sets condition for Trump's Gaza plan: No reconstruction before Hamas disarms Ynetnews",
+      "title": "Lee criticizes attacks on gove",
+      "summary": "Lee criticizes attacks on government over U.S. trade pressure Chosunbiz",
       "key_facts": [
-        "Ynetnews 于 12-20 18:45 报道：Liberman sets condition for Trump's Gaza plan: No reconstruction befor"
+        "Chosunbiz 于 12-22 01:52 报道：Lee criticizes attacks on government over U.S. trade pressure - Chosun"
       ],
       "entities": [
-        "Ynetnews"
+        "Chosunbiz"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1244,10 +1244,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "Liberman sets condition for Trump's Gaza plan: No reconstruction before Hamas disarms - Ynetnews",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qUC1hTDFoYldLNTJfUjZ3S2ZaeTc5OVhWRUJXS084cUdhamo0MHR4c3hSV091blZMdXpIT0EyNUJ0dm5WYXh4cVpyOHBmUFJCWDRMcnY2RQ?oc=5",
-          "publisher": "Ynetnews",
-          "published_at": "2026-12-20 18:45"
+          "title": "Lee criticizes attacks on government over U.S. trade pressure - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvbDM2UDZXdWpKTzVyTkxVbHFZZExaWkFra3ZMTk1aV1R2Zzd6UXBQZmlBR3Y2OTl1X1NXTFh3R3BQbHJHWm1Tdm9PVnNrSHBJcGRjWmpENDlSbFFLTldQOUFjRW9NSDkyd1pXX0tHNlhvNlZqS1hjeUl2ZS11MWvSAZMBQVVfeXFMT3E2UGxZaXZGNUxZQ1FEbU5Xa25RQjJ4WjRKcDFXa1paT3VZa2ZYaV92TENzZHpBc2JVVU1RVHJWRmYwUkVTWi1Ta2ZvUHhTR1ZxbmI1LXF1U0tnWmRfNERMZWp6ZlZYX1dEN2xZMjZ2S2VVN0pIZDJFOU1rU0FfWkRlb2xSX0R5cGJTSGJFNUxCdjJV?oc=5",
+          "publisher": "Chosunbiz",
+          "published_at": "2026-12-22 01:52"
         }
       ],
       "related": [],
@@ -1256,10 +1256,10 @@ window.NEWS_DATA = {
     {
       "id": "tech_ev-001",
       "category": "tech_ev",
-      "title": "10万内新能源车推荐怎么选？3款爆款实测对比+避坑指南+FA",
-      "summary": "10万内新能源车推荐怎么选？3款爆款实测对比+避坑指南+FAQ 手机新浪网",
+      "title": "10-15万新能源车买哪款？3个维度说清不踩坑+FAQ - ",
+      "summary": "10-15万新能源车买哪款？3个维度说清不踩坑+FAQ 手机新浪网",
       "key_facts": [
-        "手机新浪网 于 12-20 15:18 报道：10万内新能源车推荐怎么选？3款爆款实测对比+避坑指南+FAQ - 手机新浪网"
+        "手机新浪网 于 12-21 18:06 报道：10-15万新能源车买哪款？3个维度说清不踩坑+FAQ - 手机新浪网"
       ],
       "entities": [
         "手机新浪网"
@@ -1272,10 +1272,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "10万内新能源车推荐怎么选？3款爆款实测对比+避坑指南+FAQ - 手机新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VMk1HUmNXemtWVDExMF9Tb05uZ3lDQ1dBbjlaNDBnNHp1YURzcmZZSGpzOFpKZ1ZxTi0zMzFDNFc2Z1p5eGh1WFhDSEdLZ1hDcXZwb0pranB5T2ZmWmM4?oc=5",
+          "title": "10-15万新能源车买哪款？3个维度说清不踩坑+FAQ - 手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCTmNMbS12U0Z3SzJvckIzOWpGSXJ2RUxsR2lNVjJmemFqN21zcEdCNUxBOFdhSDIzZkxDckQ3YnpTelJZNjlPU2FJczVROWJRalV6enhGdmU3WElwTFpV?oc=5",
           "publisher": "手机新浪网",
-          "published_at": "2026-12-20 15:18"
+          "published_at": "2026-12-21 18:06"
         }
       ],
       "related": [],
@@ -1284,13 +1284,13 @@ window.NEWS_DATA = {
     {
       "id": "tech_ev-002",
       "category": "tech_ev",
-      "title": "10所高校留学生齐聚广西汽车城比拼新能源技术 - 搜狐网",
-      "summary": "10所高校留学生齐聚广西汽车城比拼新能源技术 搜狐网",
+      "title": "10所高校留学生齐聚广西汽车城比拼新能源技术 - 神州学人",
+      "summary": "10所高校留学生齐聚广西汽车城比拼新能源技术 神州学人",
       "key_facts": [
-        "搜狐网 于 12-21 01:31 报道：10所高校留学生齐聚广西汽车城比拼新能源技术 - 搜狐网"
+        "神州学人 于 12-21 14:13 报道：10所高校留学生齐聚广西汽车城比拼新能源技术 - 神州学人"
       ],
       "entities": [
-        "搜狐网"
+        "神州学人"
       ],
       "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
       "confidence": "medium",
@@ -1300,10 +1300,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "10所高校留学生齐聚广西汽车城比拼新能源技术 - 搜狐网",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMFlwWE4tNkJueXo2dklvWlN2Y2prS0xheUctTkpiZ2NxaDRQdjhtTDRvUnFac0lLN3dhbUYxSjh4SXRqSTJfTGYzTnduMGFJQkhUdUMwTUFEdHU4MzhtOGl6NkN2S0hCYmhnd0RHYlQxZ0hCUXlGLXBDVklvcjU0djFTZUhBTmRq?oc=5",
-          "publisher": "搜狐网",
-          "published_at": "2026-12-21 01:31"
+          "title": "10所高校留学生齐聚广西汽车城比拼新能源技术 - 神州学人",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94Uzl0Rmc5Q3FvWTNtVW95R2J0aVUyZ2V1UEVXcVlrOFpmenBVNzJUX1JlU3NPNThWUlZqRkMzNWxIS3BWNG5KY0RXUzBfUXNqbENmT0E1MGFhN0owNHgzelpvak9ydXNFTGtSaTZxNjVnelNOZm1rSQ?oc=5",
+          "publisher": "神州学人",
+          "published_at": "2026-12-21 14:13"
         }
       ],
       "related": [],
@@ -1312,10 +1312,94 @@ window.NEWS_DATA = {
     {
       "id": "tech_ev-003",
       "category": "tech_ev",
-      "title": "40万以上新能源车怎么挑？购置税减半+车船税新政，3个维度说",
-      "summary": "40万以上新能源车怎么挑？购置税减半+车船税新政，3个维度说透+FAQ 手机新浪网",
+      "title": "11月轿车销量前十：新能源占九席，小米SU7落选 - 新浪网",
+      "summary": "11月轿车销量前十：新能源占九席，小米SU7落选 新浪网",
       "key_facts": [
-        "手机新浪网 于 12-21 01:04 报道：40万以上新能源车怎么挑？购置税减半+车船税新政，3个维度说透+FAQ - 手机新浪网"
+        "新浪网 于 12-22 00:51 报道：11月轿车销量前十：新能源占九席，小米SU7落选 - 新浪网"
+      ],
+      "entities": [
+        "新浪网"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "11月轿车销量前十：新能源占九席，小米SU7落选 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zZnhoSWpLcjlyNUlyb0R6NE1jZUV0a1BqWjE5Y19lbEJWXzBIdzNyd1gxV3NsOVd6bjZQd3NUaUhlNDloMVQxZkYycy1sT0tZYjl6Rm4yNm9ZM2JvS1pvdU9qdV85OG5WZzZqS054dlhTQQ?oc=5",
+          "publisher": "新浪网",
+          "published_at": "2026-12-22 00:51"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "tech_ev-004",
+      "category": "tech_ev",
+      "title": "12月乘用车零售预计同比降近20% 新能源渗透率回落至68.",
+      "summary": "12月乘用车零售预计同比降近20% 新能源渗透率回落至68.1% 上海有色金属网",
+      "key_facts": [
+        "上海有色金属网 于 12-22 00:41 报道：12月乘用车零售预计同比降近20% 新能源渗透率回落至68.1% - 上海有色金属网"
+      ],
+      "entities": [
+        "上海有色金属网"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "12月乘用车零售预计同比降近20% 新能源渗透率回落至68.1% - 上海有色金属网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54dTdUQjFNTUdKUjh6clhqVzcxM1EtUDFpQ0E3cENHVG12YURfNTRURnRXQnZSMEVCSHRnSXZrNmxlZVhraWRJMkoyOGREZlh0MGo0Z3h4YkdLSFBQdUdLV25JUWlfMFFlMDV6aGhyamU2QQ?oc=5",
+          "publisher": "上海有色金属网",
+          "published_at": "2026-12-22 00:41"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "tech_ev-005",
+      "category": "tech_ev",
+      "title": "2026 in electric cars: the big",
+      "summary": "2026 in electric cars: the biggest news stories of the year Electrifying.com",
+      "key_facts": [
+        "Electrifying.com 于 12-21 17:02 报道：2026 in electric cars: the biggest news stories of the year - Electrif"
+      ],
+      "entities": [
+        "Electrifying.com"
+      ],
+      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
+      "confidence": "medium",
+      "importance": "medium",
+      "followups": [
+        "核实事件细节与后续进展"
+      ],
+      "sources": [
+        {
+          "title": "2026 in electric cars: the biggest news stories of the year - Electrifying.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY2pJVVBnbVFBZzkyRldPRE80TDd4cUxZQmhCWHJMcHdub0VhdW9sTHFoalVhNUh6cHJHNldOSi0zaGNCWVd4VFk4YVlKM3RUN3dBS2dfdGxnS2dSaUdUdTFGVXlJRDRGYnRDZndEZmdZQVl2WVI2X2R1SVJTMTVDQlY0azBzdw?oc=5",
+          "publisher": "Electrifying.com",
+          "published_at": "2026-12-21 17:02"
+        }
+      ],
+      "related": [],
+      "timeline": []
+    },
+    {
+      "id": "tech_ev-006",
+      "category": "tech_ev",
+      "title": "2026大五座新能源SUV三车实感：深蓝S07、零跑C11与",
+      "summary": "2026大五座新能源SUV三车实感：深蓝S07、零跑C11与MONA L05谁更懂年轻家庭？ 手机新浪网",
+      "key_facts": [
+        "手机新浪网 于 12-21 22:47 报道：2026大五座新能源SUV三车实感：深蓝S07、零跑C11与MONA L05谁更懂年轻家庭？ - 手机新浪网"
       ],
       "entities": [
         "手机新浪网"
@@ -1328,94 +1412,10 @@ window.NEWS_DATA = {
       ],
       "sources": [
         {
-          "title": "40万以上新能源车怎么挑？购置税减半+车船税新政，3个维度说透+FAQ - 手机新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91X0o3amx3ZW1LLVVwY2Qyd21kN1FCUjk3R3pFMElQZ1dFV184MEZ3bEp3MzhUUUU3c0toSno1WTk4WjExb2RiN056cGhYcHdVeDFnVlNkeVdrSnY0VnFF?oc=5",
+          "title": "2026大五座新能源SUV三车实感：深蓝S07、零跑C11与MONA L05谁更懂年轻家庭？ - 手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HZGF6VTVzQ1dFMXNZVzRBLTRZUDVNX3d0R3JHT0NCMHJ2VEQyX3RkTnJvWnZXRzhHZEUwa3NMU2VuM2s2ald5d2ZGazBpUDdTWVZ0WndhVm9EeVBpc2k0?oc=5",
           "publisher": "手机新浪网",
-          "published_at": "2026-12-21 01:04"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "tech_ev-004",
-      "category": "tech_ev",
-      "title": "51条！2026年11月国家和地方充换电政策一览 - 国际充",
-      "summary": "51条！2026年11月国家和地方充换电政策一览 国际充换电网",
-      "key_facts": [
-        "国际充换电网 于 12-21 01:41 报道：51条！2026年11月国家和地方充换电政策一览 - 国际充换电网"
-      ],
-      "entities": [
-        "国际充换电网"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "51条！2026年11月国家和地方充换电政策一览 - 国际充换电网",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83b3hFbkc3SlVqSlFBSWNWNmVHaUN3SEI0Z3pXaWg3VHZOTURqX0RpRTVXVFJkWVpaSURmT3dhcDRBcU1yRV9uckxuOE1oMmtJSFZTYzZWbGU?oc=5",
-          "publisher": "国际充换电网",
-          "published_at": "2026-12-21 01:41"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "tech_ev-005",
-      "category": "tech_ev",
-      "title": "60个优质项目角逐，智能网联汽车前沿技术集中亮相顺义 - 国",
-      "summary": "60个优质项目角逐，智能网联汽车前沿技术集中亮相顺义 国际科技创新中心",
-      "key_facts": [
-        "国际科技创新中心 于 12-21 00:59 报道：60个优质项目角逐，智能网联汽车前沿技术集中亮相顺义 - 国际科技创新中心"
-      ],
-      "entities": [
-        "国际科技创新中心"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "60个优质项目角逐，智能网联汽车前沿技术集中亮相顺义 - 国际科技创新中心",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGl2LXpPTGVoRkhzRWVBWXExLWtwT0Z1UnlvMXRmQlg2ODU5V1ZxaHRINXIxNGxtQzJBRkw0RGVHTTNLMDJNZXdMNEM5UnNnSktTZng0M1M0ZGxMNExTVnNoREtuN0FCNjdtRllld0xSOTU1Mjg0WmJZV2QzNVBVdFBCb3hqWmxONnc?oc=5",
-          "publisher": "国际科技创新中心",
-          "published_at": "2026-12-21 00:59"
-        }
-      ],
-      "related": [],
-      "timeline": []
-    },
-    {
-      "id": "tech_ev-006",
-      "category": "tech_ev",
-      "title": "A reader asked if cheaper EVs ",
-      "summary": "A reader asked if cheaper EVs will sell. The answer isn't so simple USA Today",
-      "key_facts": [
-        "USA Today 于 12-20 11:04 报道：A reader asked if cheaper EVs will sell. The answer isn't so simple - "
-      ],
-      "entities": [
-        "USA Today"
-      ],
-      "impact": "待分析（当前为无 Key 降级输出，配置 GEMINI_API_KEY 后可获得影响研判）",
-      "confidence": "medium",
-      "importance": "medium",
-      "followups": [
-        "核实事件细节与后续进展"
-      ],
-      "sources": [
-        {
-          "title": "A reader asked if cheaper EVs will sell. The answer isn't so simple - USA Today",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVy1xbDdYeUxSMG9wZjJpQXVlLXhmdWZjUnNPLXhnRUZCRHROLTRxNFFld2pVOEdYZWR4WllUSEdOVm8yWUdUSDVSTF95Q3RQM2JncVNySGtHWUpCSzZDVUVHS2VBbVBEazRPTUFoNVJRbXhaNnpHaW45Ti0zb3FQOE1DTzg3aDJPU3AyZG9NelhTb0ZtZm85c0dNUGl4SWk2NlBiUDMtYlM5NmJCVnVNeThETkVtZm5pZG1kYlJtb1MwV0dMLUk5WmlfakU?oc=5",
-          "publisher": "USA Today",
-          "published_at": "2026-12-20 11:04"
+          "published_at": "2026-12-21 22:47"
         }
       ],
       "related": [],
@@ -1423,22 +1423,37 @@ window.NEWS_DATA = {
     }
   ],
   "errors": [
-    "GDELT[generative AI model] JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-    "GDELT[electric vehicle EV] JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "GDELT[generative AI model] HTTP 429",
+    "GDELT[electric vehicle EV] HTTP 429",
     "GDELT[battery technology EV] HTTP 429",
-    "GDELT[US government policy] JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "GDELT[China government policy] HTTP 429",
+    "GDELT[China diplomacy] HTTP 429",
+    "GDELT[US government policy] HTTP 429",
     "GDELT[White House announcement] HTTP 429",
-    "GDELT[European Union policy] HTTP 429",
+    "GDELT[European Union policy] ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=20)",
     "GDELT[EU regulation] HTTP 429",
     "GDELT[global economy outlook] HTTP 429",
     "GDELT[inflation GDP growth] HTTP 429",
     "GDELT[Federal Reserve interest rate] HTTP 429",
+    "GDELT[stock market rally selloff] HTTP 429",
     "GDELT[military defense news] HTTP 429",
+    "GDELT[NATO deployment] HTTP 429",
     "RSS[央视网科技] HTTP 404",
     "Hotlist[36kr] ConnectionError: HTTPSConnectionPool(host='api-hot.imsyy.top', port=443): Max retries exceeded with url: /36kr (Caused by NameResolutionError(\"HTTPSConnection(host='api-hot.imsyy.top', port=443): Failed to resolve 'api-hot.imsyy.top' ([Errno -5] No address associated with hostname)\"))",
     "Hotlist[zhihu] ConnectionError: HTTPSConnectionPool(host='api-hot.imsyy.top', port=443): Max retries exceeded with url: /zhihu (Caused by NameResolutionError(\"HTTPSConnection(host='api-hot.imsyy.top', port=443): Failed to resolve 'api-hot.imsyy.top' ([Errno -5] No address associated with hostname)\"))",
     "Hotlist[weibo] ConnectionError: HTTPSConnectionPool(host='api-hot.imsyy.top', port=443): Max retries exceeded with url: /weibo (Caused by NameResolutionError(\"HTTPSConnection(host='api-hot.imsyy.top', port=443): Failed to resolve 'api-hot.imsyy.top' ([Errno -5] No address associated with hostname)\"))",
     "Hotlist[toutiao] ConnectionError: HTTPSConnectionPool(host='api-hot.imsyy.top', port=443): Max retries exceeded with url: /toutiao (Caused by NameResolutionError(\"HTTPSConnection(host='api-hot.imsyy.top', port=443): Failed to resolve 'api-hot.imsyy.top' ([Errno -5] No address associated with hostname)\"))",
+    "正文抽取失败 leconomistemaghrebin.com: ReadTimeout",
+    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
+    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
+    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
+    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
+    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
+    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
+    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
+    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
+    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
+    "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
     "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
     "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
     "Gemini HTTP 404 NOT_FOUND: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite ",
